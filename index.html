@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM Atlas</title>
+<link rel="stylesheet" href="css/app.css?v=58c7594244">
+<meta name="description" content="LLM Atlas: an interactive map of open large-language-model architectures, from DeepSeek, Qwen and Llama to Kimi and GLM. Layer-by-layer diagrams, family timelines, compute estimates and the ideas behind them.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#0d1117">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LLM Atlas">
+<meta property="og:title" content="LLM Atlas">
+<meta property="og:description" content="Interactive map of open LLM architectures: layer-by-layer diagrams, family timelines, compute estimates and the ideas behind them.">
+<meta property="og:url" content="https://llm-atlas.github.io/">
+<meta property="og:image" content="https://llm-atlas.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LLM Atlas logo: a globe split into a neural network and circuit arcs">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img class="brand-logo logo-dark" src="img/logo.svg" alt="" width="26" height="26"><img class="brand-logo logo-light" src="img/logo-light.svg" alt="" width="26" height="26"><span data-i18n="app.name">LLM Atlas</span></div>
+  <div class="seg" id="views" role="tablist" aria-label="View" data-i18n-aria="nav.views">
+    <button data-view="model" role="tab" data-i18n="nav.model">Model</button>
+    <button data-view="family" role="tab" data-i18n="nav.family">Family</button>
+    <button data-view="timeline" role="tab" data-i18n="nav.timeline">Timeline</button>
+    <button data-view="compare" role="tab" data-i18n="nav.compare">Compare</button>
+    <button data-view="ideas" role="tab" data-i18n="nav.ideas">Ideas</button>
+    <button data-view="trends" role="tab" data-i18n="nav.trends">Trends</button>
+  </div>
+  <label class="field only-fam"><span data-i18n="pick.family">Family</span>
+    <select id="family"></select>
+  </label>
+  <label class="field only-model"><span data-i18n="pick.model">Model</span>
+    <select id="model"></select>
+  </label>
+  <div class="field lod only-model" title="Level of detail" data-i18n-title="level.title">
+    <span data-i18n="level.detail">Detail</span>
+    <div class="seg" id="level" role="radiogroup" aria-label="Level of detail" data-i18n-aria="level.title">
+      <button data-level="1" role="radio" data-i18n="level.1">Model</button>
+      <button data-level="2" role="radio" data-i18n="level.2">Layer</button>
+      <button data-level="3" role="radio" data-i18n="level.3">Block</button>
+      <button data-level="4" role="radio" data-i18n="level.4">Tensor</button>
+    </div>
+    <span id="level-reset" class="level-reset" hidden></span>
+  </div>
+  <div class="spacer"></div>
+  <button id="fit" class="btn only-model" title="Fit to screen" data-i18n="btn.fit" data-i18n-title="btn.fit_title">Fit</button>
+  <div class="seg lang" id="lang" role="radiogroup" aria-label="Language" data-i18n-aria="lang.label"></div>
+  <button id="help" class="btn icon" title="Guide and what's new" data-i18n-title="dr.title" aria-expanded="false" aria-controls="drawer">?</button>
+  <button id="theme" class="btn icon" title="Toggle light / dark">☀</button>
+</header>
+
+<aside id="drawer" class="drawer" hidden aria-label="Guide"></aside>
+<section id="view" class="view" hidden></section>
+<main class="layout" id="model-view">
+  <section class="canvas-wrap">
+    <div id="strips" class="strips" aria-label="Layer pattern" data-i18n-aria="strip.aria"></div>
+    <div id="canvas" class="canvas">
+      <svg id="svg" role="img" aria-label="Model architecture diagram" data-i18n-aria="canvas.aria"></svg>
+      <div id="tooltip" class="tooltip" hidden></div>
+      <div id="status" class="status"></div>
+    </div>
+    <div class="legend" id="legend"></div>
+  </section>
+  <div id="sheet-grip" class="sheet-grip" aria-hidden="true"><span></span></div>
+  <aside id="panel" class="panel"></aside>
+</main>
+
+<script>(() => { const f = window.fetch.bind(window); window.fetch = (u, o) => f(typeof u === "string" && !/^([a-z]+:|\/)/i.test(u) ? u + (u.includes("?") ? "&" : "?") + "v=58c7594244" : u, o); })();</script>
+<script src="vendor/elk.bundled.js"></script>
+<script type="module" src="js/app.js?v=58c7594244"></script>
+</body>
+</html>
