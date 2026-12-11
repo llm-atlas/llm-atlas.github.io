@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="合入 SGLang 的三个智能体优化内核：内核加速与端到端加速">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <path d="M 230.0 30 L 230.0 280" class="f-link q" style="opacity:.3"/>
+  <text x="230" y="24" text-anchor="middle" class="f-t s" xml:space="preserve">1×</text>
+  <path d="M 413.3 30 L 413.3 280" class="f-link q" style="opacity:.3"/>
+  <text x="413.333" y="24" text-anchor="middle" class="f-t s" xml:space="preserve">1.5×</text>
+  <path d="M 596.7 30 L 596.7 280" class="f-link q" style="opacity:.3"/>
+  <text x="596.667" y="24" text-anchor="middle" class="f-t s" xml:space="preserve">2×</text>
+  <text x="220" y="58" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Cosmos3 Conv3D cat/pad</text>
+  <text x="220" y="76" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">#29281 · T2V，torch.compile</text>
+  <rect x="230" y="44" width="377.667" height="18" class="f-bar"/>
+  <text x="613.667" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2.03× 内核</text>
+  <rect x="230" y="68" width="7.7" height="18" class="f-bar hl"/>
+  <text x="243.7" y="82" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.02× 端到端</text>
+  <text x="220" y="138" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Qwen-Image norm-scale-shift</text>
+  <text x="220" y="156" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">#27392 · 完整请求</text>
+  <rect x="230" y="124" width="102.3" height="18" class="f-bar"/>
+  <text x="338.3" y="138" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.28× 内核</text>
+  <rect x="230" y="148" width="45.8333" height="18" class="f-bar hl"/>
+  <text x="281.833" y="162" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.12× 端到端</text>
+  <text x="220" y="218" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">LTX-2.3 残差门</text>
+  <text x="220" y="236" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">#29361 · 对比 Triton 路径，HQ T2V</text>
+  <rect x="230" y="204" width="47.6667" height="18" class="f-bar"/>
+  <text x="283.667" y="218" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.13× 内核</text>
+  <rect x="230" y="228" width="11.7333" height="18" class="f-bar hl"/>
+  <text x="247.733" y="242" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.03× 端到端</text>
+  <text x="230" y="294" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">条形从 1×（无变化）开始 · 各为一块 B200</text>
+</svg>

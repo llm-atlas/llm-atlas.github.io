@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 365" role="img" aria-label="How much looped parameters are worth: r to the power 0.46, 0.65 with hyper-connections, against the ideal of r">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 60 270.0 L 470 270.0" class="f-link q" style="opacity:.18"/>
+  <text x="50" y="274" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1×</text>
+  <path d="M 60 235.7 L 470 235.7" class="f-link q" style="opacity:.18"/>
+  <text x="50" y="239.714" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2×</text>
+  <path d="M 60 167.1 L 470 167.1" class="f-link q" style="opacity:.18"/>
+  <text x="50" y="171.143" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">4×</text>
+  <path d="M 60 98.6 L 470 98.6" class="f-link q" style="opacity:.18"/>
+  <text x="50" y="102.571" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">6×</text>
+  <path d="M 60 30.0 L 470 30.0" class="f-link q" style="opacity:.18"/>
+  <text x="50" y="34" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">8×</text>
+  <text x="60" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1</text>
+  <text x="118.571" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2</text>
+  <text x="177.143" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">3</text>
+  <text x="235.714" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">4</text>
+  <text x="294.286" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">5</text>
+  <text x="352.857" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">6</text>
+  <text x="411.429" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">7</text>
+  <text x="470" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">8</text>
+  <text x="265" y="308" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">passes through the looped layers (r)</text>
+  <path d="M 60.0 270.0 L 65.9 266.6 L 71.7 263.1 L 77.6 259.7 L 83.4 256.3 L 89.3 252.9 L 95.1 249.4 L 101.0 246.0 L 106.9 242.6 L 112.7 239.1 L 118.6 235.7 L 124.4 232.3 L 130.3 228.9 L 136.1 225.4 L 142.0 222.0 L 147.9 218.6 L 153.7 215.1 L 159.6 211.7 L 165.4 208.3 L 171.3 204.9 L 177.1 201.4 L 183.0 198.0 L 188.9 194.6 L 194.7 191.1 L 200.6 187.7 L 206.4 184.3 L 212.3 180.9 L 218.1 177.4 L 224.0 174.0 L 229.9 170.6 L 235.7 167.1 L 241.6 163.7 L 247.4 160.3 L 253.3 156.9 L 259.1 153.4 L 265.0 150.0 L 270.9 146.6 L 276.7 143.1 L 282.6 139.7 L 288.4 136.3 L 294.3 132.9 L 300.1 129.4 L 306.0 126.0 L 311.9 122.6 L 317.7 119.1 L 323.6 115.7 L 329.4 112.3 L 335.3 108.9 L 341.1 105.4 L 347.0 102.0 L 352.9 98.6 L 358.7 95.1 L 364.6 91.7 L 370.4 88.3 L 376.3 84.9 L 382.1 81.4 L 388.0 78.0 L 393.9 74.6 L 399.7 71.1 L 405.6 67.7 L 411.4 64.3 L 417.3 60.9 L 423.1 57.4 L 429.0 54.0 L 434.9 50.6 L 440.7 47.1 L 446.6 43.7 L 452.4 40.3 L 458.3 36.9 L 464.1 33.4 L 470.0 30.0" class="f-link q"/>
+  <circle cx="235.714" cy="167.143" r="4" class="f-bar hl"/>
+  <text x="243.714" y="161.143" class="f-t b" style="font-size:12px" xml:space="preserve">4.0×</text>
+  <text x="480" y="34" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">ideal: r (new layers)</text>
+  <path d="M 60.0 270.0 L 65.9 267.8 L 71.7 265.7 L 77.6 263.6 L 83.4 261.6 L 89.3 259.7 L 95.1 257.7 L 101.0 255.9 L 106.9 254.0 L 112.7 252.2 L 118.6 250.5 L 124.4 248.8 L 130.3 247.0 L 136.1 245.4 L 142.0 243.7 L 147.9 242.1 L 153.7 240.5 L 159.6 238.9 L 165.4 237.3 L 171.3 235.8 L 177.1 234.3 L 183.0 232.8 L 188.9 231.3 L 194.7 229.8 L 200.6 228.3 L 206.4 226.9 L 212.3 225.5 L 218.1 224.0 L 224.0 222.6 L 229.9 221.2 L 235.7 219.9 L 241.6 218.5 L 247.4 217.1 L 253.3 215.8 L 259.1 214.5 L 265.0 213.1 L 270.9 211.8 L 276.7 210.5 L 282.6 209.2 L 288.4 208.0 L 294.3 206.7 L 300.1 205.4 L 306.0 204.2 L 311.9 202.9 L 317.7 201.7 L 323.6 200.4 L 329.4 199.2 L 335.3 198.0 L 341.1 196.8 L 347.0 195.6 L 352.9 194.4 L 358.7 193.2 L 364.6 192.0 L 370.4 190.9 L 376.3 189.7 L 382.1 188.5 L 388.0 187.4 L 393.9 186.2 L 399.7 185.1 L 405.6 184.0 L 411.4 182.8 L 417.3 181.7 L 423.1 180.6 L 429.0 179.5 L 434.9 178.4 L 440.7 177.3 L 446.6 176.2 L 452.4 175.1 L 458.3 174.0 L 464.1 172.9 L 470.0 171.8" class="f-link" style="stroke-width:2.6"/>
+  <circle cx="235.714" cy="219.864" r="4" class="f-bar hl"/>
+  <text x="243.714" y="213.864" class="f-t b" style="font-size:12px" xml:space="preserve">2.5×</text>
+  <text x="480" y="175.814" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">φ = 0.65, hyper-connections</text>
+  <path d="M 60.0 270.0 L 65.9 268.5 L 71.7 267.0 L 77.6 265.6 L 83.4 264.3 L 89.3 263.0 L 95.1 261.7 L 101.0 260.5 L 106.9 259.4 L 112.7 258.2 L 118.6 257.1 L 124.4 256.1 L 130.3 255.0 L 136.1 254.0 L 142.0 253.0 L 147.9 252.0 L 153.7 251.1 L 159.6 250.1 L 165.4 249.2 L 171.3 248.3 L 177.1 247.5 L 183.0 246.6 L 188.9 245.7 L 194.7 244.9 L 200.6 244.1 L 206.4 243.3 L 212.3 242.5 L 218.1 241.7 L 224.0 240.9 L 229.9 240.2 L 235.7 239.4 L 241.6 238.7 L 247.4 237.9 L 253.3 237.2 L 259.1 236.5 L 265.0 235.8 L 270.9 235.1 L 276.7 234.4 L 282.6 233.7 L 288.4 233.1 L 294.3 232.4 L 300.1 231.7 L 306.0 231.1 L 311.9 230.4 L 317.7 229.8 L 323.6 229.2 L 329.4 228.6 L 335.3 227.9 L 341.1 227.3 L 347.0 226.7 L 352.9 226.1 L 358.7 225.5 L 364.6 224.9 L 370.4 224.3 L 376.3 223.8 L 382.1 223.2 L 388.0 222.6 L 393.9 222.0 L 399.7 221.5 L 405.6 220.9 L 411.4 220.4 L 417.3 219.8 L 423.1 219.3 L 429.0 218.7 L 434.9 218.2 L 440.7 217.7 L 446.6 217.1 L 452.4 216.6 L 458.3 216.1 L 464.1 215.6 L 470.0 215.1" class="f-link" style="opacity:.6"/>
+  <circle cx="235.714" cy="239.413" r="4" class="f-bar hl"/>
+  <text x="243.714" y="233.413" class="f-t b" style="font-size:12px" xml:space="preserve">1.9×</text>
+  <text x="480" y="219.051" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">φ = 0.46, plain loop</text>
+  <text x="60" y="328" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Curves are r^φ from the iso-depth scaling law: looped parameters count like unique</text>
+  <text x="60" y="342" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">parameters times r^φ. At 4 passes a plain loop is worth about 1.9× its parameters,</text>
+  <text x="60" y="356" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">not 4×. Fitted on models up to about 1B.</text>
+</svg>

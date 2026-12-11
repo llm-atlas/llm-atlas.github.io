@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="How an agent-written kernel reaches production: benchmark, library, engine, fleet, with the gate at each step">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="14" y="60" width="160" height="56" class="f-box"/>
+  <text x="94" y="85" text-anchor="middle" class="f-t b" xml:space="preserve">Benchmark</text>
+  <text x="94" y="101" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelBench, SOL-ExecBench</text>
+  <rect x="14" y="140" width="160" height="120" class="f-box" style="opacity:.6"/>
+  <text x="22" y="158" class="f-t s" style="font-size:10px" xml:space="preserve">GATE</text>
+  <text x="22" y="178" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">hidden tests</text>
+  <text x="22" y="195" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">speed-of-light check</text>
+  <text x="22" y="212" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">isolated timing</text>
+  <rect x="200" y="60" width="160" height="56" class="f-box"/>
+  <text x="280" y="85" text-anchor="middle" class="f-t b" xml:space="preserve">Library</text>
+  <text x="280" y="101" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FlashInfer, AITER, sgl-kernel</text>
+  <path d="M 174.0 88.0 L 198.0 88.0 M 191.7 91.0 L 198.0 88.0 L 191.7 85.0" class="f-link"/>
+  <rect x="200" y="140" width="160" height="120" class="f-box" style="opacity:.6"/>
+  <text x="208" y="158" class="f-t s" style="font-size:10px" xml:space="preserve">GATE</text>
+  <text x="208" y="178" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">production shapes</text>
+  <text x="208" y="195" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">same ABI as baseline</text>
+  <text x="208" y="212" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">code review</text>
+  <rect x="386" y="60" width="160" height="56" class="f-box hl"/>
+  <text x="466" y="85" text-anchor="middle" class="f-t b" xml:space="preserve">Engine</text>
+  <text x="466" y="101" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">SGLang, vLLM, RSInfer</text>
+  <path d="M 360.0 88.0 L 384.0 88.0 M 377.7 91.0 L 384.0 88.0 L 377.7 85.0" class="f-link"/>
+  <rect x="386" y="140" width="160" height="120" class="f-box" style="opacity:.6"/>
+  <text x="394" y="158" class="f-t s" style="font-size:10px" xml:space="preserve">GATE</text>
+  <text x="394" y="178" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">profiler attribution</text>
+  <text x="394" y="195" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">real model runs</text>
+  <text x="394" y="212" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">end-to-end benchmark</text>
+  <rect x="572" y="60" width="160" height="56" class="f-box"/>
+  <text x="652" y="85" text-anchor="middle" class="f-t b" xml:space="preserve">Fleet</text>
+  <text x="652" y="101" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">a provider's servers</text>
+  <path d="M 546.0 88.0 L 570.0 88.0 M 563.7 91.0 L 570.0 88.0 L 563.7 85.0" class="f-link"/>
+  <rect x="572" y="140" width="160" height="120" class="f-box" style="opacity:.6"/>
+  <text x="580" y="158" class="f-t s" style="font-size:10px" xml:space="preserve">GATE</text>
+  <text x="580" y="178" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">canary traffic</text>
+  <text x="580" y="195" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">accuracy checks</text>
+  <text x="580" y="212" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">rollback path</text>
+  <text x="14" y="30" class="f-t b" xml:space="preserve">From candidate to fleet</text>
+  <text x="14" y="290" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Each step tests something the previous one cannot see. Most agent kernels stop at the first or second.</text>
+</svg>

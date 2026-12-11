@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 364" role="img" aria-label="每种语言的常规层级，以及它让程序员下探或从上层进入的方式">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <text x="16" y="80" class="f-t s" xml:space="preserve">计算图</text>
+  <path d="M 16 104 L 744 104" class="f-link q" style="opacity:.35"/>
+  <text x="16" y="136" class="f-t s" xml:space="preserve">Tile</text>
+  <path d="M 16 160 L 744 160" class="f-link q" style="opacity:.35"/>
+  <text x="16" y="192" class="f-t s" xml:space="preserve">Tile + 存储</text>
+  <path d="M 16 216 L 744 216" class="f-link q" style="opacity:.35"/>
+  <text x="16" y="248" class="f-t s" xml:space="preserve">布局、线程</text>
+  <path d="M 16 272 L 744 272" class="f-link q" style="opacity:.35"/>
+  <text x="16" y="304" class="f-t s" xml:space="preserve">PTX / ISA</text>
+  <path d="M 16 328 L 744 328" class="f-link q" style="opacity:.35"/>
+  <text x="224" y="32" text-anchor="middle" class="f-t b" xml:space="preserve">Triton</text>
+  <path d="M 224.0 154.0 L 224.0 225.0 M 221.0 218.7 L 224.0 225.0 L 227.0 218.7" class="f-link"/>
+  <path d="M 224.0 266.0 L 224.0 281.0 M 221.0 274.7 L 224.0 281.0 L 227.0 274.7" class="f-link"/>
+  <path d="M 224.0 98.0 L 224.0 113.0 M 221.0 106.7 L 224.0 113.0 L 227.0 106.7" class="f-link q"/>
+  <rect x="154" y="58" width="140" height="40" class="f-q"/>
+  <text x="224" y="75" text-anchor="middle" class="f-t b" xml:space="preserve">torch.compile</text>
+  <text x="224" y="91" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Helion</text>
+  <rect x="154" y="114" width="140" height="40" class="f-box hl"/>
+  <text x="224" y="139" text-anchor="middle" class="f-t b" xml:space="preserve">Triton</text>
+  <rect x="154" y="226" width="140" height="40" class="f-box"/>
+  <text x="224" y="243" text-anchor="middle" class="f-t b" xml:space="preserve">Gluon · TLX</text>
+  <text x="224" y="259" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TLE-Struct</text>
+  <rect x="154" y="282" width="140" height="40" class="f-box"/>
+  <text x="224" y="299" text-anchor="middle" class="f-t b" xml:space="preserve">内联汇编</text>
+  <text x="224" y="315" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TLE-Raw</text>
+  <text x="372" y="32" text-anchor="middle" class="f-t b" xml:space="preserve">TileLang</text>
+  <path d="M 372.0 210.0 L 372.0 225.0 M 369.0 218.7 L 372.0 225.0 L 375.0 218.7" class="f-link"/>
+  <path d="M 372.0 266.0 L 372.0 281.0 M 369.0 274.7 L 372.0 281.0 L 375.0 274.7" class="f-link"/>
+  <rect x="302" y="170" width="140" height="40" class="f-box hl"/>
+  <text x="372" y="195" text-anchor="middle" class="f-t b" xml:space="preserve">TileLang</text>
+  <rect x="302" y="226" width="140" height="40" class="f-box"/>
+  <text x="372" y="243" text-anchor="middle" class="f-t b" xml:space="preserve">线程级</text>
+  <text x="372" y="259" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">T 代码</text>
+  <rect x="302" y="282" width="140" height="40" class="f-box"/>
+  <text x="372" y="299" text-anchor="middle" class="f-t b" xml:space="preserve">内联 CUDA</text>
+  <text x="372" y="315" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">源码</text>
+  <text x="520" y="32" text-anchor="middle" class="f-t b" xml:space="preserve">CuTe DSL</text>
+  <path d="M 520.0 266.0 L 520.0 281.0 M 517.0 274.7 L 520.0 281.0 L 523.0 274.7" class="f-link"/>
+  <path d="M 520.0 154.0 L 520.0 225.0 M 517.0 218.7 L 520.0 225.0 L 523.0 218.7" class="f-link q"/>
+  <rect x="450" y="114" width="140" height="40" class="f-q"/>
+  <text x="520" y="131" text-anchor="middle" class="f-t b" xml:space="preserve">Inductor GEMM</text>
+  <text x="520" y="147" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">cutlass_api</text>
+  <rect x="450" y="226" width="140" height="40" class="f-box hl"/>
+  <text x="520" y="243" text-anchor="middle" class="f-t b" xml:space="preserve">CuTe DSL</text>
+  <text x="520" y="259" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FlyDSL</text>
+  <rect x="450" y="282" width="140" height="40" class="f-box"/>
+  <text x="520" y="299" text-anchor="middle" class="f-t b" xml:space="preserve">内联 PTX</text>
+  <text x="520" y="315" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">底层原语</text>
+  <text x="668" y="32" text-anchor="middle" class="f-t b" xml:space="preserve">cuTile</text>
+  <path d="M 668.0 154.0 L 668.0 225.0 M 665.0 218.7 L 668.0 225.0 L 671.0 218.7" class="f-link"/>
+  <path d="M 668.0 266.0 L 668.0 281.0 M 665.0 274.7 L 668.0 281.0 L 671.0 274.7" class="f-link"/>
+  <rect x="598" y="114" width="140" height="40" class="f-box hl"/>
+  <text x="668" y="139" text-anchor="middle" class="f-t b" xml:space="preserve">cuTile</text>
+  <rect x="598" y="226" width="140" height="40" class="f-box"/>
+  <text x="668" y="243" text-anchor="middle" class="f-t b" xml:space="preserve">调用 SIMT</text>
+  <text x="668" y="259" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">库函数</text>
+  <rect x="598" y="282" width="140" height="40" class="f-box"/>
+  <text x="668" y="307" text-anchor="middle" class="f-t b" xml:space="preserve">—</text>
+  <rect x="16" y="344" width="16" height="12" class="f-box hl"/>
+  <text x="40" y="354" class="f-t s" xml:space="preserve">常规层级</text>
+  <rect x="250" y="344" width="16" height="12" class="f-box"/>
+  <text x="274" y="354" class="f-t s" xml:space="preserve">向下的出口</text>
+  <rect x="470" y="344" width="16" height="12" class="f-q"/>
+  <text x="494" y="354" class="f-t s" xml:space="preserve">从上层进入</text>
+</svg>

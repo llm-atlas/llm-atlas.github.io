@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-label="What carries over from CUDA to another GPU, and what the agent must be told">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="200" y="26" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">Carries over</text>
+  <rect x="30" y="44" width="340" height="46" class="f-box"/>
+  <text x="200" y="64" text-anchor="middle" class="f-t b" xml:space="preserve">Threads, blocks, shared memory</text>
+  <text x="200" y="80" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">the SIMT model itself</text>
+  <rect x="30" y="98" width="340" height="46" class="f-box"/>
+  <text x="200" y="118" text-anchor="middle" class="f-t b" xml:space="preserve">Triton and PyTorch code</text>
+  <text x="200" y="134" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">one source, several back ends</text>
+  <rect x="30" y="152" width="340" height="46" class="f-box"/>
+  <text x="200" y="172" text-anchor="middle" class="f-t b" xml:space="preserve">CUDA kernels as references</text>
+  <text x="200" y="188" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">a target and a test to port from</text>
+  <rect x="30" y="206" width="340" height="46" class="f-box"/>
+  <text x="200" y="226" text-anchor="middle" class="f-t b" xml:space="preserve">Tiling, fusion, pipelining</text>
+  <text x="200" y="242" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">the ideas, not the numbers</text>
+  <rect x="30" y="260" width="340" height="46" class="f-box"/>
+  <text x="200" y="280" text-anchor="middle" class="f-t b" xml:space="preserve">The measure-and-fix loop</text>
+  <text x="200" y="296" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">compile, test, time, profile</text>
+  <text x="560" y="26" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">Must be told</text>
+  <rect x="390" y="44" width="340" height="46" class="f-box hl"/>
+  <text x="560" y="64" text-anchor="middle" class="f-t b" xml:space="preserve">Warp width and occupancy</text>
+  <text x="560" y="80" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">64 lanes on AMD's data-centre GPUs</text>
+  <rect x="390" y="98" width="340" height="46" class="f-box hl"/>
+  <text x="560" y="118" text-anchor="middle" class="f-t b" xml:space="preserve">Local memory and registers</text>
+  <text x="560" y="134" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">sizes, banks, register-file modes</text>
+  <rect x="390" y="152" width="340" height="46" class="f-box hl"/>
+  <text x="560" y="172" text-anchor="middle" class="f-t b" xml:space="preserve">Matrix instructions</text>
+  <text x="560" y="188" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AMD MFMA, Intel DPAS, each vendor's own</text>
+  <rect x="390" y="206" width="340" height="46" class="f-box hl"/>
+  <text x="560" y="226" text-anchor="middle" class="f-t b" xml:space="preserve">Cache and chiplet layout</text>
+  <text x="560" y="242" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">where a swizzle pays (SwizzlePerf)</text>
+  <rect x="390" y="260" width="340" height="46" class="f-box hl"/>
+  <text x="560" y="280" text-anchor="middle" class="f-t b" xml:space="preserve">Compiler and API quirks</text>
+  <text x="560" y="296" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">names, flags, known bugs</text>
+</svg>

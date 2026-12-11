@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-label="Decision guide: whether to train a kernel model for a new GPU">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="20" y="30" width="260" height="52" class="f-box"/>
+  <text x="150" y="61" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">Strict test environment ready?</text>
+  <rect x="420" y="30" width="320" height="52" class="f-box"/>
+  <text x="580" y="53" text-anchor="middle" class="f-t b" xml:space="preserve">Build it first</text>
+  <text x="580" y="69" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">step 1; no agent is trustworthy without it</text>
+  <path d="M 280.0 56.0 L 418.0 56.0 M 411.7 59.0 L 418.0 56.0 L 411.7 53.0" class="f-link"/>
+  <text x="292" y="50" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">no</text>
+  <path d="M 150.0 82.0 L 150.0 118.0 M 147.0 111.7 L 150.0 118.0 L 153.0 111.7" class="f-link"/>
+  <text x="158" y="104" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">yes</text>
+  <rect x="20" y="120" width="260" height="52" class="f-box"/>
+  <text x="150" y="151" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">Outside frontier models allowed?</text>
+  <rect x="420" y="120" width="320" height="52" class="f-box"/>
+  <text x="580" y="143" text-anchor="middle" class="f-t b" xml:space="preserve">Open-weight model in the harness</text>
+  <text x="580" y="159" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">then plan to fine-tune and reinforce</text>
+  <path d="M 280.0 146.0 L 418.0 146.0 M 411.7 149.0 L 418.0 146.0 L 411.7 143.0" class="f-link"/>
+  <text x="292" y="140" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">no</text>
+  <path d="M 150.0 172.0 L 150.0 208.0 M 147.0 201.7 L 150.0 208.0 L 153.0 201.7" class="f-link"/>
+  <text x="158" y="194" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">yes</text>
+  <rect x="20" y="210" width="260" height="52" class="f-box"/>
+  <text x="150" y="241" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">Many operators, or local runs needed?</text>
+  <rect x="420" y="210" width="320" height="52" class="f-box hl"/>
+  <text x="580" y="233" text-anchor="middle" class="f-t b" xml:space="preserve">Frontier model + harness</text>
+  <text x="580" y="249" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">the default; log every verified run</text>
+  <path d="M 280.0 236.0 L 418.0 236.0 M 411.7 239.0 L 418.0 236.0 L 411.7 233.0" class="f-link"/>
+  <text x="292" y="230" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">no</text>
+  <path d="M 150.0 262.0 L 150.0 296.0 M 147.0 289.7 L 150.0 296.0 L 153.0 289.7" class="f-link"/>
+  <text x="158" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">yes</text>
+  <rect x="20" y="298" width="720" height="52" class="f-box"/>
+  <text x="380" y="321" text-anchor="middle" class="f-t b" xml:space="preserve">Add data, fine-tuning and RL</text>
+  <text x="380" y="337" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">train for volume; keep a frontier model for the hottest kernels</text>
+</svg>

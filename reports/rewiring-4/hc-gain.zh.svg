@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="残差中的信号增益：普通残差为 1，无约束超连接峰值约 3000，mHC 至多为 1">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 240.0 40 L 240.0 200" class="f-link q" style="opacity:.25"/>
+  <text x="240" y="216" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1</text>
+  <path d="M 340.0 40 L 340.0 200" class="f-link q" style="opacity:.25"/>
+  <text x="340" y="216" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">10</text>
+  <path d="M 440.0 40 L 440.0 200" class="f-link q" style="opacity:.25"/>
+  <text x="440" y="216" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">100</text>
+  <path d="M 540.0 40 L 540.0 200" class="f-link q" style="opacity:.25"/>
+  <text x="540" y="216" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1000</text>
+  <path d="M 640.0 40 L 640.0 200" class="f-link q" style="opacity:.25"/>
+  <text x="640" y="216" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">10⁴</text>
+  <text x="228" y="68" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">普通残差</text>
+  <rect x="240" y="54" width="6" height="22" class="f-bar"/>
+  <text x="254" y="70" class="f-t b" style="font-size:12px" xml:space="preserve">1（恒等）</text>
+  <text x="228" y="116" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">超连接</text>
+  <rect x="240" y="102" width="347.712" height="22" class="f-bar"/>
+  <text x="595.712" y="118" class="f-t b" style="font-size:12px" xml:space="preserve">峰值约 3000（27B 实验）</text>
+  <text x="228" y="164" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">mHC</text>
+  <rect x="240" y="150" width="6" height="22" class="f-bar hl"/>
+  <text x="254" y="166" class="f-t b" style="font-size:12px" xml:space="preserve">按构造 ≤ 1</text>
+  <text x="440" y="236" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">复合残差映射的最大增益（对数刻度）</text>
+  <text x="20" y="264" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">DeepSeek 测量了无约束超连接中逐层相乘的混合矩阵能把信号放大多少。mHC 让每个混合矩阵成为双随机矩阵，所以</text>
+  <text x="20" y="278" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">乘积不会放大。</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" role="img" aria-label="内核智能体的基本循环：规格、生成、编译、测试、计时、剖析、修改">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="20" y="70" width="104" height="56" class="f-box"/>
+  <text x="72" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">规格</text>
+  <text x="72" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">PyTorch 参考实现</text>
+  <rect x="140" y="70" width="104" height="56" class="f-box"/>
+  <text x="192" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">生成</text>
+  <text x="192" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">LLM 写内核</text>
+  <path d="M 124.0 98.0 L 138.0 98.0 M 131.7 101.0 L 138.0 98.0 L 131.7 95.0" class="f-link"/>
+  <rect x="260" y="70" width="104" height="56" class="f-box"/>
+  <text x="312" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">编译</text>
+  <text x="312" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">返回错误</text>
+  <path d="M 244.0 98.0 L 258.0 98.0 M 251.7 101.0 L 258.0 98.0 L 251.7 95.0" class="f-link"/>
+  <rect x="380" y="70" width="104" height="56" class="f-box hl"/>
+  <text x="432" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">测试</text>
+  <text x="432" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">对比参考</text>
+  <path d="M 364.0 98.0 L 378.0 98.0 M 371.7 101.0 L 378.0 98.0 L 371.7 95.0" class="f-link"/>
+  <rect x="500" y="70" width="104" height="56" class="f-box"/>
+  <text x="552" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">计时</text>
+  <text x="552" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">对比基线</text>
+  <path d="M 484.0 98.0 L 498.0 98.0 M 491.7 101.0 L 498.0 98.0 L 491.7 95.0" class="f-link"/>
+  <rect x="620" y="70" width="104" height="56" class="f-box hl"/>
+  <text x="672" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">剖析</text>
+  <text x="672" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">NCU、roofline</text>
+  <path d="M 604.0 98.0 L 618.0 98.0 M 611.7 101.0 L 618.0 98.0 L 611.7 95.0" class="f-link"/>
+  <path d="M 672 126 L 672 170 L 192 170 L 192 130" class="f-link"/>
+  <path d="M 192.0 150.0 L 192.0 129.0 M 195.0 135.3 L 192.0 129.0 L 189.0 135.3" class="f-link"/>
+  <text x="432" y="188" text-anchor="middle" class="f-t b" xml:space="preserve">带着学到的东西修改</text>
+  <path d="M 312 70 L 312 40" class="f-link q"/>
+  <text x="312" y="32" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">编译失败</text>
+  <path d="M 432 70 L 432 40" class="f-link q"/>
+  <text x="432" y="32" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">输出错误</text>
+  <path d="M 552 70 L 552 40" class="f-link q"/>
+  <text x="552" y="32" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">更慢</text>
+  <text x="20" y="240" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">每个出口都带着原因回到“生成”。</text>
+  <text x="20" y="258" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">循环在时间、token 或轮数预算用完时停止。</text>
+  <rect x="560" y="216" width="180" height="50" class="f-q"/>
+  <text x="650" y="238" text-anchor="middle" class="f-t b" xml:space="preserve">最好的内核</text>
+  <text x="650" y="254" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">正确且最快</text>
+  <path d="M 600.0 126.0 L 640.0 214.0 M 634.6 209.5 L 640.0 214.0 L 640.2 207.0" class="f-link q"/>
+</svg>

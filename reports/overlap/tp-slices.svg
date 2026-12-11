@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="Tensor parallel: a GEMM followed by its all-reduce, against the same work cut into four slices that overlap">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_systems.py -->
+  <text x="20" y="24" class="f-t b">In sequence</text>
+  <text x="140" y="49" text-anchor="end" class="f-t s">SMs</text>
+  <text x="140" y="75" text-anchor="end" class="f-t s">link</text>
+  <rect x="150" y="36" width="256" height="18" class="f-q"/>
+  <text x="278" y="50" text-anchor="middle" class="f-t b">GEMM</text>
+  <rect x="406" y="62" width="256" height="18" class="f-box hl"/>
+  <text x="534" y="76" text-anchor="middle" class="f-t b">all-reduce</text>
+  <rect x="662" y="36" width="64" height="18" class="f-q"/>
+  <text x="694" y="50" text-anchor="middle" class="f-t b">next op</text>
+  <text x="20" y="144" class="f-t b">Sliced: slice k is reduced while slice k+1 computes</text>
+  <text x="140" y="169" text-anchor="end" class="f-t s">SMs</text>
+  <text x="140" y="195" text-anchor="end" class="f-t s">link</text>
+  <rect x="150" y="156" width="61" height="18" class="f-q"/>
+  <text x="180.5" y="170" text-anchor="middle" class="f-t b">GEMM 1</text>
+  <rect x="214" y="182" width="61" height="18" class="f-box hl"/>
+  <text x="244.5" y="196" text-anchor="middle" class="f-t b">AR 1</text>
+  <rect x="214" y="156" width="61" height="18" class="f-q"/>
+  <text x="244.5" y="170" text-anchor="middle" class="f-t b">GEMM 2</text>
+  <rect x="278" y="182" width="61" height="18" class="f-box hl"/>
+  <text x="308.5" y="196" text-anchor="middle" class="f-t b">AR 2</text>
+  <rect x="278" y="156" width="61" height="18" class="f-q"/>
+  <text x="308.5" y="170" text-anchor="middle" class="f-t b">GEMM 3</text>
+  <rect x="342" y="182" width="61" height="18" class="f-box hl"/>
+  <text x="372.5" y="196" text-anchor="middle" class="f-t b">AR 3</text>
+  <rect x="342" y="156" width="61" height="18" class="f-q"/>
+  <text x="372.5" y="170" text-anchor="middle" class="f-t b">GEMM 4</text>
+  <rect x="406" y="182" width="61" height="18" class="f-box hl"/>
+  <text x="436.5" y="196" text-anchor="middle" class="f-t b">AR 4</text>
+  <rect x="470" y="156" width="64" height="18" class="f-q"/>
+  <text x="502" y="170" text-anchor="middle" class="f-t b">next op</text>
+  <path d="M 534 216 L 726 216" class="f-link"/>
+  <path d="M 534 211 L 534 221 M 726 211 L 726 221" class="f-link"/>
+  <text x="630" y="236" text-anchor="middle" class="f-t s">hidden</text>
+  <text x="20" y="290" class="f-t s">The last slice's transfer stays exposed; smaller slices hide more</text>
+  <text x="20" y="308" class="f-t s">but each one runs less efficiently (Part 2).</text>
+  <rect x="20" y="326" width="18" height="12" class="f-q"/>
+  <text x="44" y="336" class="f-t s">compute</text>
+  <rect x="119.2" y="326" width="18" height="12" class="f-box hl"/>
+  <text x="143.2" y="336" class="f-t s">transfer</text>
+  <text x="740" y="336" text-anchor="end" class="f-t s">schematic; time →</text>
+</svg>

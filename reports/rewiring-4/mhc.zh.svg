@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="mHC：四条残差流；块读取它们的混合，把输出写回所有流，流之间用双随机矩阵混合">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <rect x="60" y="40" width="14" height="230" class="f-bar hl" style="opacity:.85"/>
+  <rect x="86" y="40" width="14" height="230" class="f-bar" style="opacity:.85"/>
+  <rect x="112" y="40" width="14" height="230" class="f-bar" style="opacity:.85"/>
+  <rect x="138" y="40" width="14" height="230" class="f-bar" style="opacity:.85"/>
+  <text x="54" y="30" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">n = 4 条流</text>
+  <rect x="190" y="200" width="210" height="40" class="f-box"/>
+  <text x="295" y="217" text-anchor="middle" class="f-t b" xml:space="preserve">读</text>
+  <text x="295" y="233" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">混合各流 → 输入</text>
+  <rect x="190" y="130" width="210" height="40" class="f-box hl"/>
+  <text x="295" y="155" text-anchor="middle" class="f-t b" xml:space="preserve">注意力或 MLP</text>
+  <rect x="190" y="60" width="210" height="40" class="f-box"/>
+  <text x="295" y="77" text-anchor="middle" class="f-t b" xml:space="preserve">写</text>
+  <text x="295" y="93" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">把输出分到各流</text>
+  <path d="M 160.0 220.0 L 188.0 220.0 M 181.7 223.0 L 188.0 220.0 L 181.7 217.0" class="f-link"/>
+  <path d="M 295.0 200.0 L 295.0 172.0 M 298.0 178.3 L 295.0 172.0 L 292.0 178.3" class="f-link"/>
+  <path d="M 295.0 130.0 L 295.0 102.0 M 298.0 108.3 L 295.0 102.0 L 292.0 108.3" class="f-link"/>
+  <path d="M 188.0 80.0 L 162.0 80.0 M 168.3 77.0 L 162.0 80.0 L 168.3 83.0" class="f-link"/>
+  <text x="500" y="56" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">流间混合（n × n）</text>
+  <rect x="440" y="70" width="27" height="27" class="f-bar hl" style="opacity:0.98"/>
+  <rect x="470" y="70" width="27" height="27" class="f-bar hl" style="opacity:0.38"/>
+  <rect x="500" y="70" width="27" height="27" class="f-bar hl" style="opacity:0.45"/>
+  <rect x="530" y="70" width="27" height="27" class="f-bar hl" style="opacity:0.30"/>
+  <rect x="440" y="100" width="27" height="27" class="f-bar hl" style="opacity:0.45"/>
+  <rect x="470" y="100" width="27" height="27" class="f-bar hl" style="opacity:0.90"/>
+  <rect x="500" y="100" width="27" height="27" class="f-bar hl" style="opacity:0.30"/>
+  <rect x="530" y="100" width="27" height="27" class="f-bar hl" style="opacity:0.45"/>
+  <rect x="440" y="130" width="27" height="27" class="f-bar hl" style="opacity:0.30"/>
+  <rect x="470" y="130" width="27" height="27" class="f-bar hl" style="opacity:0.53"/>
+  <rect x="500" y="130" width="27" height="27" class="f-bar hl" style="opacity:0.83"/>
+  <rect x="530" y="130" width="27" height="27" class="f-bar hl" style="opacity:0.45"/>
+  <rect x="440" y="160" width="27" height="27" class="f-bar hl" style="opacity:0.38"/>
+  <rect x="470" y="160" width="27" height="27" class="f-bar hl" style="opacity:0.30"/>
+  <rect x="500" y="160" width="27" height="27" class="f-bar hl" style="opacity:0.53"/>
+  <rect x="530" y="160" width="27" height="27" class="f-bar hl" style="opacity:0.90"/>
+  <text x="440" y="210" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">用 Sinkhorn 迭代投影，使每行每列之和都为</text>
+  <text x="440" y="224" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">1。</text>
+  <text x="20" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">超连接自由地学习这三个映射。mHC 把流间混合矩阵约束为双随机矩阵，恢复了普通残差那样近似恒等的性质。</text>
+  <text x="20" y="314" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">DeepSeek 报告在 n = 4、使用融合内核时，训练时间多 6.7%。</text>
+</svg>

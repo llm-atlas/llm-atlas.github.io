@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" role="img" aria-label="Which projects write kernels in Triton, TileLang, CuTe DSL, FlyDSL and cuTile">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <text x="280" y="34" text-anchor="middle" class="f-t b" xml:space="preserve">Triton</text>
+  <text x="380" y="34" text-anchor="middle" class="f-t b" xml:space="preserve">TileLang</text>
+  <text x="480" y="34" text-anchor="middle" class="f-t b" xml:space="preserve">CuTe DSL</text>
+  <text x="580" y="34" text-anchor="middle" class="f-t b" xml:space="preserve">FlyDSL</text>
+  <text x="680" y="34" text-anchor="middle" class="f-t b" xml:space="preserve">cuTile</text>
+  <text x="216" y="67" text-anchor="end" class="f-t s" xml:space="preserve">PyTorch Inductor</text>
+  <path d="M 20 74 L 730 74" class="f-link q" style="opacity:.25"/>
+  <rect x="273" y="56" width="14" height="14" class="f-bar hl"/>
+  <rect x="473" y="56" width="14" height="14" class="f-bar hl"/>
+  <rect x="573" y="56" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="89" text-anchor="end" class="f-t s" xml:space="preserve">vLLM</text>
+  <path d="M 20 96 L 730 96" class="f-link q" style="opacity:.25"/>
+  <rect x="273" y="78" width="14" height="14" class="f-bar hl"/>
+  <rect x="473" y="78" width="14" height="14" class="f-box hl"/>
+  <rect x="573" y="78" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="111" text-anchor="end" class="f-t s" xml:space="preserve">SGLang</text>
+  <path d="M 20 118 L 730 118" class="f-link q" style="opacity:.25"/>
+  <rect x="273" y="100" width="14" height="14" class="f-bar hl"/>
+  <rect x="373" y="100" width="14" height="14" class="f-bar hl"/>
+  <rect x="473" y="100" width="14" height="14" class="f-box hl"/>
+  <text x="216" y="133" text-anchor="end" class="f-t s" xml:space="preserve">Megatron / TE</text>
+  <path d="M 20 140 L 730 140" class="f-link q" style="opacity:.25"/>
+  <rect x="473" y="122" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="155" text-anchor="end" class="f-t s" xml:space="preserve">Unsloth · Liger</text>
+  <path d="M 20 162 L 730 162" class="f-link q" style="opacity:.25"/>
+  <rect x="273" y="144" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="177" text-anchor="end" class="f-t s" xml:space="preserve">FlashInfer</text>
+  <path d="M 20 184 L 730 184" class="f-link q" style="opacity:.25"/>
+  <rect x="473" y="166" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="199" text-anchor="end" class="f-t s" xml:space="preserve">FA4 · QuACK</text>
+  <path d="M 20 206 L 730 206" class="f-link q" style="opacity:.25"/>
+  <rect x="473" y="188" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="221" text-anchor="end" class="f-t s" xml:space="preserve">FLA</text>
+  <path d="M 20 228 L 730 228" class="f-link q" style="opacity:.25"/>
+  <rect x="273" y="210" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="243" text-anchor="end" class="f-t s" xml:space="preserve">DeepSeek TileKernels</text>
+  <path d="M 20 250 L 730 250" class="f-link q" style="opacity:.25"/>
+  <rect x="373" y="232" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="265" text-anchor="end" class="f-t s" xml:space="preserve">Miles (RL)</text>
+  <path d="M 20 272 L 730 272" class="f-link q" style="opacity:.25"/>
+  <rect x="373" y="254" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="287" text-anchor="end" class="f-t s" xml:space="preserve">FlagGems</text>
+  <path d="M 20 294 L 730 294" class="f-link q" style="opacity:.25"/>
+  <rect x="273" y="276" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="309" text-anchor="end" class="f-t s" xml:space="preserve">AMD AITER</text>
+  <path d="M 20 316 L 730 316" class="f-link q" style="opacity:.25"/>
+  <rect x="273" y="298" width="14" height="14" class="f-bar hl"/>
+  <rect x="573" y="298" width="14" height="14" class="f-bar hl"/>
+  <text x="216" y="331" text-anchor="end" class="f-t s" xml:space="preserve">NVIDIA TileGym</text>
+  <path d="M 20 338 L 730 338" class="f-link q" style="opacity:.25"/>
+  <rect x="673" y="320" width="14" height="14" class="f-bar hl"/>
+  <rect x="230" y="351" width="14" height="14" class="f-bar hl"/>
+  <text x="252" y="362" class="f-t s" xml:space="preserve">kernels written in it</text>
+  <rect x="480" y="351" width="14" height="14" class="f-box hl"/>
+  <text x="502" y="362" class="f-t s" xml:space="preserve">used through a library</text>
+</svg>

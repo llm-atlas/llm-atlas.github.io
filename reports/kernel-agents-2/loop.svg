@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" role="img" aria-label="The basic kernel-agent loop: specification, generate, compile, test, time, profile, revise">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="20" y="70" width="104" height="56" class="f-box"/>
+  <text x="72" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">Spec</text>
+  <text x="72" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">PyTorch reference</text>
+  <rect x="140" y="70" width="104" height="56" class="f-box"/>
+  <text x="192" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">Generate</text>
+  <text x="192" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">LLM writes kernel</text>
+  <path d="M 124.0 98.0 L 138.0 98.0 M 131.7 101.0 L 138.0 98.0 L 131.7 95.0" class="f-link"/>
+  <rect x="260" y="70" width="104" height="56" class="f-box"/>
+  <text x="312" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">Compile</text>
+  <text x="312" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">errors back</text>
+  <path d="M 244.0 98.0 L 258.0 98.0 M 251.7 101.0 L 258.0 98.0 L 251.7 95.0" class="f-link"/>
+  <rect x="380" y="70" width="104" height="56" class="f-box hl"/>
+  <text x="432" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">Test</text>
+  <text x="432" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">vs reference</text>
+  <path d="M 364.0 98.0 L 378.0 98.0 M 371.7 101.0 L 378.0 98.0 L 371.7 95.0" class="f-link"/>
+  <rect x="500" y="70" width="104" height="56" class="f-box"/>
+  <text x="552" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">Time</text>
+  <text x="552" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">vs baseline</text>
+  <path d="M 484.0 98.0 L 498.0 98.0 M 491.7 101.0 L 498.0 98.0 L 491.7 95.0" class="f-link"/>
+  <rect x="620" y="70" width="104" height="56" class="f-box hl"/>
+  <text x="672" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">Profile</text>
+  <text x="672" y="111" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">NCU, roofline</text>
+  <path d="M 604.0 98.0 L 618.0 98.0 M 611.7 101.0 L 618.0 98.0 L 611.7 95.0" class="f-link"/>
+  <path d="M 672 126 L 672 170 L 192 170 L 192 130" class="f-link"/>
+  <path d="M 192.0 150.0 L 192.0 129.0 M 195.0 135.3 L 192.0 129.0 L 189.0 135.3" class="f-link"/>
+  <text x="432" y="188" text-anchor="middle" class="f-t b" xml:space="preserve">revise with what was learned</text>
+  <path d="M 312 70 L 312 40" class="f-link q"/>
+  <text x="312" y="32" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">does not build</text>
+  <path d="M 432 70 L 432 40" class="f-link q"/>
+  <text x="432" y="32" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">wrong output</text>
+  <path d="M 552 70 L 552 40" class="f-link q"/>
+  <text x="552" y="32" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">slower</text>
+  <text x="20" y="240" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Every exit goes back to Generate with the reason attached.</text>
+  <text x="20" y="258" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">The loop stops at a time, token or round budget.</text>
+  <rect x="560" y="216" width="180" height="50" class="f-q"/>
+  <text x="650" y="238" text-anchor="middle" class="f-t b" xml:space="preserve">Best kernel</text>
+  <text x="650" y="254" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">correct and fastest</text>
+  <path d="M 600.0 126.0 L 640.0 214.0 M 634.6 209.5 L 640.0 214.0 L 640.2 207.0" class="f-link q"/>
+</svg>

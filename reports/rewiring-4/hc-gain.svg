@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="Signal gain through the residual: 1 for a plain residual, peaks of 3000 for unconstrained hyper-connections, at most 1 for mHC">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 240.0 40 L 240.0 200" class="f-link q" style="opacity:.25"/>
+  <text x="240" y="216" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1</text>
+  <path d="M 340.0 40 L 340.0 200" class="f-link q" style="opacity:.25"/>
+  <text x="340" y="216" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">10</text>
+  <path d="M 440.0 40 L 440.0 200" class="f-link q" style="opacity:.25"/>
+  <text x="440" y="216" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">100</text>
+  <path d="M 540.0 40 L 540.0 200" class="f-link q" style="opacity:.25"/>
+  <text x="540" y="216" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1000</text>
+  <path d="M 640.0 40 L 640.0 200" class="f-link q" style="opacity:.25"/>
+  <text x="640" y="216" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">10⁴</text>
+  <text x="228" y="68" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Plain residual</text>
+  <rect x="240" y="54" width="6" height="22" class="f-bar"/>
+  <text x="254" y="70" class="f-t b" style="font-size:12px" xml:space="preserve">1 (identity)</text>
+  <text x="228" y="116" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Hyper-connections</text>
+  <rect x="240" y="102" width="347.712" height="22" class="f-bar"/>
+  <text x="595.712" y="118" class="f-t b" style="font-size:12px" xml:space="preserve">peaks of ~3000 (27B run)</text>
+  <text x="228" y="164" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">mHC</text>
+  <rect x="240" y="150" width="6" height="22" class="f-bar hl"/>
+  <text x="254" y="166" class="f-t b" style="font-size:12px" xml:space="preserve">≤ 1 by construction</text>
+  <text x="440" y="236" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">largest gain of the composite residual mapping (log scale)</text>
+  <text x="20" y="264" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">DeepSeek measured how much the stacked mixing matrices of unconstrained hyper-connections can</text>
+  <text x="20" y="278" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">amplify a signal across layers. mHC makes each mixing matrix doubly stochastic, so the product</text>
+  <text x="20" y="292" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">cannot amplify.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="验证生成内核的方法，从廉价测试到形式证明">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="40" y="250" width="92" height="30" class="f-box"/>
+  <text x="86" y="269" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">参考测试</text>
+  <text x="86" y="296" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">allclose</text>
+  <rect x="138" y="216" width="92" height="30" class="f-box"/>
+  <text x="184" y="235" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">隐藏测试</text>
+  <text x="184" y="262" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">KB-Verified</text>
+  <rect x="236" y="182" width="92" height="30" class="f-box"/>
+  <text x="282" y="201" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">形状扫描</text>
+  <text x="282" y="228" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">FastKernels</text>
+  <rect x="334" y="148" width="92" height="30" class="f-box"/>
+  <text x="380" y="167" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">变异测试</text>
+  <text x="380" y="194" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">KernelMutate</text>
+  <rect x="432" y="114" width="92" height="30" class="f-box hl"/>
+  <text x="478" y="133" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">契约</text>
+  <text x="478" y="160" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">Kernel Contracts</text>
+  <rect x="530" y="80" width="92" height="30" class="f-box hl"/>
+  <text x="576" y="99" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">批不变性</text>
+  <text x="576" y="126" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">BIEvolve</text>
+  <rect x="628" y="46" width="92" height="30" class="f-box hl"/>
+  <text x="674" y="65" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">SMT 安全</text>
+  <text x="674" y="92" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">KernelArmor</text>
+  <path d="M 30.0 300.0 L 730.0 300.0 M 723.7 303.0 L 730.0 300.0 L 723.7 297.0" class="f-link q"/>
+  <text x="730" y="318" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">每个内核的成本</text>
+  <path d="M 20.0 300.0 L 20.0 20.0 M 23.0 26.3 L 20.0 20.0 L 17.0 26.3" class="f-link q"/>
+  <text x="28" y="18" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">保证的强度</text>
+</svg>

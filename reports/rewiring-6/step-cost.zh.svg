@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="7B 模型的优化器单步时间相对 AdamW：Muon 约 26 倍，Dion3 约 4 倍">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="188" y="58" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">AdamW</text>
+  <rect x="200" y="44" width="15.7143" height="24" class="f-bar"/>
+  <text x="223.714" y="61" class="f-t b" style="font-size:13px" xml:space="preserve">1×</text>
+  <text x="188" y="110" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Muon</text>
+  <rect x="200" y="96" width="408.571" height="24" class="f-bar"/>
+  <text x="616.571" y="113" class="f-t b" style="font-size:13px" xml:space="preserve">~26×</text>
+  <text x="188" y="162" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Dion3</text>
+  <rect x="200" y="148" width="62.8571" height="24" class="f-bar hl"/>
+  <text x="270.857" y="165" class="f-t b" style="font-size:13px" xml:space="preserve">~4×</text>
+  <text x="200" y="206" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Dion3 叠加了 Gram Newton–Schulz（更少 FLOPs）、CuTe DSL 对称 GEMM</text>
+  <text x="200" y="220" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">内核、只更新部分行的子采样，以及批量化的通信。</text>
+  <text x="20" y="260" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">微软研究院在 4 块 GH200 上的测量。大批量时优化器步只占训练步的一小部分，但在少量 GPU 上训练 7B 时，Muon</text>
+  <text x="20" y="274" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">的这一步是明显的开销；在前沿规模上，DeepSeek 和月之暗面都专门为它做了工程优化。</text>
+</svg>

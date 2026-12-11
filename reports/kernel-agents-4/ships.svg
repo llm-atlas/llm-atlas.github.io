@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img" aria-label="Who ships agent-written kernels, on what hardware and how far into production">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="14" y="24" class="f-t s" style="font-size:10px" xml:space="preserve">WHO</text>
+  <text x="150" y="24" class="f-t s" style="font-size:10px" xml:space="preserve">SYSTEM</text>
+  <text x="360" y="24" class="f-t s" style="font-size:10px" xml:space="preserve">HARDWARE</text>
+  <text x="520" y="24" class="f-t s" style="font-size:10px" xml:space="preserve">LANGUAGES</text>
+  <text x="640" y="24" class="f-t s" style="font-size:10px" xml:space="preserve">STATUS (PER SOURCE)</text>
+  <rect x="8" y="36" width="744" height="30" class="f-box" style="opacity:.4;stroke:none"/>
+  <text x="14" y="55" class="f-t b" style="font-size:12px" xml:space="preserve">Meta</text>
+  <text x="150" y="55" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelEvolve</text>
+  <text x="360" y="55" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">NVIDIA, AMD, MTIA, CPU</text>
+  <text x="520" y="55" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Triton, CuTe, CUDA…</text>
+  <circle cx="646" cy="51" r="6" class="f-bar hl"/>
+  <text x="658" y="55" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">ads, ranking infra</text>
+  <text x="14" y="85" class="f-t b" style="font-size:12px" xml:space="preserve">SGLang / RadixArk</text>
+  <text x="150" y="85" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">skills, KDA-Pilot</text>
+  <text x="360" y="85" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">B200</text>
+  <text x="520" y="85" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA, Triton, CuTe</text>
+  <circle cx="646" cy="81" r="6" class="f-bar hl"/>
+  <text x="658" y="85" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">3 merged PRs</text>
+  <rect x="8" y="96" width="744" height="30" class="f-box" style="opacity:.4;stroke:none"/>
+  <text x="14" y="115" class="f-t b" style="font-size:12px" xml:space="preserve">AMD</text>
+  <text x="150" y="115" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">GEAK v4, Hyperloom</text>
+  <text x="360" y="115" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">MI300X, MI355X</text>
+  <text x="520" y="115" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Triton, HIP, FlyDSL</text>
+  <circle cx="646" cy="111" r="6" class="f-c1"/>
+  <text x="658" y="115" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">serving uplift</text>
+  <text x="14" y="145" class="f-t b" style="font-size:12px" xml:space="preserve">Alibaba</text>
+  <text x="150" y="145" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AKA in RSInfer</text>
+  <text x="360" y="145" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">SM100</text>
+  <text x="520" y="145" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA, Triton, TileLang</text>
+  <circle cx="646" cy="141" r="6" class="f-c1"/>
+  <text x="658" y="145" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">engine packages</text>
+  <rect x="8" y="156" width="744" height="30" class="f-box" style="opacity:.4;stroke:none"/>
+  <text x="14" y="175" class="f-t b" style="font-size:12px" xml:space="preserve">NVIDIA</text>
+  <text x="150" y="175" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AVO, Sol, TileGym</text>
+  <text x="360" y="175" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">B200</text>
+  <text x="520" y="175" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA, PTX, cuTile</text>
+  <circle cx="646" cy="171" r="6" class="f-bar"/>
+  <text x="658" y="175" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">attention, video</text>
+  <text x="14" y="205" class="f-t b" style="font-size:12px" xml:space="preserve">Cursor + NVIDIA</text>
+  <text x="150" y="205" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">planner + workers</text>
+  <text x="360" y="205" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">B200</text>
+  <text x="520" y="205" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA, CuTe DSL</text>
+  <circle cx="646" cy="201" r="6" class="f-bar"/>
+  <text x="658" y="205" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">results repo</text>
+  <rect x="8" y="216" width="744" height="30" class="f-box" style="opacity:.4;stroke:none"/>
+  <text x="14" y="235" class="f-t b" style="font-size:12px" xml:space="preserve">Google</text>
+  <text x="150" y="235" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">MaxKernel</text>
+  <text x="360" y="235" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TPU v5p</text>
+  <text x="520" y="235" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Pallas</text>
+  <circle cx="646" cy="231" r="6" class="f-c1"/>
+  <text x="658" y="235" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">sglang-jax fix</text>
+  <text x="14" y="265" class="f-t b" style="font-size:12px" xml:space="preserve">AWS</text>
+  <text x="150" y="265" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Neuron agentic dev.</text>
+  <text x="360" y="265" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Trainium, Inferentia</text>
+  <text x="520" y="265" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">NKI</text>
+  <circle cx="646" cy="261" r="6" class="f-c1"/>
+  <text x="658" y="265" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">toolkit</text>
+  <rect x="8" y="276" width="744" height="30" class="f-box" style="opacity:.4;stroke:none"/>
+  <text x="14" y="295" class="f-t b" style="font-size:12px" xml:space="preserve">Huawei</text>
+  <text x="150" y="295" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CANNBot, AKG agent</text>
+  <text x="360" y="295" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Ascend</text>
+  <text x="520" y="295" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Ascend C, TileLang</text>
+  <circle cx="646" cy="291" r="6" class="f-c1"/>
+  <text x="658" y="295" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">toolkit</text>
+  <text x="14" y="325" class="f-t b" style="font-size:12px" xml:space="preserve">Qwen team</text>
+  <text x="150" y="325" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Qwen3.7-Max</text>
+  <text x="360" y="325" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">T-Head PPU</text>
+  <text x="520" y="325" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">vs Triton reference</text>
+  <circle cx="646" cy="321" r="6" class="f-bar"/>
+  <text x="658" y="325" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">demo, 35 h</text>
+  <rect x="14" y="348" width="12" height="12" class="f-bar hl"/>
+  <text x="32" y="358" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">in production use</text>
+  <rect x="166.2" y="348" width="12" height="12" class="f-c1"/>
+  <text x="184.2" y="358" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">open source, used in engines</text>
+  <rect x="391" y="348" width="12" height="12" class="f-bar"/>
+  <text x="409" y="358" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">research or demo</text>
+</svg>

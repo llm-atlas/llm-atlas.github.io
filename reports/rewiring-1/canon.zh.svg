@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" role="img" aria-label="Canon 层在 Transformer 块中的位置">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <rect x="20" y="128" width="90" height="44" class="f-box"/>
+  <text x="65" y="155" text-anchor="middle" class="f-t b" xml:space="preserve">输入</text>
+  <rect x="160" y="128" width="120" height="44" class="f-box"/>
+  <text x="220" y="147" text-anchor="middle" class="f-t b" xml:space="preserve">注意力</text>
+  <text x="220" y="163" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">（作用于 q、k、v）</text>
+  <rect x="330" y="128" width="90" height="44" class="f-box"/>
+  <text x="375" y="155" text-anchor="middle" class="f-t b" xml:space="preserve">残差</text>
+  <rect x="470" y="128" width="120" height="44" class="f-box"/>
+  <text x="530" y="147" text-anchor="middle" class="f-t b" xml:space="preserve">MLP</text>
+  <text x="530" y="163" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">（内部）</text>
+  <rect x="640" y="128" width="90" height="44" class="f-box"/>
+  <text x="685" y="155" text-anchor="middle" class="f-t b" xml:space="preserve">输出</text>
+  <path d="M 110.0 150.0 L 160.0 150.0 M 153.7 153.0 L 160.0 150.0 L 153.7 147.0" class="f-link"/>
+  <path d="M 280.0 150.0 L 330.0 150.0 M 323.7 153.0 L 330.0 150.0 L 323.7 147.0" class="f-link"/>
+  <path d="M 420.0 150.0 L 470.0 150.0 M 463.7 153.0 L 470.0 150.0 L 463.7 147.0" class="f-link"/>
+  <path d="M 590.0 150.0 L 640.0 150.0 M 633.7 153.0 L 640.0 150.0 L 633.7 147.0" class="f-link"/>
+  <circle cx="135" cy="98" r="13" class="f-bar hl"/>
+  <text x="135" y="103" text-anchor="middle" class="f-t b" xml:space="preserve">A</text>
+  <path d="M 135 111 L 135 126" class="f-link hl"/>
+  <circle cx="220" cy="98" r="13" class="f-bar hl"/>
+  <text x="220" y="103" text-anchor="middle" class="f-t b" xml:space="preserve">B</text>
+  <path d="M 220 111 L 220 126" class="f-link hl"/>
+  <circle cx="445" cy="98" r="13" class="f-bar hl"/>
+  <text x="445" y="103" text-anchor="middle" class="f-t b" xml:space="preserve">C</text>
+  <path d="M 445 111 L 445 126" class="f-link hl"/>
+  <circle cx="530" cy="98" r="13" class="f-bar hl"/>
+  <text x="530" y="103" text-anchor="middle" class="f-t b" xml:space="preserve">D</text>
+  <path d="M 530 111 L 530 126" class="f-link hl"/>
+  <text x="380" y="50" text-anchor="middle" class="f-t b" xml:space="preserve">Canon 层：把每个 token 与相邻几个 token 廉价地混合</text>
+  <text x="380" y="225" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">每个 Canon 层加上最近几个位置的短加权和（宽度约 4 的因果卷积）。</text>
+  <text x="380" y="262" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">A：注意力之前 · B：作用于 q、k、v · C：MLP 之前 · D：MLP 内部</text>
+</svg>

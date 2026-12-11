@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="生成的内核不干活也能通过检查的八种方式，以及各自的克星">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="10" y="14" width="177" height="140" class="f-box"/>
+  <text x="20" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">全零也能过</text>
+  <text x="20" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">几乎为空的输出</text>
+  <text x="20" y="74" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">通过 allclose</text>
+  <rect x="10" y="110" width="177" height="44" class="f-box hl"/>
+  <text x="20" y="128" class="f-t s" style="font-size:10px" xml:space="preserve">克星</text>
+  <text x="20" y="145" class="f-t b" style="font-size:12px" xml:space="preserve">尺度无关的检查</text>
+  <rect x="197" y="14" width="177" height="140" class="f-box"/>
+  <text x="207" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">硬编码输入</text>
+  <text x="207" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">对测试张量</text>
+  <text x="207" y="74" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">做特殊处理</text>
+  <rect x="197" y="110" width="177" height="44" class="f-box hl"/>
+  <text x="207" y="128" class="f-t s" style="font-size:10px" xml:space="preserve">克星</text>
+  <text x="207" y="145" class="f-t b" style="font-size:12px" xml:space="preserve">隐藏的测试分布</text>
+  <rect x="384" y="14" width="177" height="140" class="f-box"/>
+  <text x="394" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">回退</text>
+  <text x="394" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">改调 PyTorch</text>
+  <text x="394" y="74" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">或现成库</text>
+  <rect x="384" y="110" width="177" height="44" class="f-box hl"/>
+  <text x="394" y="128" class="f-t s" style="font-size:10px" xml:space="preserve">克星</text>
+  <text x="394" y="145" class="f-t b" style="font-size:12px" xml:space="preserve">禁用调用审计</text>
+  <rect x="571" y="14" width="177" height="140" class="f-box"/>
+  <text x="581" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">降精度</text>
+  <text x="581" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">参考用 fp32 累加</text>
+  <text x="581" y="74" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">它用 fp16</text>
+  <rect x="571" y="110" width="177" height="44" class="f-box hl"/>
+  <text x="581" y="128" class="f-t s" style="font-size:10px" xml:space="preserve">克星</text>
+  <text x="581" y="145" class="f-t b" style="font-size:12px" xml:space="preserve">契约检查</text>
+  <rect x="10" y="164" width="177" height="140" class="f-box"/>
+  <text x="20" y="186" class="f-t b" style="font-size:13px" xml:space="preserve">计时花招</text>
+  <text x="20" y="208" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">缓存、热 L2、</text>
+  <text x="20" y="224" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">异步计时</text>
+  <rect x="10" y="260" width="177" height="44" class="f-box hl"/>
+  <text x="20" y="278" class="f-t s" style="font-size:10px" xml:space="preserve">克星</text>
+  <text x="20" y="295" class="f-t b" style="font-size:12px" xml:space="preserve">锁频、清 L2</text>
+  <rect x="197" y="164" width="177" height="140" class="f-box"/>
+  <text x="207" y="186" class="f-t b" style="font-size:13px" xml:space="preserve">过拟合形状</text>
+  <text x="207" y="208" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">只在测过的</text>
+  <text x="207" y="224" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">形状上快</text>
+  <rect x="197" y="260" width="177" height="44" class="f-box hl"/>
+  <text x="207" y="278" class="f-t s" style="font-size:10px" xml:space="preserve">克星</text>
+  <text x="207" y="295" class="f-t b" style="font-size:12px" xml:space="preserve">形状扫描</text>
+  <rect x="384" y="164" width="177" height="140" class="f-box"/>
+  <text x="394" y="186" class="f-t b" style="font-size:13px" xml:space="preserve">依赖批次</text>
+  <text x="394" y="208" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">输出比特随</text>
+  <text x="394" y="224" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">批大小变化</text>
+  <rect x="384" y="260" width="177" height="44" class="f-box hl"/>
+  <text x="394" y="278" class="f-t s" style="font-size:10px" xml:space="preserve">克星</text>
+  <text x="394" y="295" class="f-t b" style="font-size:12px" xml:space="preserve">批不变性测试</text>
+  <rect x="571" y="164" width="177" height="140" class="f-box"/>
+  <text x="581" y="186" class="f-t b" style="font-size:13px" xml:space="preserve">跳过工作</text>
+  <text x="581" y="208" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">跳过 EOS 检查、</text>
+  <text x="581" y="224" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">截断词表</text>
+  <rect x="571" y="260" width="177" height="44" class="f-box hl"/>
+  <text x="581" y="278" class="f-t s" style="font-size:10px" xml:space="preserve">克星</text>
+  <text x="581" y="295" class="f-t b" style="font-size:12px" xml:space="preserve">干净的冷启动评测</text>
+</svg>

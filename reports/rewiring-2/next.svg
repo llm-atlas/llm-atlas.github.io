@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 322" role="img" aria-label="Three ways to add loops without growing the KV cache: loop the lower half, loop the encoder, loop the decoder">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <rect x="10" y="40" width="236" height="190" class="f-box"/>
+  <text x="128" y="30" text-anchor="middle" class="f-t b" xml:space="preserve">Universal YOCO (Microsoft)</text>
+  <rect x="30" y="60" width="166" height="70" class="f-box"/>
+  <text x="40" y="78" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">upper half: reads the shared KV</text>
+  <rect x="30" y="140" width="166" height="70" class="f-box"/>
+  <text x="40" y="158" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">lower half: builds the KV</text>
+  <rect x="30" y="132" width="166" height="6" class="f-box hl"/>
+  <rect x="40" y="166" width="146" height="30" class="f-bar hl"/>
+  <text x="113" y="185" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">run several times</text>
+  <path d="M 200 170 C 226 170, 226 192, 200 192" class="f-link"/>
+  <text x="16" y="250" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Loop only the cheap</text>
+  <text x="16" y="264" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">self-decoder layers; the</text>
+  <text x="16" y="278" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">global KV stays one cache.</text>
+  <rect x="258" y="40" width="236" height="190" class="f-box"/>
+  <text x="376" y="30" text-anchor="middle" class="f-t b" xml:space="preserve">Looped CED (UCSD et al.)</text>
+  <rect x="278" y="60" width="166" height="70" class="f-box"/>
+  <text x="288" y="78" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">upper half: reads the shared KV</text>
+  <rect x="278" y="140" width="166" height="70" class="f-box"/>
+  <text x="288" y="158" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">lower half: builds the KV</text>
+  <rect x="278" y="132" width="166" height="6" class="f-box hl"/>
+  <rect x="288" y="166" width="146" height="30" class="f-bar hl"/>
+  <text x="361" y="185" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">run several times</text>
+  <path d="M 448 170 C 474 170, 474 192, 448 192" class="f-link"/>
+  <text x="264" y="250" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Loop the encoder so each</text>
+  <text x="264" y="264" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">round refines the global KV;</text>
+  <text x="264" y="278" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">cache only the last round.</text>
+  <text x="264" y="292" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">36.8× less KV per token at</text>
+  <text x="264" y="306" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">8 rounds.</text>
+  <rect x="506" y="40" width="236" height="190" class="f-box"/>
+  <text x="624" y="30" text-anchor="middle" class="f-t b" xml:space="preserve">CED-Loop (2026-12)</text>
+  <rect x="526" y="60" width="166" height="70" class="f-box"/>
+  <text x="536" y="78" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">upper half: reads the shared KV</text>
+  <rect x="526" y="140" width="166" height="70" class="f-box"/>
+  <text x="536" y="158" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">lower half: builds the KV</text>
+  <rect x="526" y="132" width="166" height="6" class="f-box hl"/>
+  <rect x="536" y="86" width="146" height="30" class="f-bar hl"/>
+  <text x="609" y="105" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">run several times</text>
+  <path d="M 696 90 C 722 90, 722 112, 696 112" class="f-link"/>
+  <text x="512" y="250" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Merge decoder layers into</text>
+  <text x="512" y="264" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">fewer blocks iterated in</text>
+  <text x="512" y="278" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">place; all read the one</text>
+  <text x="512" y="292" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">global KV. Fewer distinct</text>
+  <text x="512" y="306" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">decoder parameters.</text>
+</svg>

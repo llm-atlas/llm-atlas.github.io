@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="同一个 GEMM tile 分别用 TileLang 和 CuTe DSL 写，已简化">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <rect x="12" y="12" width="366" height="296" class="f-q"/>
+  <text x="24" y="34" class="f-t b" xml:space="preserve">TileLang</text>
+  <text x="366" y="34" text-anchor="end" class="f-t s" xml:space="preserve">存储位置</text>
+  <text x="24" y="60" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">@T.prim_func</text>
+  <text x="24" y="77" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">def matmul(A: T.Tensor((M, K), dtype), ...):</text>
+  <text x="24" y="94" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">  with T.Kernel(N//BN, M//BM, threads=128) as (x, y):</text>
+  <text x="24" y="111" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">    As = T.alloc_shared((BM, BK), dtype)</text>
+  <text x="24" y="128" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">    Bs = T.alloc_shared((BK, BN), dtype)</text>
+  <text x="24" y="145" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">    Cl = T.alloc_fragment((BM, BN), accum_dtype)</text>
+  <text x="24" y="162" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">    T.clear(Cl)</text>
+  <text x="24" y="179" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">    for k in T.Pipelined(K // BK, num_stages=3):</text>
+  <text x="24" y="196" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">      T.copy(A[y * BM, k * BK], As)</text>
+  <text x="24" y="213" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">      T.copy(B[k * BK, x * BN], Bs)</text>
+  <text x="24" y="230" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">      T.gemm(As, Bs, Cl)</text>
+  <text x="24" y="247" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">    T.copy(Cl, C[y * BM, x * BN])</text>
+  <text x="24" y="328" class="f-t s" xml:space="preserve">tile 放在哪里、循环怎么流水由你决定</text>
+  <rect x="388" y="12" width="366" height="296" class="f-q"/>
+  <text x="400" y="34" class="f-t b" xml:space="preserve">CuTe DSL</text>
+  <text x="742" y="34" text-anchor="end" class="f-t s" xml:space="preserve">布局</text>
+  <text x="400" y="60" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">@cute.kernel</text>
+  <text x="400" y="77" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">def matmul(mma: cute.TiledMma, g2s, gA, gB, gC, ...):</text>
+  <text x="400" y="94" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">  tid, _, _ = cute.arch.thread_idx()</text>
+  <text x="400" y="111" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">  bx, by, _ = cute.arch.block_idx()</text>
+  <text x="400" y="128" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">  gA = cute.local_tile(gA, (BM, BK), (bx, None))</text>
+  <text x="400" y="145" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">  sA = smem.allocate_tensor(Float16, sA_layout)</text>
+  <text x="400" y="162" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">  thr = mma.get_slice(tid)</text>
+  <text x="400" y="179" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">  tCsA, tCgC = thr.partition_A(sA), thr.partition_C(gC)</text>
+  <text x="400" y="196" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">  acc = thr.make_fragment_C(tCgC)</text>
+  <text x="400" y="213" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">  for k in range(k_tiles):</text>
+  <text x="400" y="230" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">    cute.copy(g2s, tAgA[None, None, k], tAsA)</text>
+  <text x="400" y="247" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">    cute.arch.sync_threads()</text>
+  <text x="400" y="264" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">    cute.gemm(mma, acc, tCrA, tCrB, acc)</text>
+  <text x="400" y="281" class="f-t s" style="text-transform:none;letter-spacing:0;font-size:10px" xml:space="preserve">  # + register copies, stages, epilogue</text>
+  <text x="400" y="328" class="f-t s" xml:space="preserve">tile 怎么分给线程由你决定</text>
+</svg>

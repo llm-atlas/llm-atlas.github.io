@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" role="img" aria-label="Lookup memory from 2024 to 2026: papers and shipped models">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="20" y="18" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Product-key memory (Meta, 2019) started it.</text>
+  <path d="M 153.2 30 L 153.2 252" class="f-link q" style="opacity:.3"/>
+  <text x="157.226" y="34" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2025</text>
+  <path d="M 381.6 30 L 381.6 252" class="f-link q" style="opacity:.3"/>
+  <text x="385.613" y="34" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2026</text>
+  <rect x="39.0323" y="52" width="37.6" height="20" class="f-box"/>
+  <text x="45.0323" y="66" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">PEER</text>
+  <rect x="115.161" y="92" width="63.2" height="20" class="f-box"/>
+  <text x="121.161" y="106" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">UltraMem</text>
+  <rect x="134.194" y="132" width="152.8" height="20" class="f-box"/>
+  <text x="140.194" y="146" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Memory Layers at Scale</text>
+  <rect x="248.387" y="52" width="88.8" height="20" class="f-bar hl"/>
+  <text x="254.387" y="66" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Gemma 3n PLE</text>
+  <rect x="286.452" y="92" width="76" height="20" class="f-box"/>
+  <text x="292.452" y="106" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">UltraMemV2</text>
+  <rect x="381.613" y="132" width="50.4" height="20" class="f-box"/>
+  <text x="387.613" y="146" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Engram</text>
+  <rect x="400.645" y="52" width="127.2" height="20" class="f-bar hl"/>
+  <text x="406.645" y="66" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">LongCat-Flash-Lite</text>
+  <rect x="457.742" y="92" width="108" height="20" class="f-box"/>
+  <text x="463.742" y="106" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Memory Grafting</text>
+  <rect x="514.839" y="172" width="127.2" height="20" class="f-bar hl"/>
+  <text x="520.839" y="186" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Qwen3.8-Flash-Next</text>
+  <rect x="533.871" y="132" width="133.6" height="20" class="f-bar hl"/>
+  <text x="539.871" y="146" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">DeepSeek-V4.1-Flash</text>
+  <rect x="571.935" y="52" width="69.6" height="20" class="f-bar hl"/>
+  <text x="577.935" y="66" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Hy4-flash</text>
+  <rect x="590.968" y="92" width="95.2" height="20" class="f-bar hl"/>
+  <text x="596.968" y="106" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Qwen4-35B-A3B</text>
+  <rect x="590.968" y="212" width="120.8" height="20" class="f-box"/>
+  <text x="596.968" y="226" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Per-layer n-grams</text>
+  <rect x="20" y="260" width="12" height="12" class="f-box"/>
+  <text x="38" y="270" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">paper</text>
+  <rect x="93" y="260" width="12" height="12" class="f-bar hl"/>
+  <text x="111" y="270" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">shipped in a model</text>
+</svg>

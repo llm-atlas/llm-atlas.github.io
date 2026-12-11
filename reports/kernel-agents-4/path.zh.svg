@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="智能体写的内核怎样进入生产：基准、库、引擎、集群，以及每一步的关卡">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="14" y="60" width="160" height="56" class="f-box"/>
+  <text x="94" y="85" text-anchor="middle" class="f-t b" xml:space="preserve">基准</text>
+  <text x="94" y="101" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelBench、SOL-ExecBench</text>
+  <rect x="14" y="140" width="160" height="120" class="f-box" style="opacity:.6"/>
+  <text x="22" y="158" class="f-t s" style="font-size:10px" xml:space="preserve">关卡</text>
+  <text x="22" y="178" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">隐藏测试</text>
+  <text x="22" y="195" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">理论极限检查</text>
+  <text x="22" y="212" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">隔离计时</text>
+  <rect x="200" y="60" width="160" height="56" class="f-box"/>
+  <text x="280" y="85" text-anchor="middle" class="f-t b" xml:space="preserve">库</text>
+  <text x="280" y="101" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FlashInfer、AITER、sgl-kernel</text>
+  <path d="M 174.0 88.0 L 198.0 88.0 M 191.7 91.0 L 198.0 88.0 L 191.7 85.0" class="f-link"/>
+  <rect x="200" y="140" width="160" height="120" class="f-box" style="opacity:.6"/>
+  <text x="208" y="158" class="f-t s" style="font-size:10px" xml:space="preserve">关卡</text>
+  <text x="208" y="178" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">生产形状</text>
+  <text x="208" y="195" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">与基线同 ABI</text>
+  <text x="208" y="212" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">代码评审</text>
+  <rect x="386" y="60" width="160" height="56" class="f-box hl"/>
+  <text x="466" y="85" text-anchor="middle" class="f-t b" xml:space="preserve">引擎</text>
+  <text x="466" y="101" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">SGLang、vLLM、RSInfer</text>
+  <path d="M 360.0 88.0 L 384.0 88.0 M 377.7 91.0 L 384.0 88.0 L 377.7 85.0" class="f-link"/>
+  <rect x="386" y="140" width="160" height="120" class="f-box" style="opacity:.6"/>
+  <text x="394" y="158" class="f-t s" style="font-size:10px" xml:space="preserve">关卡</text>
+  <text x="394" y="178" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">剖析归因</text>
+  <text x="394" y="195" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">真实模型运行</text>
+  <text x="394" y="212" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">端到端基准</text>
+  <rect x="572" y="60" width="160" height="56" class="f-box"/>
+  <text x="652" y="85" text-anchor="middle" class="f-t b" xml:space="preserve">集群</text>
+  <text x="652" y="101" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">服务商的服务器</text>
+  <path d="M 546.0 88.0 L 570.0 88.0 M 563.7 91.0 L 570.0 88.0 L 563.7 85.0" class="f-link"/>
+  <rect x="572" y="140" width="160" height="120" class="f-box" style="opacity:.6"/>
+  <text x="580" y="158" class="f-t s" style="font-size:10px" xml:space="preserve">关卡</text>
+  <text x="580" y="178" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">灰度流量</text>
+  <text x="580" y="195" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">精度检查</text>
+  <text x="580" y="212" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">回滚路径</text>
+  <text x="14" y="30" class="f-t b" xml:space="preserve">从候选到集群</text>
+  <text x="14" y="290" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">每一步检验的都是前一步看不到的东西。多数智能体内核止步于第一或第二步。</text>
+</svg>

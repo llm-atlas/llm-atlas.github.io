@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="Pitfalls of fine-tuning, reinforcement learning and agent loops, with the usual fix for each">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="125" y="24" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">Fine-tuning</text>
+  <rect x="10" y="40" width="230" height="30" class="f-box"/>
+  <text x="20" y="60" class="f-t b" style="font-size:12px" xml:space="preserve">Pairs that cheat</text>
+  <rect x="10" y="70" width="230" height="30" class="f-box hl"/>
+  <text x="20" y="90" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">keep pairs a real kernel does</text>
+  <rect x="10" y="110" width="230" height="30" class="f-box"/>
+  <text x="20" y="130" class="f-t b" style="font-size:12px" xml:space="preserve">Shortcuts get learned</text>
+  <rect x="10" y="140" width="230" height="30" class="f-box hl"/>
+  <text x="20" y="160" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">check validity first</text>
+  <rect x="10" y="180" width="230" height="30" class="f-box"/>
+  <text x="20" y="200" class="f-t b" style="font-size:12px" xml:space="preserve">Too little good data</text>
+  <rect x="10" y="210" width="230" height="30" class="f-box hl"/>
+  <text x="20" y="230" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">synthesise and verify</text>
+  <rect x="10" y="250" width="230" height="30" class="f-box"/>
+  <text x="20" y="270" class="f-t b" style="font-size:12px" xml:space="preserve">Weak starting model</text>
+  <rect x="10" y="280" width="230" height="30" class="f-box hl"/>
+  <text x="20" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">stronger base, cold start</text>
+  <text x="375" y="24" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">Reinforcement learning</text>
+  <rect x="260" y="40" width="230" height="30" class="f-box"/>
+  <text x="270" y="60" class="f-t b" style="font-size:12px" xml:space="preserve">Reward hacking</text>
+  <rect x="260" y="70" width="230" height="30" class="f-box hl"/>
+  <text x="270" y="90" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">audit what actually runs</text>
+  <rect x="260" y="110" width="230" height="30" class="f-box"/>
+  <text x="270" y="130" class="f-t b" style="font-size:12px" xml:space="preserve">Lazy optimisation</text>
+  <rect x="260" y="140" width="230" height="30" class="f-box hl"/>
+  <text x="270" y="160" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">reward share of GPU time</text>
+  <rect x="260" y="180" width="230" height="30" class="f-box"/>
+  <text x="270" y="200" class="f-t b" style="font-size:12px" xml:space="preserve">Sparse, biased reward</text>
+  <rect x="260" y="210" width="230" height="30" class="f-box hl"/>
+  <text x="270" y="230" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">multi-turn, leave-one-out</text>
+  <rect x="260" y="250" width="230" height="30" class="f-box"/>
+  <text x="270" y="270" class="f-t b" style="font-size:12px" xml:space="preserve">Training collapse</text>
+  <rect x="260" y="280" width="230" height="30" class="f-box hl"/>
+  <text x="270" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">normalise, clip gradients</text>
+  <text x="625" y="24" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">Agent loop</text>
+  <rect x="510" y="40" width="230" height="30" class="f-box"/>
+  <text x="520" y="60" class="f-t b" style="font-size:12px" xml:space="preserve">Fighting legality</text>
+  <rect x="510" y="70" width="230" height="30" class="f-box hl"/>
+  <text x="520" y="90" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">let the compiler own it</text>
+  <rect x="510" y="110" width="230" height="30" class="f-box"/>
+  <text x="520" y="130" class="f-t b" style="font-size:12px" xml:space="preserve">Tuning too early</text>
+  <rect x="510" y="140" width="230" height="30" class="f-box hl"/>
+  <text x="520" y="160" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">structure first, then profile</text>
+  <rect x="510" y="180" width="230" height="30" class="f-box"/>
+  <text x="520" y="200" class="f-t b" style="font-size:12px" xml:space="preserve">Circles, local optima</text>
+  <rect x="510" y="210" width="230" height="30" class="f-box hl"/>
+  <text x="520" y="230" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">memory and tree search</text>
+  <rect x="510" y="250" width="230" height="30" class="f-box"/>
+  <text x="520" y="270" class="f-t b" style="font-size:12px" xml:space="preserve">Hangs and noisy timing</text>
+  <rect x="510" y="280" width="230" height="30" class="f-box hl"/>
+  <text x="520" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">timeouts, fresh processes</text>
+</svg>

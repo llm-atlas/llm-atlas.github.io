@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="左：每个算子一个网格，内核之间有屏障。右：每个 SM 一个线程块，从队列中取任务">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_systems.py -->
+  <text x="40" y="22" class="f-t b">每个算子一个网格</text>
+  <text x="68" y="44" text-anchor="middle" class="f-t s">SM0</text>
+  <text x="132" y="44" text-anchor="middle" class="f-t s">SM1</text>
+  <text x="196" y="44" text-anchor="middle" class="f-t s">SM2</text>
+  <text x="260" y="44" text-anchor="middle" class="f-t s">SM3</text>
+  <rect x="40" y="54" width="56" height="22" class="f-q"/>
+  <text x="68" y="69" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="104" y="54" width="56" height="22" class="f-q"/>
+  <text x="132" y="69" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="168" y="54" width="56" height="22" class="f-q"/>
+  <text x="196" y="69" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="232" y="54" width="56" height="22" class="f-q"/>
+  <text x="260" y="69" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="40" y="80" width="56" height="22" class="f-q"/>
+  <text x="68" y="95" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="104" y="80" width="56" height="22" class="f-q"/>
+  <text x="132" y="95" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="168" y="80" width="56" height="22" class="f-box"/>
+  <rect x="232" y="80" width="56" height="22" class="f-box"/>
+  <path d="M 30 109 L 298 109" class="f-link" style="stroke-dasharray:5 4"/>
+  <rect x="40" y="116" width="56" height="22" class="f-q"/>
+  <text x="68" y="131" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="104" y="116" width="56" height="22" class="f-q"/>
+  <text x="132" y="131" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="168" y="116" width="56" height="22" class="f-q"/>
+  <text x="196" y="131" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="232" y="116" width="56" height="22" class="f-q"/>
+  <text x="260" y="131" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="40" y="142" width="56" height="22" class="f-q"/>
+  <text x="68" y="157" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="104" y="142" width="56" height="22" class="f-q"/>
+  <text x="132" y="157" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="168" y="142" width="56" height="22" class="f-box"/>
+  <rect x="232" y="142" width="56" height="22" class="f-box"/>
+  <path d="M 30 171 L 298 171" class="f-link" style="stroke-dasharray:5 4"/>
+  <rect x="40" y="178" width="56" height="22" class="f-q"/>
+  <text x="68" y="193" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="104" y="178" width="56" height="22" class="f-q"/>
+  <text x="132" y="193" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="168" y="178" width="56" height="22" class="f-q"/>
+  <text x="196" y="193" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="232" y="178" width="56" height="22" class="f-q"/>
+  <text x="260" y="193" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="40" y="204" width="56" height="22" class="f-q"/>
+  <text x="68" y="219" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="104" y="204" width="56" height="22" class="f-q"/>
+  <text x="132" y="219" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="168" y="204" width="56" height="22" class="f-box"/>
+  <rect x="232" y="204" width="56" height="22" class="f-box"/>
+  <text x="304" y="95" class="f-t s">← 空闲的 SM</text>
+  <text x="304" y="115" class="f-t s">← 内核结束</text>
+  <text x="440" y="22" class="f-t b">每个 SM 一个线程块，一个任务队列</text>
+  <text x="468" y="44" text-anchor="middle" class="f-t s">SM0</text>
+  <text x="532" y="44" text-anchor="middle" class="f-t s">SM1</text>
+  <text x="596" y="44" text-anchor="middle" class="f-t s">SM2</text>
+  <text x="660" y="44" text-anchor="middle" class="f-t s">SM3</text>
+  <rect x="440" y="54" width="56" height="19" class="f-q"/>
+  <text x="468" y="67" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="440" y="76" width="56" height="15" class="f-q"/>
+  <text x="468" y="87" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="440" y="94" width="56" height="23" class="f-box hl"/>
+  <text x="468" y="109" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="440" y="120" width="56" height="19" class="f-box hl"/>
+  <text x="468" y="133" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="440" y="142" width="56" height="17" class="f-q"/>
+  <text x="468" y="154" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="440" y="162" width="56" height="21" class="f-q"/>
+  <text x="468" y="176" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="504" y="54" width="56" height="21" class="f-q"/>
+  <text x="532" y="68" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="504" y="78" width="56" height="19" class="f-box hl"/>
+  <text x="532" y="91" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="504" y="100" width="56" height="15" class="f-box hl"/>
+  <text x="532" y="111" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="504" y="118" width="56" height="23" class="f-q"/>
+  <text x="532" y="133" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="504" y="144" width="56" height="19" class="f-q"/>
+  <text x="532" y="157" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="504" y="166" width="56" height="15" class="f-q"/>
+  <text x="532" y="177" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="568" y="54" width="56" height="17" class="f-q"/>
+  <text x="596" y="66" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="568" y="74" width="56" height="21" class="f-q"/>
+  <text x="596" y="88" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="568" y="98" width="56" height="21" class="f-box hl"/>
+  <text x="596" y="112" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="568" y="122" width="56" height="15" class="f-q"/>
+  <text x="596" y="133" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="568" y="140" width="56" height="23" class="f-q"/>
+  <text x="596" y="155" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="568" y="166" width="56" height="17" class="f-q"/>
+  <text x="596" y="178" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="632" y="54" width="56" height="23" class="f-q"/>
+  <text x="660" y="69" text-anchor="middle" class="f-t s">QKV</text>
+  <rect x="632" y="80" width="56" height="17" class="f-box hl"/>
+  <text x="660" y="92" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="632" y="100" width="56" height="19" class="f-box hl"/>
+  <text x="660" y="113" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="632" y="122" width="56" height="21" class="f-box hl"/>
+  <text x="660" y="136" text-anchor="middle" class="f-t s">attn</text>
+  <rect x="632" y="146" width="56" height="15" class="f-q"/>
+  <text x="660" y="157" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="632" y="164" width="56" height="19" class="f-q"/>
+  <text x="660" y="177" text-anchor="middle" class="f-t s">MLP</text>
+  <rect x="702" y="54" width="52" height="132" class="f-box"/>
+  <text x="728" y="70" text-anchor="middle" class="f-t s">任务</text>
+  <rect x="710" y="80" width="36" height="14" class="f-q"/>
+  <rect x="710" y="100" width="36" height="14" class="f-q"/>
+  <rect x="710" y="120" width="36" height="14" class="f-q"/>
+  <rect x="710" y="140" width="36" height="14" class="f-q"/>
+  <rect x="710" y="160" width="36" height="14" class="f-q"/>
+  <path d="M 700.0 114.0 L 690.0 114.0 M 696.3 111.0 L 690.0 114.0 L 696.3 117.0" class="f-link"/>
+  <text x="440" y="222" class="f-t s">每个线程块：取任务，等待输入，</text>
+  <text x="440" y="240" class="f-t s">执行，标记完成</text>
+  <text x="40" y="290" class="f-t s">内核结束就是一道免费的屏障</text>
+  <text x="440" y="290" class="f-t s">依赖靠计数器手工维护</text>
+  <text x="40" y="326" class="f-t s">高亮：同一个算子的任务，与其他任务交错</text>
+</svg>

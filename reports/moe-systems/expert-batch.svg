@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="Tokens per layer needed before each expert stops being memory-bound on an H200: about 820, 6,600 and 11,500">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_systems.py -->
+  <text x="20" y="66" class="f-t b">Mixtral</text>
+  <text x="20" y="84" class="f-t s">E/k = 4</text>
+  <rect x="180" y="50" width="28.0167" height="28" class="f-bar"/>
+  <text x="216.017" y="69" class="f-t b">~820 tokens</text>
+  <text x="20" y="136" class="f-t b">DeepSeek-V3</text>
+  <text x="20" y="154" class="f-t s">E/k = 32</text>
+  <rect x="180" y="120" width="225.5" height="28" class="f-bar"/>
+  <text x="413.5" y="139" class="f-t b">~6,600 tokens</text>
+  <text x="20" y="206" class="f-t b">Kimi K3</text>
+  <text x="20" y="224" class="f-t s">E/k = 56</text>
+  <rect x="180" y="190" width="392.917" height="28" class="f-bar hl"/>
+  <text x="580.917" y="209" class="f-t b">~11,500 tokens</text>
+  <path d="M 187.03833333333333 36 L 187.03833333333333 262" class="f-link q"/>
+  <text x="193.038" y="30" class="f-t s">one expert: ~206 tokens</text>
+  <path d="M 180 270 L 590 270" class="f-link q" style="stroke-dasharray:none;opacity:.5"/>
+  <text x="180" y="288" text-anchor="middle" class="f-t s">0</text>
+  <text x="282.5" y="288" text-anchor="middle" class="f-t s">3,000</text>
+  <text x="385" y="288" text-anchor="middle" class="f-t s">6,000</text>
+  <text x="487.5" y="288" text-anchor="middle" class="f-t s">9,000</text>
+  <text x="590" y="288" text-anchor="middle" class="f-t s">12,000</text>
+  <text x="590" y="306" text-anchor="end" class="f-t s">tokens in the layer's batch</text>
+  <text x="20" y="334" class="f-t s">≈ 206 × E/k. H200 roofline in the Atlas: 1,979 TFLOPS FP8, 4.8 TB/s.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-label="RSInfer 把引擎拆成几秒内可重载的无状态逻辑单元，和常驻 GPU 的长寿命状态单元">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="20" y="40" width="340" height="230" class="f-box"/>
+  <text x="36" y="64" class="f-t b" xml:space="preserve">逻辑单元</text>
+  <text x="36" y="82" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">无状态 · 几秒内热重载</text>
+  <rect x="36" y="100" width="96" height="42" class="f-box"/>
+  <text x="84" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">调度器</text>
+  <rect x="140" y="100" width="96" height="42" class="f-box"/>
+  <text x="188" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">策略</text>
+  <rect x="244" y="100" width="96" height="42" class="f-box"/>
+  <text x="292" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">前端</text>
+  <rect x="36" y="154" width="96" height="42" class="f-box"/>
+  <text x="84" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">模型</text>
+  <rect x="140" y="154" width="96" height="42" class="f-box"/>
+  <text x="188" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">层</text>
+  <rect x="244" y="154" width="96" height="42" class="f-box hl"/>
+  <text x="292" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">内核</text>
+  <rect x="400" y="40" width="340" height="230" class="f-box hl"/>
+  <text x="416" y="64" class="f-t b" xml:space="preserve">状态单元</text>
+  <text x="416" y="82" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">长寿命 · 常驻</text>
+  <rect x="416" y="100" width="96" height="42" class="f-q"/>
+  <text x="464" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">权重</text>
+  <rect x="520" y="100" width="96" height="42" class="f-q"/>
+  <text x="568" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">KV 池</text>
+  <rect x="624" y="100" width="96" height="42" class="f-q"/>
+  <text x="672" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">GDN / SWA</text>
+  <rect x="416" y="154" width="96" height="42" class="f-q"/>
+  <text x="464" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">主机缓存</text>
+  <rect x="520" y="154" width="96" height="42" class="f-q"/>
+  <text x="568" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">专家</text>
+  <rect x="624" y="154" width="96" height="42" class="f-q"/>
+  <text x="672" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">NCCL 通信</text>
+  <path d="M 362.0 160.0 L 398.0 160.0 M 391.7 163.0 L 398.0 160.0 L 391.7 157.0" class="f-link"/>
+  <path d="M 398.0 180.0 L 362.0 180.0 M 368.3 177.0 L 362.0 180.0 L 368.3 183.0" class="f-link"/>
+  <rect x="200" y="284" width="360" height="34" class="f-box hl"/>
+  <text x="380" y="306" text-anchor="middle" class="f-t b" xml:space="preserve">core.deps：哪些要重载、重捕获、排空？</text>
+  <text x="380" y="336" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">从改动集合推出 7 级操作阶梯上最小的安全一步</text>
+  <text x="20" y="24" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">智能体修改一个逻辑单元（常常是内核）；状态单元不受影响。</text>
+</svg>

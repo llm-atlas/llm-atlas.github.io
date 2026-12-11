@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="DeepSeek-V4.1-Flash 的因果编码器-解码器：缓存从哪里来，预填充运行什么">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <rect x="10" y="180" width="370" height="120" class="f-box"/>
+  <text x="22" y="198" class="f-t b" style="font-size:13px" xml:space="preserve">因果编码器：第 1–20 层</text>
+  <rect x="22" y="208" width="40" height="16" class="f-bar"/>
+  <text x="68" y="220" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">第 1–2 层：只有局部窗口</text>
+  <rect x="22" y="230" width="40" height="16" class="f-bar hl"/>
+  <text x="68" y="242" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">第 3–20 层：+ 稀疏全局（CSA2）</text>
+  <text x="22" y="266" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">对每个提示词 token 运行；生成编码器的稀疏全局 KV</text>
+  <rect x="10" y="138" width="370" height="30" class="f-box hl"/>
+  <text x="195" y="158" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">解码器的全局 KV 由第 20 层的输出一次投影得到</text>
+  <rect x="10" y="20" width="370" height="106" class="f-box"/>
+  <text x="22" y="38" class="f-t b" style="font-size:13px" xml:space="preserve">解码器：第 21–40 层</text>
+  <rect x="22" y="48" width="40" height="16" class="f-bar"/>
+  <text x="68" y="60" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">每层局部窗口</text>
+  <rect x="22" y="70" width="40" height="16" class="f-box"/>
+  <text x="68" y="82" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">读取投影出的全局 KV</text>
+  <text x="22" y="104" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">解码器没有一层从自己的输入生成全局 KV</text>
+  <path d="M 195.0 138.0 L 195.0 128.0 M 198.0 134.3 L 195.0 128.0 L 192.0 134.3" class="f-link"/>
+  <path d="M 195.0 180.0 L 195.0 170.0 M 198.0 176.3 L 195.0 170.0 L 192.0 176.3" class="f-link"/>
+  <text x="410" y="40" class="f-t b" xml:space="preserve">预填充</text>
+  <rect x="410" y="54" width="130" height="20" class="f-bar hl"/>
+  <text x="548" y="68" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">编码器：全部 token</text>
+  <rect x="410" y="80" width="24" height="20" class="f-bar"/>
+  <rect x="434" y="80" width="106" height="20" class="f-box" style="opacity:.4"/>
+  <text x="548" y="94" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">解码器：只有最后一个窗口</text>
+  <text x="410" y="124" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">解码器的窗口只重放最后一个窗口的 token 来重建（有</text>
+  <text x="410" y="138" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">界重放），所以预填充约为一半工作量。</text>
+  <text x="410" y="190" class="f-t b" xml:space="preserve">保存什么</text>
+  <text x="410" y="210" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">HBM 中的全局 KV：每 token 890 字节。局部窗口 KV</text>
+  <text x="410" y="224" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">不持久化，而是重放。持久化的 KV 约为 V4-Flash 的</text>
+  <text x="410" y="238" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">1/8。</text>
+</svg>

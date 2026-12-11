@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 364" role="img" aria-label="Where Triton kernels can run: NVIDIA and AMD upstream, Intel and Ascend through vendor backends, Tile IR, FlagTree for other accelerators, and CPUs">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <rect x="4" y="150" width="120" height="54" class="f-box hl"/>
+  <text x="64" y="174" text-anchor="middle" class="f-t b" xml:space="preserve">Triton</text>
+  <text x="64" y="190" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">one source</text>
+  <path d="M 126 177 C 160 177, 160 30.7, 196 30.7" class="f-link"/>
+  <rect x="198" y="11.7143" width="278" height="38" class="f-box"/>
+  <text x="210" y="28.7143" class="f-t b" xml:space="preserve">NVIDIA</text>
+  <text x="210" y="43.7143" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">upstream</text>
+  <path d="M 126 177 C 160 177, 160 76.1, 196 76.1" class="f-link"/>
+  <rect x="198" y="57.1429" width="278" height="38" class="f-box"/>
+  <text x="210" y="74.1429" class="f-t b" xml:space="preserve">AMD</text>
+  <text x="210" y="89.1429" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">upstream</text>
+  <path d="M 126 177 C 160 177, 160 121.6, 196 121.6" class="f-link"/>
+  <rect x="198" y="102.571" width="278" height="38" class="f-box"/>
+  <text x="210" y="119.571" class="f-t b" xml:space="preserve">Intel GPUs</text>
+  <text x="210" y="134.571" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Intel XPU backend</text>
+  <path d="M 126 177 C 160 177, 160 167.0, 196 167.0" class="f-link"/>
+  <rect x="198" y="148" width="278" height="38" class="f-box"/>
+  <text x="210" y="165" class="f-t b" xml:space="preserve">Ascend</text>
+  <text x="210" y="180" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Triton-Ascend</text>
+  <path d="M 126 177 C 160 177, 160 212.4, 196 212.4" class="f-link q"/>
+  <rect x="198" y="193.429" width="278" height="38" class="f-q"/>
+  <text x="210" y="210.429" class="f-t b" xml:space="preserve">NVIDIA Tile IR</text>
+  <text x="210" y="225.429" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">incubator backend</text>
+  <path d="M 126 177 C 160 177, 160 257.9, 196 257.9" class="f-link q"/>
+  <rect x="198" y="238.857" width="278" height="38" class="f-q"/>
+  <text x="210" y="255.857" class="f-t b" xml:space="preserve">Chinese accelerators</text>
+  <text x="210" y="270.857" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FlagTree branches</text>
+  <path d="M 126 177 C 160 177, 160 303.3, 196 303.3" class="f-link q"/>
+  <rect x="198" y="284.286" width="278" height="38" class="f-q"/>
+  <text x="210" y="301.286" class="f-t b" xml:space="preserve">CPUs</text>
+  <text x="210" y="316.286" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">triton-cpu</text>
+  <path d="M 4 336 L 24 336" class="f-link"/>
+  <text x="30" y="340" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">upstream or vendor</text>
+  <path d="M 4 354 L 24 354" class="f-link q"/>
+  <text x="30" y="358" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">fork or incubator</text>
+</svg>

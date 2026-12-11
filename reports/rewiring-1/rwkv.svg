@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="RWKV versions from 2023 to 2026, and where its ideas went">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 40 56 L 720 56" class="f-link"/>
+  <text x="40" y="38" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2023</text>
+  <path d="M 40.0 50 L 40.0 62" class="f-link"/>
+  <text x="210" y="38" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2024</text>
+  <path d="M 210.0 50 L 210.0 62" class="f-link"/>
+  <text x="380" y="38" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2025</text>
+  <path d="M 380.0 50 L 380.0 62" class="f-link"/>
+  <text x="550" y="38" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2026</text>
+  <path d="M 550.0 50 L 550.0 62" class="f-link"/>
+  <circle cx="96.6667" cy="56" r="6" class="f-bar hl"/>
+  <text x="96.6667" y="80" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">RWKV-4</text>
+  <text x="96.6667" y="94" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">paper</text>
+  <circle cx="252.5" cy="56" r="6" class="f-bar hl"/>
+  <text x="252.5" y="80" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Eagle / Finch</text>
+  <text x="252.5" y="94" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">v5, v6</text>
+  <circle cx="408.333" cy="56" r="6" class="f-bar hl"/>
+  <text x="408.333" y="80" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">RWKV-7 Goose</text>
+  <text x="408.333" y="94" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">delta-rule state</text>
+  <circle cx="436.667" cy="56" r="6" class="f-bar hl"/>
+  <path d="M 436.7 62 L 436.7 140" class="f-link q" style="opacity:.5"/>
+  <text x="436.667" y="152" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">DeepEmbed</text>
+  <text x="436.667" y="166" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">announced</text>
+  <circle cx="507.5" cy="56" r="6" class="f-bar hl"/>
+  <path d="M 507.5 62 L 507.5 104" class="f-link q" style="opacity:.5"/>
+  <text x="507.5" y="116" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">RWKV-8 ROSA</text>
+  <text x="507.5" y="130" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">announced</text>
+  <circle cx="663.333" cy="56" r="6" class="f-bar hl"/>
+  <text x="663.333" y="80" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">RWKV7-G1k</text>
+  <text x="663.333" y="94" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">2.9B</text>
+  <text x="40" y="182" class="f-t b" style="font-size:13px" xml:space="preserve">Where its ideas landed</text>
+  <rect x="40" y="196" width="215" height="64" class="f-box"/>
+  <text x="147.5" y="217" text-anchor="middle" class="f-t b" xml:space="preserve">GoldFinch (2024)</text>
+  <text x="147.5" y="233" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">RWKV layers build one</text>
+  <text x="147.5" y="249" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">cache for attention · Part 2</text>
+  <rect x="273" y="196" width="215" height="64" class="f-box hl"/>
+  <text x="380.5" y="217" text-anchor="middle" class="f-t b" xml:space="preserve">Delta-rule mixers</text>
+  <text x="380.5" y="233" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Gated DeltaNet, KDA in</text>
+  <text x="380.5" y="249" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Qwen, Kimi, GLM hybrids</text>
+  <rect x="506" y="196" width="215" height="64" class="f-box"/>
+  <text x="613.5" y="217" text-anchor="middle" class="f-t b" xml:space="preserve">State as test-time</text>
+  <text x="613.5" y="233" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">learned memory</text>
+  <text x="613.5" y="249" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Part 5</text>
+  <text x="40" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Dates: papers and model names on arXiv and Hugging Face; DeepEmbed and ROSA from the RWKV</text>
+  <text x="40" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">wiki (announcements, no paper).</text>
+</svg>

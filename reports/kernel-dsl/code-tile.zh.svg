@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="同一个 GEMM tile 分别用 Triton 和 cuTile 写，已简化">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <rect x="12" y="12" width="366" height="296" class="f-q"/>
+  <text x="24" y="34" class="f-t b" xml:space="preserve">Triton</text>
+  <text x="366" y="34" text-anchor="end" class="f-t s" xml:space="preserve">指针</text>
+  <text x="24" y="60" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">@triton.jit</text>
+  <text x="24" y="77.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">def matmul(a_ptrs, b_ptrs, c_ptrs, K,</text>
+  <text x="24" y="95" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">           BM: tl.constexpr, BN: tl.constexpr,</text>
+  <text x="24" y="112.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">           BK: tl.constexpr):</text>
+  <text x="24" y="130" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">    m, n = tl.program_id(0), tl.program_id(1)</text>
+  <text x="24" y="147.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">    acc = tl.zeros((BM, BN), dtype=tl.float32)</text>
+  <text x="24" y="165" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">    for k in range(0, K, BK):</text>
+  <text x="24" y="182.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">        a = tl.load(a_ptrs)      # (BM, BK) tile</text>
+  <text x="24" y="200" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">        b = tl.load(b_ptrs)      # (BK, BN) tile</text>
+  <text x="24" y="217.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">        acc += tl.dot(a, b)</text>
+  <text x="24" y="235" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">        a_ptrs += BK</text>
+  <text x="24" y="252.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">        b_ptrs += BK * stride_bk</text>
+  <text x="24" y="270" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">    tl.store(c_ptrs, acc)</text>
+  <text x="24" y="328" class="f-t s" xml:space="preserve">地址和掩码由你计算</text>
+  <rect x="388" y="12" width="366" height="296" class="f-q"/>
+  <text x="400" y="34" class="f-t b" xml:space="preserve">cuTile</text>
+  <text x="742" y="34" text-anchor="end" class="f-t s" xml:space="preserve">tile 下标</text>
+  <text x="400" y="60" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">@ct.kernel</text>
+  <text x="400" y="77.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">def matmul(A, B, C, tm: ct.Constant[int],</text>
+  <text x="400" y="95" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">           tn: ct.Constant[int],</text>
+  <text x="400" y="112.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">           tk: ct.Constant[int]):</text>
+  <text x="400" y="130" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">    m, n = ct.bid(0), ct.bid(1)</text>
+  <text x="400" y="147.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">    acc = ct.full((tm, tn), 0, dtype=ct.float32)</text>
+  <text x="400" y="165" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">    for k in range(ct.num_tiles(A, 1, (tm, tk))):</text>
+  <text x="400" y="182.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">        a = ct.load(A, index=(m, k), shape=(tm, tk))</text>
+  <text x="400" y="200" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">        b = ct.load(B, index=(k, n), shape=(tk, tn))</text>
+  <text x="400" y="217.5" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">        acc = ct.mma(a, b, acc)</text>
+  <text x="400" y="235" class="f-t" style="text-transform:none;letter-spacing:0;font-size:10.5px" xml:space="preserve">    ct.store(C, index=(m, n), tile=acc)</text>
+  <text x="400" y="328" class="f-t s" xml:space="preserve">按下标取 tile，没有指针</text>
+</svg>

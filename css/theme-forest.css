@@ -1,0 +1,58 @@
+/*! This palette ("Editorial Forest" template) is adapted from beautiful-html-templates
+   (https://github.com/zarazhangrui/beautiful-html-templates), MIT License:
+
+   Copyright (c) 2026 Zara Zhang
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+*/
+/* Light theme in the "Editorial Forest" palette (to match the Forest report skin in css/rp-forest.css).
+   Light touch: oat-cream surfaces, forest-green accent, green serif headings (Source Serif 4; Chinese falls back to
+   Noto Serif SC). Body text, tables, labels and the dense views keep the site's sans and layouts. The block colours of
+   the model diagram (--c-*, --s-*) are data colours and stay as they are. Dark theme is untouched. */
+[data-theme="light"] {
+  --bg: #efe7d4;
+  --bg-2: #f7f2e6;
+  --bg-3: #e6dcc4;
+  --border: #d8ccb0;
+  --border-strong: #c3b594;
+  --text: #1a1a17;
+  --text-2: #4c4a41;
+  --text-3: #6b685c;
+  --accent: #2e4a2a;
+  --edge: #8a8573;
+  --edge-aux: #b3ab95;
+  --c-segment: #f4eee0;
+  --c-op: #fbf8f1;
+  /* chart series (--cat-*) keep the site's saturated light-theme colours: the earthy Forest set made highlighted
+     families hard to tell from the grey context dots on the Trends page */
+  --f-head: "Source Serif 4", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+}
+[data-theme="light"] :is(.view-head h2, .panel h2, .cv-head h2, .tr-card h3, .dr-body h3, .attn h2, .attn h3, .idea h4, h3.ideas-cat, h3.cmp-h) {
+  font-family: var(--f-head); font-weight: 600; color: #2e4a2a; letter-spacing: -.005em; }
+[data-theme="light"] .view-head h2 { font-weight: 500; font-size: 23px; letter-spacing: -.015em; }
+[data-theme="light"] .brand { font-family: var(--f-head); font-weight: 600; font-size: 16px; color: #2e4a2a; }
+[data-theme="light"] .topbar { border-bottom: 2px solid #2e4a2a; }
+[data-theme="light"] .seg button[aria-checked="true"], [data-theme="light"] .seg button[aria-selected="true"] { color: #f2dfe5; }
+/* selected tabs, toggles and pills: light sage with green text and a green underline instead of a solid green fill,
+   which read as too dark for a light mode (green on #cfdcc0 is 6.6:1) */
+[data-theme="light"] .seg button[aria-checked="true"], [data-theme="light"] .seg button[aria-selected="true"] {
+  background: #cfdcc0; color: #2e4a2a; font-weight: 600; box-shadow: inset 0 -2px 0 #2e4a2a; }
+[data-theme="light"] .ideas-areas button[aria-selected="true"], [data-theme="light"] .dr-steps button.on {
+  background: #cfdcc0; border-color: #2e4a2a; color: #2e4a2a; font-weight: 600; }
+[data-theme="light"] .ideas-areas button[aria-selected="true"] .n { color: #3f5c3a; }

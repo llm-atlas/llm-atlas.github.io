@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" role="img" aria-label="Test-time memory from 2024 to 2026">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 151.0 20 L 151.0 240" class="f-link q" style="opacity:.3"/>
+  <text x="154.968" y="24" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2025</text>
+  <path d="M 375.5 20 L 375.5 240" class="f-link q" style="opacity:.3"/>
+  <text x="379.484" y="24" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2026</text>
+  <rect x="38.7097" y="40" width="76" height="20" class="f-box"/>
+  <text x="44.7097" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">TTT layers</text>
+  <rect x="150.968" y="80" width="108" height="20" class="f-box"/>
+  <text x="156.968" y="94" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Titans (Google)</text>
+  <rect x="188.387" y="120" width="50.4" height="20" class="f-bar hl"/>
+  <text x="194.387" y="134" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">RWKV-7</text>
+  <rect x="207.097" y="40" width="44" height="20" class="f-box"/>
+  <text x="213.097" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">MIRAS</text>
+  <rect x="225.806" y="160" width="44" height="20" class="f-box"/>
+  <text x="231.806" y="174" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">ATLAS</text>
+  <rect x="225.806" y="200" width="37.6" height="20" class="f-box"/>
+  <text x="231.806" y="214" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">LaCT</text>
+  <rect x="263.226" y="120" width="120.8" height="20" class="f-bar"/>
+  <text x="269.226" y="134" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Memory Mosaics v2</text>
+  <rect x="338.065" y="40" width="152.8" height="20" class="f-box"/>
+  <text x="344.065" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Nested Learning / HOPE</text>
+  <rect x="356.774" y="160" width="56.8" height="20" class="f-box"/>
+  <text x="362.774" y="174" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">TTT-E2E</text>
+  <rect x="543.871" y="80" width="152.8" height="20" class="f-box"/>
+  <text x="549.871" y="94" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Titan-Llama (retrofit)</text>
+  <rect x="20" y="248" width="12" height="12" class="f-box"/>
+  <text x="38" y="258" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">paper</text>
+  <rect x="93" y="248" width="12" height="12" class="f-bar"/>
+  <text x="111" y="258" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">research model released</text>
+  <rect x="299.2" y="248" width="12" height="12" class="f-bar hl"/>
+  <text x="317.2" y="258" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">released model family</text>
+</svg>

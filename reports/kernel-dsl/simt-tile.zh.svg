@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="左：在 CUDA 中你为一个线程写程序，负责输出的一个元素。右：在 tile 语言中你为一个线程块的整个 tile 写程序，由编译器把它映射到线程和 warp">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <text x="20" y="26" class="f-t b" xml:space="preserve">CUDA（SIMT）：写一个线程</text>
+  <text x="20" y="44" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">每个输出元素一个程序</text>
+  <rect x="24" y="62" width="15" height="15" class="f-q"/>
+  <rect x="42" y="62" width="15" height="15" class="f-q"/>
+  <rect x="60" y="62" width="15" height="15" class="f-q"/>
+  <rect x="78" y="62" width="15" height="15" class="f-q"/>
+  <rect x="96" y="62" width="15" height="15" class="f-q"/>
+  <rect x="114" y="62" width="15" height="15" class="f-q"/>
+  <rect x="132" y="62" width="15" height="15" class="f-q"/>
+  <rect x="150" y="62" width="15" height="15" class="f-q"/>
+  <rect x="24" y="80" width="15" height="15" class="f-q"/>
+  <rect x="42" y="80" width="15" height="15" class="f-q"/>
+  <rect x="60" y="80" width="15" height="15" class="f-q"/>
+  <rect x="78" y="80" width="15" height="15" class="f-q"/>
+  <rect x="96" y="80" width="15" height="15" class="f-q"/>
+  <rect x="114" y="80" width="15" height="15" class="f-q"/>
+  <rect x="132" y="80" width="15" height="15" class="f-q"/>
+  <rect x="150" y="80" width="15" height="15" class="f-q"/>
+  <rect x="24" y="98" width="15" height="15" class="f-q"/>
+  <rect x="42" y="98" width="15" height="15" class="f-q"/>
+  <rect x="60" y="98" width="15" height="15" class="f-q"/>
+  <rect x="78" y="98" width="15" height="15" class="f-q"/>
+  <rect x="96" y="98" width="15" height="15" class="f-q"/>
+  <rect x="114" y="98" width="15" height="15" class="f-box hl"/>
+  <rect x="132" y="98" width="15" height="15" class="f-q"/>
+  <rect x="150" y="98" width="15" height="15" class="f-q"/>
+  <rect x="24" y="116" width="15" height="15" class="f-q"/>
+  <rect x="42" y="116" width="15" height="15" class="f-q"/>
+  <rect x="60" y="116" width="15" height="15" class="f-q"/>
+  <rect x="78" y="116" width="15" height="15" class="f-q"/>
+  <rect x="96" y="116" width="15" height="15" class="f-q"/>
+  <rect x="114" y="116" width="15" height="15" class="f-q"/>
+  <rect x="132" y="116" width="15" height="15" class="f-q"/>
+  <rect x="150" y="116" width="15" height="15" class="f-q"/>
+  <rect x="24" y="134" width="15" height="15" class="f-q"/>
+  <rect x="42" y="134" width="15" height="15" class="f-q"/>
+  <rect x="60" y="134" width="15" height="15" class="f-q"/>
+  <rect x="78" y="134" width="15" height="15" class="f-q"/>
+  <rect x="96" y="134" width="15" height="15" class="f-q"/>
+  <rect x="114" y="134" width="15" height="15" class="f-q"/>
+  <rect x="132" y="134" width="15" height="15" class="f-q"/>
+  <rect x="150" y="134" width="15" height="15" class="f-q"/>
+  <rect x="24" y="152" width="15" height="15" class="f-q"/>
+  <rect x="42" y="152" width="15" height="15" class="f-q"/>
+  <rect x="60" y="152" width="15" height="15" class="f-q"/>
+  <rect x="78" y="152" width="15" height="15" class="f-q"/>
+  <rect x="96" y="152" width="15" height="15" class="f-q"/>
+  <rect x="114" y="152" width="15" height="15" class="f-q"/>
+  <rect x="132" y="152" width="15" height="15" class="f-q"/>
+  <rect x="150" y="152" width="15" height="15" class="f-q"/>
+  <rect x="24" y="170" width="15" height="15" class="f-q"/>
+  <rect x="42" y="170" width="15" height="15" class="f-q"/>
+  <rect x="60" y="170" width="15" height="15" class="f-q"/>
+  <rect x="78" y="170" width="15" height="15" class="f-q"/>
+  <rect x="96" y="170" width="15" height="15" class="f-q"/>
+  <rect x="114" y="170" width="15" height="15" class="f-q"/>
+  <rect x="132" y="170" width="15" height="15" class="f-q"/>
+  <rect x="150" y="170" width="15" height="15" class="f-q"/>
+  <rect x="24" y="188" width="15" height="15" class="f-q"/>
+  <rect x="42" y="188" width="15" height="15" class="f-q"/>
+  <rect x="60" y="188" width="15" height="15" class="f-q"/>
+  <rect x="78" y="188" width="15" height="15" class="f-q"/>
+  <rect x="96" y="188" width="15" height="15" class="f-q"/>
+  <rect x="114" y="188" width="15" height="15" class="f-q"/>
+  <rect x="132" y="188" width="15" height="15" class="f-q"/>
+  <rect x="150" y="188" width="15" height="15" class="f-q"/>
+  <path d="M 128.0 102.0 L 184.0 84.0 M 178.9 88.8 L 184.0 84.0 L 177.1 83.0" class="f-link"/>
+  <text x="188" y="92" class="f-t" style="text-transform:none;letter-spacing:0;font-size:11px" xml:space="preserve">for k in range(K):</text>
+  <text x="188" y="109" class="f-t" style="text-transform:none;letter-spacing:0;font-size:11px" xml:space="preserve">  acc += a[i][k]*b[k][j]</text>
+  <text x="188" y="126" class="f-t" style="text-transform:none;letter-spacing:0;font-size:11px" xml:space="preserve">c[i][j] = acc</text>
+  <text x="24" y="226" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">64 个线程运行这段代码</text>
+  <text x="24" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">哪个线程负责哪个元素、</text>
+  <text x="24" y="316" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">线程间怎么协作，都由你决定</text>
+  <path d="M 380 20 L 380 320" class="f-link q"/>
+  <text x="400" y="26" class="f-t b" xml:space="preserve">Tile：写一个线程块</text>
+  <text x="400" y="44" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">每个输出 tile 一个程序</text>
+  <rect x="404" y="62" width="141" height="141" class="f-box hl"/>
+  <text x="476" y="138" text-anchor="middle" class="f-t b" xml:space="preserve">一个 tile</text>
+  <text x="570" y="78" class="f-t" style="text-transform:none;letter-spacing:0;font-size:11px" xml:space="preserve">acc = zeros(BM, BN)</text>
+  <text x="570" y="95" class="f-t" style="text-transform:none;letter-spacing:0;font-size:11px" xml:space="preserve">for k in tiles:</text>
+  <text x="570" y="112" class="f-t" style="text-transform:none;letter-spacing:0;font-size:11px" xml:space="preserve">  acc += dot(A_t, B_t)</text>
+  <text x="570" y="129" class="f-t" style="text-transform:none;letter-spacing:0;font-size:11px" xml:space="preserve">store(C_t, acc)</text>
+  <path d="M 476.0 208.0 L 476.0 266.0 M 473.0 259.7 L 476.0 266.0 L 479.0 259.7" class="f-link"/>
+  <text x="486" y="250" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">编译器负责映射</text>
+  <rect x="404" y="276" width="8" height="14" class="f-bar hl"/>
+  <rect x="414" y="276" width="8" height="14" class="f-bar hl"/>
+  <rect x="424" y="276" width="8" height="14" class="f-bar hl"/>
+  <rect x="434" y="276" width="8" height="14" class="f-bar hl"/>
+  <rect x="444" y="276" width="8" height="14" class="f-bar hl"/>
+  <rect x="454" y="276" width="8" height="14" class="f-bar hl"/>
+  <rect x="464" y="276" width="8" height="14" class="f-bar hl"/>
+  <rect x="474" y="276" width="8" height="14" class="f-bar hl"/>
+  <text x="442" y="308" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">warp 0</text>
+  <rect x="490" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="500" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="510" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="520" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="530" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="540" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="550" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="560" y="276" width="8" height="14" class="f-bar"/>
+  <text x="528" y="308" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">warp 1</text>
+  <rect x="576" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="586" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="596" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="606" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="616" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="626" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="636" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="646" y="276" width="8" height="14" class="f-bar"/>
+  <text x="614" y="308" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">warp 2</text>
+  <rect x="662" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="672" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="682" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="692" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="702" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="712" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="722" y="276" width="8" height="14" class="f-bar"/>
+  <rect x="732" y="276" width="8" height="14" class="f-bar"/>
+  <text x="700" y="308" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">warp 3</text>
+</svg>

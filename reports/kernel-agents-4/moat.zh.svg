@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="离开 CUDA 时，智能体让什么变便宜，什么仍然困难">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="200" y="26" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">智能体让它变便宜</text>
+  <rect x="30" y="44" width="340" height="42" class="f-box hl"/>
+  <text x="200" y="62" text-anchor="middle" class="f-t b" xml:space="preserve">编写和移植内核</text>
+  <text x="200" y="78" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Mythos 上 MI355X，Qwen 上平头哥 PPU</text>
+  <rect x="30" y="94" width="340" height="42" class="f-box hl"/>
+  <text x="200" y="112" text-anchor="middle" class="f-t b" xml:space="preserve">针对每种芯片和形状调优</text>
+  <text x="200" y="128" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">GEAK、KernelEvolve、AKA</text>
+  <rect x="30" y="144" width="340" height="42" class="f-box hl"/>
+  <text x="200" y="162" text-anchor="middle" class="f-t b" xml:space="preserve">服务参数和框架修复</text>
+  <text x="200" y="178" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Hyperloom</text>
+  <rect x="30" y="194" width="340" height="42" class="f-box hl"/>
+  <text x="200" y="212" text-anchor="middle" class="f-t b" xml:space="preserve">新模型首日支持</text>
+  <text x="200" y="228" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">智能体直接读新模型的代码</text>
+  <rect x="30" y="244" width="340" height="42" class="f-box hl"/>
+  <text x="200" y="262" text-anchor="middle" class="f-t b" xml:space="preserve">文档、示例和技能</text>
+  <text x="200" y="278" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">写一次，所有智能体都能用</text>
+  <text x="560" y="26" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">仍然困难，成为新的护城河</text>
+  <rect x="390" y="44" width="340" height="42" class="f-box"/>
+  <text x="560" y="62" text-anchor="middle" class="f-t b" xml:space="preserve">编译器和工具链</text>
+  <text x="560" y="78" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">编译器弱，所有内核都受限</text>
+  <rect x="390" y="94" width="340" height="42" class="f-box"/>
+  <text x="560" y="112" text-anchor="middle" class="f-t b" xml:space="preserve">横向扩展的推理服务</text>
+  <text x="560" y="128" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">集合通信、大规模 EP、分离式部署</text>
+  <rect x="390" y="144" width="340" height="42" class="f-box"/>
+  <text x="560" y="162" text-anchor="middle" class="f-t b" xml:space="preserve">大规模下的驱动和数值</text>
+  <text x="560" y="178" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">显存错误、精度回退</text>
+  <rect x="390" y="194" width="340" height="42" class="f-box"/>
+  <text x="560" y="212" text-anchor="middle" class="f-t b" xml:space="preserve">给智能体测试用的 GPU</text>
+  <text x="560" y="228" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">每个智能体都要测试循环</text>
+  <rect x="390" y="244" width="340" height="42" class="f-box"/>
+  <text x="560" y="262" text-anchor="middle" class="f-t b" xml:space="preserve">验证与评审</text>
+  <text x="560" y="278" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 3 部分的检查，人的注意力</text>
+  <text x="30" y="312" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">这是我们对本节来源以及第 3、4 部分的解读。</text>
+</svg>

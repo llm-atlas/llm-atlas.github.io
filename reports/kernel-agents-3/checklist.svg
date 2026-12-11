@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Eight questions to ask of a kernel-agent speedup claim">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="10" y="12" width="365" height="64" class="f-box hl"/>
+  <text x="22" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">1. Faster than what?</text>
+  <text x="38" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">eager, torch.compile, a library, the best known kernel</text>
+  <rect x="385" y="12" width="365" height="64" class="f-box"/>
+  <text x="397" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">2. On which inputs?</text>
+  <text x="413" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">the benchmarked shape only, or a sweep</text>
+  <rect x="10" y="86" width="365" height="64" class="f-box"/>
+  <text x="22" y="110" class="f-t b" style="font-size:13px" xml:space="preserve">3. Correct how?</text>
+  <text x="38" y="132" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">allclose on one tensor, hidden tests, contracts</text>
+  <rect x="385" y="86" width="365" height="64" class="f-box hl"/>
+  <text x="397" y="110" class="f-t b" style="font-size:13px" xml:space="preserve">4. End to end?</text>
+  <text x="413" y="132" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">kernel time, or the model's tokens per second</text>
+  <rect x="10" y="160" width="365" height="64" class="f-box"/>
+  <text x="22" y="184" class="f-t b" style="font-size:13px" xml:space="preserve">5. Mean or median?</text>
+  <text x="38" y="206" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">a few huge outliers move a mean</text>
+  <rect x="385" y="160" width="365" height="64" class="f-box"/>
+  <text x="397" y="184" class="f-t b" style="font-size:13px" xml:space="preserve">6. Measured how?</text>
+  <text x="413" y="206" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">locked clocks, flushed caches, isolated process</text>
+  <rect x="10" y="234" width="365" height="64" class="f-box"/>
+  <text x="22" y="258" class="f-t b" style="font-size:13px" xml:space="preserve">7. At what cost?</text>
+  <text x="38" y="280" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">tokens, GPU hours, days of search</text>
+  <rect x="385" y="234" width="365" height="64" class="f-box"/>
+  <text x="397" y="258" class="f-t b" style="font-size:13px" xml:space="preserve">8. Reproduced?</text>
+  <text x="413" y="280" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">code and kernels released, run by someone else</text>
+</svg>

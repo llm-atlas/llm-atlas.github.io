@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="TileBench on B200: geomean speedup over PyTorch 2.02 for Triton and 1.58 for cuTile; Triton faster on 37 of 45 operators; 7 and 5 of 45 reach 80% of roofline">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <text x="4" y="22" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Geomean speedup over PyTorch</text>
+  <text x="80" y="51" text-anchor="end" class="f-t b" xml:space="preserve">Triton</text>
+  <rect x="90" y="36" width="258.56" height="24" class="f-bar hl"/>
+  <text x="356.56" y="53" class="f-t b" xml:space="preserve">2.02×</text>
+  <text x="80" y="83" text-anchor="end" class="f-t b" xml:space="preserve">cuTile</text>
+  <rect x="90" y="68" width="202.24" height="24" class="f-bar"/>
+  <text x="300.24" y="85" class="f-t b" xml:space="preserve">1.58×</text>
+  <text x="4" y="118" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Operators where it is faster (of 45)</text>
+  <text x="80" y="147" text-anchor="end" class="f-t b" xml:space="preserve">Triton</text>
+  <rect x="90" y="132" width="263.111" height="24" class="f-bar hl"/>
+  <text x="361.111" y="149" class="f-t b" xml:space="preserve">37</text>
+  <text x="80" y="179" text-anchor="end" class="f-t b" xml:space="preserve">cuTile</text>
+  <rect x="90" y="164" width="56.8889" height="24" class="f-bar"/>
+  <text x="154.889" y="181" class="f-t b" xml:space="preserve">8</text>
+  <text x="4" y="214" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Operators at ≥80% of roofline (of 45)</text>
+  <text x="80" y="243" text-anchor="end" class="f-t b" xml:space="preserve">Triton</text>
+  <rect x="90" y="228" width="49.7778" height="24" class="f-bar hl"/>
+  <text x="147.778" y="245" class="f-t b" xml:space="preserve">7</text>
+  <text x="80" y="275" text-anchor="end" class="f-t b" xml:space="preserve">cuTile</text>
+  <rect x="90" y="260" width="35.5556" height="24" class="f-bar"/>
+  <text x="133.556" y="277" class="f-t b" xml:space="preserve">5</text>
+</svg>

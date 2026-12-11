@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" aria-label="Inkling 2 Mini 的循环：每一遍都从循环输入重新开始，并接收从上一遍读出的门控消息">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="145" y="22" text-anchor="middle" class="f-t b" xml:space="preserve">第 1 遍</text>
+  <rect x="70" y="210" width="150" height="30" class="f-box"/>
+  <text x="145" y="230" text-anchor="middle" class="f-t b" xml:space="preserve">循环输入（第 6 层）</text>
+  <rect x="70" y="160" width="150" height="34" class="f-box"/>
+  <text x="145" y="182" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">循环层</text>
+  <rect x="70" y="116" width="150" height="34" class="f-box"/>
+  <text x="145" y="138" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">循环层</text>
+  <rect x="70" y="72" width="150" height="34" class="f-box"/>
+  <text x="145" y="94" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">循环层</text>
+  <path d="M 145.0 210.0 L 145.0 196.0 M 148.0 202.3 L 145.0 196.0 L 142.0 202.3" class="f-link"/>
+  <rect x="228" y="252" width="64" height="40" class="f-box"/>
+  <text x="260" y="277" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">读取器</text>
+  <path d="M 220 60 C 250 60, 260 200, 260 250" class="f-link q"/>
+  <path d="M 292.0 272.0 L 296.0 150.0 M 298.8 156.4 L 296.0 150.0 L 292.8 156.2" class="f-link"/>
+  <text x="375" y="22" text-anchor="middle" class="f-t b" xml:space="preserve">第 2 遍</text>
+  <rect x="300" y="210" width="150" height="30" class="f-box"/>
+  <text x="375" y="230" text-anchor="middle" class="f-t b" xml:space="preserve">循环输入（第 6 层）</text>
+  <rect x="300" y="160" width="150" height="34" class="f-box hl"/>
+  <text x="375" y="182" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">循环层</text>
+  <rect x="300" y="116" width="150" height="34" class="f-box hl"/>
+  <text x="375" y="138" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">循环层</text>
+  <rect x="300" y="72" width="150" height="34" class="f-box hl"/>
+  <text x="375" y="94" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">循环层</text>
+  <path d="M 375.0 210.0 L 375.0 196.0 M 378.0 202.3 L 375.0 196.0 L 372.0 202.3" class="f-link"/>
+  <rect x="458" y="252" width="64" height="40" class="f-box"/>
+  <text x="490" y="277" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">读取器</text>
+  <path d="M 450 60 C 480 60, 490 200, 490 250" class="f-link q"/>
+  <path d="M 522.0 272.0 L 526.0 150.0 M 528.8 156.4 L 526.0 150.0 L 522.8 156.2" class="f-link"/>
+  <text x="605" y="22" text-anchor="middle" class="f-t b" xml:space="preserve">第 3 遍</text>
+  <rect x="530" y="210" width="150" height="30" class="f-box"/>
+  <text x="605" y="230" text-anchor="middle" class="f-t b" xml:space="preserve">循环输入（第 6 层）</text>
+  <rect x="530" y="160" width="150" height="34" class="f-box hl"/>
+  <text x="605" y="182" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">循环层</text>
+  <rect x="530" y="116" width="150" height="34" class="f-box hl"/>
+  <text x="605" y="138" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">循环层</text>
+  <rect x="530" y="72" width="150" height="34" class="f-box hl"/>
+  <text x="605" y="94" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">循环层</text>
+  <path d="M 605.0 210.0 L 605.0 196.0 M 608.0 202.3 L 605.0 196.0 L 602.0 202.3" class="f-link"/>
+  <text x="20" y="314" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">24 层中的第 6–17 层跑三遍。后一遍从进入循环时的状态重新开始；一个学出来的读取器对上一遍做注意力，门控</text>
+  <text x="20" y="328" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">把每层四条消息混入查询、键、值和 MLP 的输入（秩 64）。高亮：接收消息的层。</text>
+</svg>

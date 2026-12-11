@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="Sliding-window and full-attention layers, five to one, with an attention sink">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css) -->
+  <text x="110" y="22" class="f-t s">oldest token</text>
+  <text x="680" y="22" text-anchor="end" class="f-t s">newest token</text>
+  <text x="20" y="47" class="f-t s">window</text>
+  <rect x="110" y="34" width="570" height="14" class="f-box"/>
+  <rect x="620" y="34" width="60" height="14" class="f-bar hl"/>
+  <rect x="110" y="34" width="8" height="14" class="f-attn"/>
+  <text x="20" y="68" class="f-t s">window</text>
+  <rect x="110" y="55" width="570" height="14" class="f-box"/>
+  <rect x="620" y="55" width="60" height="14" class="f-bar hl"/>
+  <rect x="110" y="55" width="8" height="14" class="f-attn"/>
+  <text x="20" y="89" class="f-t s">window</text>
+  <rect x="110" y="76" width="570" height="14" class="f-box"/>
+  <rect x="620" y="76" width="60" height="14" class="f-bar hl"/>
+  <rect x="110" y="76" width="8" height="14" class="f-attn"/>
+  <text x="20" y="110" class="f-t s">window</text>
+  <rect x="110" y="97" width="570" height="14" class="f-box"/>
+  <rect x="620" y="97" width="60" height="14" class="f-bar hl"/>
+  <rect x="110" y="97" width="8" height="14" class="f-attn"/>
+  <text x="20" y="131" class="f-t s">window</text>
+  <rect x="110" y="118" width="570" height="14" class="f-box"/>
+  <rect x="620" y="118" width="60" height="14" class="f-bar hl"/>
+  <rect x="110" y="118" width="8" height="14" class="f-attn"/>
+  <text x="20" y="152" class="f-t s">full</text>
+  <rect x="110" y="139" width="570" height="14" class="f-box"/>
+  <rect x="110" y="139" width="570" height="14" class="f-bar hl"/>
+  <text x="20" y="173" class="f-t s">window</text>
+  <rect x="110" y="160" width="570" height="14" class="f-box"/>
+  <rect x="620" y="160" width="60" height="14" class="f-bar hl"/>
+  <rect x="110" y="160" width="8" height="14" class="f-attn"/>
+  <text x="20" y="194" class="f-t s">window</text>
+  <rect x="110" y="181" width="570" height="14" class="f-box"/>
+  <rect x="620" y="181" width="60" height="14" class="f-bar hl"/>
+  <rect x="110" y="181" width="8" height="14" class="f-attn"/>
+  <text x="20" y="215" class="f-t s">window</text>
+  <rect x="110" y="202" width="570" height="14" class="f-box"/>
+  <rect x="620" y="202" width="60" height="14" class="f-bar hl"/>
+  <rect x="110" y="202" width="8" height="14" class="f-attn"/>
+  <text x="20" y="236" class="f-t s">window</text>
+  <rect x="110" y="223" width="570" height="14" class="f-box"/>
+  <rect x="620" y="223" width="60" height="14" class="f-bar hl"/>
+  <rect x="110" y="223" width="8" height="14" class="f-attn"/>
+  <text x="20" y="257" class="f-t s">window</text>
+  <rect x="110" y="244" width="570" height="14" class="f-box"/>
+  <rect x="620" y="244" width="60" height="14" class="f-bar hl"/>
+  <rect x="110" y="244" width="8" height="14" class="f-attn"/>
+  <text x="20" y="278" class="f-t s">full</text>
+  <rect x="110" y="265" width="570" height="14" class="f-box"/>
+  <rect x="110" y="265" width="570" height="14" class="f-bar hl"/>
+  <text x="686" y="151" class="f-t s">grows</text>
+  <text x="686" y="46" class="f-t s">fixed</text>
+  <text x="20" y="306" class="f-t s">Left edge: a sink (first token or a learned logit) keeps softmax stable</text>
+  <text x="20" y="326" class="f-t s">Highlighted: what each layer keeps and reads</text>
+</svg>

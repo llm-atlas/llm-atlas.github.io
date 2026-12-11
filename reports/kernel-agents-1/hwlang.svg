@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" role="img" aria-label="Kernel-agent entries by hardware and kernel language">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="177" y="38" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">CUDA</text>
+  <text x="251" y="38" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Triton</text>
+  <text x="325" y="38" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">HIP</text>
+  <text x="399" y="38" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Ascend C</text>
+  <text x="473" y="38" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">TileLang</text>
+  <text x="547" y="38" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">CUTLASS</text>
+  <text x="621" y="38" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">CuTe</text>
+  <text x="695" y="38" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">PTX</text>
+  <text x="130" y="81" text-anchor="end" class="f-t b" xml:space="preserve">NVIDIA</text>
+  <rect x="142" y="52" width="70" height="48" class="f-box"/>
+  <rect x="142" y="52" width="70" height="48" class="f-c1" style="opacity:1.00"/>
+  <text x="177" y="81" text-anchor="middle" class="f-t b" xml:space="preserve">102</text>
+  <rect x="216" y="52" width="70" height="48" class="f-box"/>
+  <rect x="216" y="52" width="70" height="48" class="f-c1" style="opacity:0.78"/>
+  <text x="251" y="81" text-anchor="middle" class="f-t b" xml:space="preserve">56</text>
+  <rect x="290" y="52" width="70" height="48" class="f-box"/>
+  <rect x="290" y="52" width="70" height="48" class="f-c1" style="opacity:0.37"/>
+  <text x="325" y="81" text-anchor="middle" class="f-t b" xml:space="preserve">7</text>
+  <rect x="364" y="52" width="70" height="48" class="f-box"/>
+  <rect x="364" y="52" width="70" height="48" class="f-c1" style="opacity:0.23"/>
+  <text x="399" y="81" text-anchor="middle" class="f-t b" xml:space="preserve">1</text>
+  <rect x="438" y="52" width="70" height="48" class="f-box"/>
+  <rect x="438" y="52" width="70" height="48" class="f-c1" style="opacity:0.40"/>
+  <text x="473" y="81" text-anchor="middle" class="f-t b" xml:space="preserve">9</text>
+  <rect x="512" y="52" width="70" height="48" class="f-box"/>
+  <rect x="512" y="52" width="70" height="48" class="f-c1" style="opacity:0.45"/>
+  <text x="547" y="81" text-anchor="middle" class="f-t b" xml:space="preserve">13</text>
+  <rect x="586" y="52" width="70" height="48" class="f-box"/>
+  <rect x="586" y="52" width="70" height="48" class="f-c1" style="opacity:0.43"/>
+  <text x="621" y="81" text-anchor="middle" class="f-t b" xml:space="preserve">11</text>
+  <rect x="660" y="52" width="70" height="48" class="f-box"/>
+  <rect x="660" y="52" width="70" height="48" class="f-c1" style="opacity:0.42"/>
+  <text x="695" y="81" text-anchor="middle" class="f-t b" xml:space="preserve">10</text>
+  <text x="130" y="133" text-anchor="end" class="f-t b" xml:space="preserve">AMD</text>
+  <rect x="142" y="104" width="70" height="48" class="f-box"/>
+  <rect x="142" y="104" width="70" height="48" class="f-c1" style="opacity:0.39"/>
+  <text x="177" y="133" text-anchor="middle" class="f-t b" xml:space="preserve">8</text>
+  <rect x="216" y="104" width="70" height="48" class="f-box"/>
+  <rect x="216" y="104" width="70" height="48" class="f-c1" style="opacity:0.45"/>
+  <text x="251" y="133" text-anchor="middle" class="f-t b" xml:space="preserve">13</text>
+  <rect x="290" y="104" width="70" height="48" class="f-box"/>
+  <rect x="290" y="104" width="70" height="48" class="f-c1" style="opacity:0.49"/>
+  <text x="325" y="133" text-anchor="middle" class="f-t b" xml:space="preserve">16</text>
+  <rect x="364" y="104" width="70" height="48" class="f-box"/>
+  <rect x="364" y="104" width="70" height="48" class="f-c1" style="opacity:0.23"/>
+  <text x="399" y="133" text-anchor="middle" class="f-t b" xml:space="preserve">1</text>
+  <rect x="438" y="104" width="70" height="48" class="f-box"/>
+  <rect x="438" y="104" width="70" height="48" class="f-c1" style="opacity:0.30"/>
+  <text x="473" y="133" text-anchor="middle" class="f-t b" xml:space="preserve">3</text>
+  <rect x="512" y="104" width="70" height="48" class="f-box"/>
+  <rect x="512" y="104" width="70" height="48" class="f-c1" style="opacity:0.27"/>
+  <text x="547" y="133" text-anchor="middle" class="f-t b" xml:space="preserve">2</text>
+  <rect x="586" y="104" width="70" height="48" class="f-box"/>
+  <rect x="586" y="104" width="70" height="48" class="f-c1" style="opacity:0.27"/>
+  <text x="621" y="133" text-anchor="middle" class="f-t b" xml:space="preserve">2</text>
+  <rect x="660" y="104" width="70" height="48" class="f-box"/>
+  <rect x="660" y="104" width="70" height="48" class="f-c1" style="opacity:0.23"/>
+  <text x="695" y="133" text-anchor="middle" class="f-t b" xml:space="preserve">1</text>
+  <text x="130" y="185" text-anchor="end" class="f-t b" xml:space="preserve">Ascend</text>
+  <rect x="142" y="156" width="70" height="48" class="f-box"/>
+  <rect x="142" y="156" width="70" height="48" class="f-c1" style="opacity:0.27"/>
+  <text x="177" y="185" text-anchor="middle" class="f-t b" xml:space="preserve">2</text>
+  <rect x="216" y="156" width="70" height="48" class="f-box"/>
+  <rect x="216" y="156" width="70" height="48" class="f-c1" style="opacity:0.36"/>
+  <text x="251" y="185" text-anchor="middle" class="f-t b" xml:space="preserve">6</text>
+  <rect x="290" y="156" width="70" height="48" class="f-box"/>
+  <rect x="290" y="156" width="70" height="48" class="f-c1" style="opacity:0.23"/>
+  <text x="325" y="185" text-anchor="middle" class="f-t b" xml:space="preserve">1</text>
+  <rect x="364" y="156" width="70" height="48" class="f-box"/>
+  <rect x="364" y="156" width="70" height="48" class="f-c1" style="opacity:0.48"/>
+  <text x="399" y="185" text-anchor="middle" class="f-t b" xml:space="preserve">15</text>
+  <rect x="438" y="156" width="70" height="48" class="f-box"/>
+  <rect x="438" y="156" width="70" height="48" class="f-c1" style="opacity:0.32"/>
+  <text x="473" y="185" text-anchor="middle" class="f-t b" xml:space="preserve">4</text>
+  <rect x="512" y="156" width="70" height="48" class="f-box"/>
+  <rect x="586" y="156" width="70" height="48" class="f-box"/>
+  <rect x="586" y="156" width="70" height="48" class="f-c1" style="opacity:0.23"/>
+  <text x="621" y="185" text-anchor="middle" class="f-t b" xml:space="preserve">1</text>
+  <rect x="660" y="156" width="70" height="48" class="f-box"/>
+  <text x="130" y="237" text-anchor="end" class="f-t b" xml:space="preserve">Apple</text>
+  <rect x="142" y="208" width="70" height="48" class="f-box"/>
+  <rect x="142" y="208" width="70" height="48" class="f-c1" style="opacity:0.30"/>
+  <text x="177" y="237" text-anchor="middle" class="f-t b" xml:space="preserve">3</text>
+  <rect x="216" y="208" width="70" height="48" class="f-box"/>
+  <rect x="216" y="208" width="70" height="48" class="f-c1" style="opacity:0.23"/>
+  <text x="251" y="237" text-anchor="middle" class="f-t b" xml:space="preserve">1</text>
+  <rect x="290" y="208" width="70" height="48" class="f-box"/>
+  <rect x="290" y="208" width="70" height="48" class="f-c1" style="opacity:0.27"/>
+  <text x="325" y="237" text-anchor="middle" class="f-t b" xml:space="preserve">2</text>
+  <rect x="364" y="208" width="70" height="48" class="f-box"/>
+  <rect x="438" y="208" width="70" height="48" class="f-box"/>
+  <rect x="512" y="208" width="70" height="48" class="f-box"/>
+  <rect x="512" y="208" width="70" height="48" class="f-c1" style="opacity:0.23"/>
+  <text x="547" y="237" text-anchor="middle" class="f-t b" xml:space="preserve">1</text>
+  <rect x="586" y="208" width="70" height="48" class="f-box"/>
+  <rect x="586" y="208" width="70" height="48" class="f-c1" style="opacity:0.23"/>
+  <text x="621" y="237" text-anchor="middle" class="f-t b" xml:space="preserve">1</text>
+  <rect x="660" y="208" width="70" height="48" class="f-box"/>
+  <text x="140" y="280" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">entries tagged with both · shade grows with the square root of the count</text>
+</svg>

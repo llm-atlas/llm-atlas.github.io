@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-label="RSInfer splits the engine into stateless Logic Units that reload in seconds and long-lived State Units that stay on the GPU">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="20" y="40" width="340" height="230" class="f-box"/>
+  <text x="36" y="64" class="f-t b" xml:space="preserve">Logic Units</text>
+  <text x="36" y="82" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">stateless · hot-reload in seconds</text>
+  <rect x="36" y="100" width="96" height="42" class="f-box"/>
+  <text x="84" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">scheduler</text>
+  <rect x="140" y="100" width="96" height="42" class="f-box"/>
+  <text x="188" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">policies</text>
+  <rect x="244" y="100" width="96" height="42" class="f-box"/>
+  <text x="292" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">frontend</text>
+  <rect x="36" y="154" width="96" height="42" class="f-box"/>
+  <text x="84" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">models</text>
+  <rect x="140" y="154" width="96" height="42" class="f-box"/>
+  <text x="188" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">layers</text>
+  <rect x="244" y="154" width="96" height="42" class="f-box hl"/>
+  <text x="292" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">kernels</text>
+  <rect x="400" y="40" width="340" height="230" class="f-box hl"/>
+  <text x="416" y="64" class="f-t b" xml:space="preserve">State Units</text>
+  <text x="416" y="82" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">long-lived · stay resident</text>
+  <rect x="416" y="100" width="96" height="42" class="f-q"/>
+  <text x="464" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">weights</text>
+  <rect x="520" y="100" width="96" height="42" class="f-q"/>
+  <text x="568" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">KV pools</text>
+  <rect x="624" y="100" width="96" height="42" class="f-q"/>
+  <text x="672" y="126" text-anchor="middle" class="f-t b" xml:space="preserve">GDN / SWA</text>
+  <rect x="416" y="154" width="96" height="42" class="f-q"/>
+  <text x="464" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">host cache</text>
+  <rect x="520" y="154" width="96" height="42" class="f-q"/>
+  <text x="568" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">experts</text>
+  <rect x="624" y="154" width="96" height="42" class="f-q"/>
+  <text x="672" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">NCCL comms</text>
+  <path d="M 362.0 160.0 L 398.0 160.0 M 391.7 163.0 L 398.0 160.0 L 391.7 157.0" class="f-link"/>
+  <path d="M 398.0 180.0 L 362.0 180.0 M 368.3 177.0 L 362.0 180.0 L 368.3 183.0" class="f-link"/>
+  <rect x="200" y="284" width="360" height="34" class="f-box hl"/>
+  <text x="380" y="306" text-anchor="middle" class="f-t b" xml:space="preserve">core.deps: what must reload, recapture, drain?</text>
+  <text x="380" y="336" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">from the change set to the smallest safe step on the 7-rung action ladder</text>
+  <text x="20" y="24" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">An agent edits a Logic Unit (often a kernel); the State Units are not touched.</text>
+</svg>

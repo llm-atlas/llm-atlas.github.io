@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-label="Claimed compute-equivalent gains of residual and normalisation changes, with their extra cost">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 230.0 30 L 230.0 240" class="f-link q" style="opacity:.25"/>
+  <text x="230" y="256" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1×</text>
+  <path d="M 292.4 30 L 292.4 240" class="f-link q" style="opacity:.25"/>
+  <text x="292.448" y="256" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2×</text>
+  <path d="M 375.0 30 L 375.0 240" class="f-link q" style="opacity:.25"/>
+  <text x="375" y="256" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">5×</text>
+  <path d="M 437.4 30 L 437.4 240" class="f-link q" style="opacity:.25"/>
+  <text x="437.448" y="256" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">10×</text>
+  <path d="M 499.9 30 L 499.9 240" class="f-link q" style="opacity:.25"/>
+  <text x="499.896" y="256" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">20×</text>
+  <text x="600" y="24" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">extra cost</text>
+  <text x="218" y="56" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">MUDDFormer</text>
+  <text x="218" y="72" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">2.8B vs Pythia</text>
+  <rect x="230" y="44" width="52.9558" height="20" class="f-bar"/>
+  <rect x="282.956" y="44" width="25.9183" height="20" class="f-bar hl"/>
+  <text x="314.874" y="59" class="f-t b" style="font-size:12px" xml:space="preserve">1.8–2.4×</text>
+  <text x="600" y="59" class="f-t b" style="font-size:12px" xml:space="preserve">+0.4% compute</text>
+  <text x="218" y="106" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">xHC</text>
+  <text x="218" y="122" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">18B MoE, vs plain</text>
+  <rect x="230" y="94" width="36.5298" height="20" class="f-bar"/>
+  <text x="272.53" y="109" class="f-t b" style="font-size:12px" xml:space="preserve">1.5×</text>
+  <text x="600" y="109" class="f-t b" style="font-size:12px" xml:space="preserve">modest FLOPs</text>
+  <text x="218" y="156" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Training nGPT</text>
+  <text x="218" y="172" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">30B, tokens to match AdamW</text>
+  <rect x="230" y="144" width="62.4481" height="20" class="f-bar"/>
+  <text x="298.448" y="159" class="f-t b" style="font-size:12px" xml:space="preserve">2×</text>
+  <text x="600" y="159" class="f-t b" style="font-size:12px" xml:space="preserve">about +6%</text>
+  <text x="218" y="206" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">nGPT (2024)</text>
+  <text x="218" y="222" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">≤1B, training steps</text>
+  <rect x="230" y="194" width="124.896" height="20" class="f-bar"/>
+  <rect x="354.896" y="194" width="145" height="20" class="f-bar hl"/>
+  <text x="505.896" y="209" class="f-t b" style="font-size:12px" xml:space="preserve">4–20×</text>
+  <text x="600" y="209" class="f-t b" style="font-size:12px" xml:space="preserve">slower steps</text>
+  <text x="20" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Log scale; each claim is the authors' own, against their own baseline. A highlighted span is a</text>
+  <text x="20" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">reported range. Small-scale gains (nGPT's 4–20×) shrank at 30B (about 2×), a pattern to expect</text>
+  <text x="20" y="312" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">for the others too.</text>
+</svg>

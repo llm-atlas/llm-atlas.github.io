@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="各模型参数中查找表所占比例（LLM Atlas）：26% 到 46%">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="188" y="56" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Gemma 3n E4B</text>
+  <text x="188" y="71" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">6.9B</text>
+  <rect x="200" y="44" width="236.856" height="22" class="f-bar"/>
+  <rect x="436.856" y="44" width="123.144" height="22" class="f-bar hl"/>
+  <text x="570" y="60" class="f-t b" style="font-size:13px" xml:space="preserve">34%</text>
+  <text x="612" y="60" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2.4B 在表中</text>
+  <text x="188" y="102" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Qwen4-35B-A3B</text>
+  <text x="188" y="117" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">56B · 3.8B 激活</text>
+  <rect x="200" y="90" width="227.205" height="22" class="f-bar"/>
+  <rect x="427.205" y="90" width="132.795" height="22" class="f-bar hl"/>
+  <text x="570" y="106" class="f-t b" style="font-size:13px" xml:space="preserve">37%</text>
+  <text x="612" y="106" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">20.5B 在表中</text>
+  <text x="188" y="148" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">LongCat-Flash-Lite</text>
+  <text x="188" y="163" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">69B · 4.9B 激活</text>
+  <rect x="200" y="136" width="195.094" height="22" class="f-bar"/>
+  <rect x="395.094" y="136" width="164.906" height="22" class="f-bar hl"/>
+  <text x="570" y="152" class="f-t b" style="font-size:13px" xml:space="preserve">46%</text>
+  <text x="612" y="152" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">31.4B 在表中</text>
+  <text x="188" y="194" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Hy4-flash</text>
+  <text x="188" y="209" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">219B · 11.6B 激活</text>
+  <rect x="200" y="182" width="255.818" height="22" class="f-bar"/>
+  <rect x="455.818" y="182" width="104.182" height="22" class="f-bar hl"/>
+  <text x="570" y="198" class="f-t b" style="font-size:13px" xml:space="preserve">29%</text>
+  <text x="612" y="198" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">63.4B 在表中</text>
+  <text x="188" y="240" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">DeepSeek-V4.1-Flash</text>
+  <text x="188" y="255" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">748B · 16.8B 激活</text>
+  <rect x="200" y="228" width="265.437" height="22" class="f-bar"/>
+  <rect x="465.437" y="228" width="94.5632" height="22" class="f-bar hl"/>
+  <text x="570" y="244" class="f-t b" style="font-size:13px" xml:space="preserve">26%</text>
+  <text x="612" y="244" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">196.6B 在表中</text>
+  <rect x="200" y="274" width="12" height="12" class="f-bar"/>
+  <text x="218" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">网络参数</text>
+  <rect x="290.76" y="274" width="12" height="12" class="f-bar hl"/>
+  <text x="308.76" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">查找表（只读取，不做乘法）</text>
+  <text x="20" y="310" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">由 LLM Atlas 根据各模型权重统计：总参数含查找表，每 token 激活参数不含查找表。Gemma 3n 是稠密模型，其余</text>
+  <text x="20" y="324" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">是 MoE。</text>
+</svg>

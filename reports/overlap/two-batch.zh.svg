@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="双批次重叠：单个批次要等自己的分发和合并；两个半批次轮流进行">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_systems.py -->
+  <text x="20" y="24" class="f-t b">一个批次：SM 要等每一次 all-to-all</text>
+  <text x="140" y="49" text-anchor="end" class="f-t s">SM</text>
+  <text x="140" y="75" text-anchor="end" class="f-t s">链路</text>
+  <rect x="150" y="36" width="117" height="18" class="f-q"/>
+  <text x="208.5" y="50" text-anchor="middle" class="f-t b">注意力</text>
+  <rect x="270" y="62" width="97" height="18" class="f-box hl"/>
+  <text x="318.5" y="76" text-anchor="middle" class="f-t b">分发</text>
+  <rect x="370" y="36" width="117" height="18" class="f-q"/>
+  <text x="428.5" y="50" text-anchor="middle" class="f-t b">专家</text>
+  <rect x="490" y="62" width="97" height="18" class="f-box hl"/>
+  <text x="538.5" y="76" text-anchor="middle" class="f-t b">合并</text>
+  <rect x="590" y="36" width="117" height="18" class="f-q"/>
+  <text x="648.5" y="50" text-anchor="middle" class="f-t b">注意力</text>
+  <text x="20" y="144" class="f-t b">两个半批次 A 和 B 轮流</text>
+  <text x="140" y="169" text-anchor="end" class="f-t s">SM</text>
+  <text x="140" y="195" text-anchor="end" class="f-t s">链路</text>
+  <rect x="150" y="156" width="77" height="18" class="f-q"/>
+  <text x="188.5" y="170" text-anchor="middle" class="f-t b">A 注意力</text>
+  <rect x="230" y="156" width="77" height="18" class="f-q"/>
+  <text x="268.5" y="170" text-anchor="middle" class="f-t b">B 注意力</text>
+  <rect x="310" y="156" width="77" height="18" class="f-q"/>
+  <text x="348.5" y="170" text-anchor="middle" class="f-t b">A 专家</text>
+  <rect x="390" y="156" width="77" height="18" class="f-q"/>
+  <text x="428.5" y="170" text-anchor="middle" class="f-t b">B 专家</text>
+  <rect x="470" y="156" width="77" height="18" class="f-q"/>
+  <text x="508.5" y="170" text-anchor="middle" class="f-t b">A 注意力</text>
+  <rect x="550" y="156" width="77" height="18" class="f-q"/>
+  <text x="588.5" y="170" text-anchor="middle" class="f-t b">B 注意力</text>
+  <rect x="230" y="182" width="77" height="18" class="f-box hl"/>
+  <text x="268.5" y="196" text-anchor="middle" class="f-t b">A 分发</text>
+  <rect x="310" y="182" width="77" height="18" class="f-box hl"/>
+  <text x="348.5" y="196" text-anchor="middle" class="f-t b">B 分发</text>
+  <rect x="390" y="182" width="77" height="18" class="f-box hl"/>
+  <text x="428.5" y="196" text-anchor="middle" class="f-t b">A 合并</text>
+  <rect x="470" y="182" width="77" height="18" class="f-box hl"/>
+  <text x="508.5" y="196" text-anchor="middle" class="f-t b">B 合并</text>
+  <text x="20" y="250" class="f-t s">每一半只有原来一半大，所以每个内核的效率更低。</text>
+  <text x="20" y="268" class="f-t s">解码时批次要足够大才能拆分：SGLang 测得低于约</text>
+  <text x="20" y="286" class="f-t s">64–128 个 token 时没有收益。</text>
+  <rect x="20" y="320" width="18" height="12" class="f-q"/>
+  <text x="44" y="330" class="f-t s">计算</text>
+  <rect x="89" y="320" width="18" height="12" class="f-box hl"/>
+  <text x="113" y="330" class="f-t s">all-to-all</text>
+  <text x="740" y="330" text-anchor="end" class="f-t s">示意图；一层；时间 →</text>
+</svg>

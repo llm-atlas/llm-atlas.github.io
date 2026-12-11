@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="Four ways a layer can combine earlier layers' outputs: plain sum, dense weighted mix, attention over depth, several streams">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="98" y="22" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">Plain residual</text>
+  <rect x="30" y="190" width="52" height="24" class="f-box"/>
+  <text x="56" y="206" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L1</text>
+  <rect x="30" y="150" width="52" height="24" class="f-box"/>
+  <text x="56" y="166" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L2</text>
+  <rect x="30" y="110" width="52" height="24" class="f-box"/>
+  <text x="56" y="126" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L3</text>
+  <rect x="30" y="70" width="52" height="24" class="f-box"/>
+  <text x="56" y="86" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L4</text>
+  <rect x="122" y="40" width="52" height="28" class="f-box hl"/>
+  <text x="148" y="59" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">next</text>
+  <path d="M 82 202 L 106 202 L 106 68" class="f-link q"/>
+  <path d="M 82 162 L 106 162 L 106 68" class="f-link q"/>
+  <path d="M 82 122 L 106 122 L 106 68" class="f-link q"/>
+  <path d="M 82 82 L 106 82 L 106 68" class="f-link q"/>
+  <text x="112" y="150" class="f-t b" style="font-size:12px" xml:space="preserve">Σ ×1</text>
+  <text x="14" y="246" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Every output is added</text>
+  <text x="14" y="260" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">with weight 1. One</text>
+  <text x="14" y="274" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">stream, nothing</text>
+  <text x="14" y="288" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">learned.</text>
+  <text x="284" y="22" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">Dense (MUDD)</text>
+  <rect x="216" y="190" width="52" height="24" class="f-box"/>
+  <text x="242" y="206" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L1</text>
+  <rect x="216" y="150" width="52" height="24" class="f-box"/>
+  <text x="242" y="166" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L2</text>
+  <rect x="216" y="110" width="52" height="24" class="f-box"/>
+  <text x="242" y="126" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L3</text>
+  <rect x="216" y="70" width="52" height="24" class="f-box"/>
+  <text x="242" y="86" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L4</text>
+  <rect x="308" y="40" width="52" height="28" class="f-box hl"/>
+  <text x="334" y="59" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">next</text>
+  <path d="M 268 202 L 334 68" class="f-link" style="stroke-width:0.8"/>
+  <path d="M 268 162 L 334 68" class="f-link" style="stroke-width:1.4"/>
+  <path d="M 268 122 L 334 68" class="f-link" style="stroke-width:2.0"/>
+  <path d="M 268 82 L 334 68" class="f-link" style="stroke-width:2.5999999999999996"/>
+  <text x="200" y="246" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Weights per position</text>
+  <text x="200" y="260" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">and per input (q, k,</text>
+  <text x="200" y="274" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">v, residual) over all</text>
+  <text x="200" y="288" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">earlier outputs.</text>
+  <text x="470" y="22" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">Attention residuals</text>
+  <rect x="402" y="190" width="52" height="24" class="f-box"/>
+  <text x="428" y="206" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L1</text>
+  <rect x="402" y="150" width="52" height="24" class="f-box"/>
+  <text x="428" y="166" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L2</text>
+  <rect x="402" y="110" width="52" height="24" class="f-box"/>
+  <text x="428" y="126" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L3</text>
+  <rect x="402" y="70" width="52" height="24" class="f-box"/>
+  <text x="428" y="86" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">L4</text>
+  <rect x="494" y="40" width="52" height="28" class="f-box hl"/>
+  <text x="520" y="59" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">next</text>
+  <circle cx="520" cy="120" r="14" class="f-bar hl"/>
+  <path d="M 454 202 L 506 120" class="f-link q"/>
+  <path d="M 454 162 L 506 120" class="f-link q"/>
+  <path d="M 454 122 L 506 120" class="f-link q"/>
+  <path d="M 454 82 L 506 120" class="f-link q"/>
+  <path d="M 520.0 106.0 L 520.0 70.0 M 523.0 76.3 L 520.0 70.0 L 517.0 76.3" class="f-link"/>
+  <text x="386" y="246" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">A learned query per</text>
+  <text x="386" y="260" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">layer picks earlier</text>
+  <text x="386" y="274" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">outputs by softmax</text>
+  <text x="386" y="288" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">over depth.</text>
+  <text x="656" y="22" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">Hyper-connections</text>
+  <rect x="680" y="40" width="52" height="28" class="f-box hl"/>
+  <text x="706" y="59" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">next</text>
+  <rect x="588" y="70" width="8" height="144" class="f-bar hl" style="opacity:.8"/>
+  <rect x="602" y="70" width="8" height="144" class="f-bar" style="opacity:.8"/>
+  <rect x="616" y="70" width="8" height="144" class="f-bar" style="opacity:.8"/>
+  <rect x="630" y="70" width="8" height="144" class="f-bar" style="opacity:.8"/>
+  <rect x="650" y="120" width="82" height="30" class="f-box"/>
+  <text x="691" y="140" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">mix n streams</text>
+  <path d="M 691.0 120.0 L 706.0 70.0 M 707.1 76.9 L 706.0 70.0 L 701.3 75.2" class="f-link"/>
+  <text x="572" y="246" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">n parallel streams;</text>
+  <text x="572" y="260" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">learned matrices read</text>
+  <text x="572" y="274" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">from and write back to</text>
+  <text x="572" y="288" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">them.</text>
+</svg>

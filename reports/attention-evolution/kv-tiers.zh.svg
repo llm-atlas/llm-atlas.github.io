@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="解码所用 KV 缓存可以放在哪里，按注意力类型">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css) -->
+  <rect x="230" y="20" width="150" height="56" class="f-box"/>
+  <text x="305" y="44" text-anchor="middle" class="f-t b">GPU HBM</text>
+  <text x="305" y="64" text-anchor="middle" class="f-t s">快、容量小</text>
+  <rect x="410" y="20" width="150" height="56" class="f-box"/>
+  <text x="485" y="44" text-anchor="middle" class="f-t b">主机内存</text>
+  <text x="485" y="64" text-anchor="middle" class="f-t s">更大，经 PCIe</text>
+  <rect x="590" y="20" width="150" height="56" class="f-box"/>
+  <text x="665" y="44" text-anchor="middle" class="f-t b">SSD</text>
+  <text x="665" y="64" text-anchor="middle" class="f-t s">最大、最慢</text>
+  <text x="20" y="124" class="f-t b">密集注意力</text>
+  <text x="20" y="142" class="f-t s">MHA、GQA、MLA</text>
+  <rect x="230" y="104" width="150" height="44" class="f-attn"/>
+  <text x="305" y="131" text-anchor="middle" class="f-t b">全部</text>
+  <rect x="410" y="104" width="150" height="44" class="f-box"/>
+  <rect x="590" y="104" width="150" height="44" class="f-box"/>
+  <text x="20" y="186" class="f-t b">有界缓存</text>
+  <text x="20" y="204" class="f-t s">窗口、线性状态</text>
+  <rect x="230" y="166" width="150" height="44" class="f-attn"/>
+  <text x="305" y="193" text-anchor="middle" class="f-t b">全部，较小</text>
+  <rect x="410" y="166" width="150" height="44" class="f-box"/>
+  <rect x="590" y="166" width="150" height="44" class="f-box"/>
+  <text x="20" y="248" class="f-t b">稀疏注意力</text>
+  <text x="20" y="266" class="f-t s">DSA、MSA、NSA</text>
+  <rect x="230" y="228" width="150" height="44" class="f-attn"/>
+  <text x="305" y="255" text-anchor="middle" class="f-t b">热点块</text>
+  <rect x="410" y="228" width="150" height="44" class="f-box hl"/>
+  <text x="485" y="255" text-anchor="middle" class="f-t s">其余部分</text>
+  <rect x="590" y="228" width="150" height="44" class="f-box hl"/>
+  <text x="665" y="255" text-anchor="middle" class="f-t s">其余部分</text>
+  <text x="20" y="316" class="f-t s">密集：每步读取全部条目，只能留在 HBM。</text>
+  <text x="20" y="334" class="f-t s">稀疏：每步只读少数块，其余放在更低层，提前取回。</text>
+</svg>

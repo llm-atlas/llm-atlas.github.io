@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" role="img" aria-label="Reported times to bring a model or engine up on a new accelerator, with and without agents (log scale)">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <path d="M 350.7 32 L 350.7 264" class="f-link q" style="opacity:.35"/>
+  <text x="350.695" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1 day</text>
+  <path d="M 463.4 32 L 463.4 264" class="f-link q" style="opacity:.35"/>
+  <text x="463.375" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1 week</text>
+  <path d="M 547.6 32 L 547.6 264" class="f-link q" style="opacity:.35"/>
+  <text x="547.644" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1 month</text>
+  <path d="M 692.3 32 L 692.3 264" class="f-link q" style="opacity:.35"/>
+  <text x="692.334" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1 year</text>
+  <text x="288" y="62" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Qwen3.7-Max</text>
+  <text x="288" y="79" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">one SGLang kernel, T-Head PPU</text>
+  <rect x="300" y="52" width="72.5424" height="22" class="f-bar hl"/>
+  <text x="378.542" y="68" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">35 h</text>
+  <text x="288" y="118" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Claude Mythos</text>
+  <text x="288" y="135" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">one model's prefill, MI355X</text>
+  <rect x="300" y="108" width="114.311" height="22" class="f-bar hl"/>
+  <text x="420.311" y="124" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">~3 days</text>
+  <text x="288" y="174" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">SGLang + agents</text>
+  <text x="288" y="191" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">engine port, two engineers</text>
+  <rect x="300" y="164" width="163.375" height="22" class="f-bar hl"/>
+  <text x="469.375" y="180" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">&lt; 1 week</text>
+  <text x="288" y="230" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Without agents</text>
+  <text x="288" y="247" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">Anthropic's past bring-ups</text>
+  <rect x="300" y="220" width="392.334" height="22" class="f-bar"/>
+  <rect x="652.197" y="220" width="40.1373" height="22" class="f-c6" style="opacity:.6"/>
+  <text x="698.334" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">6–12 months</text>
+  <text x="300" y="282" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Self-reported; scopes differ, none is a full production port.</text>
+</svg>

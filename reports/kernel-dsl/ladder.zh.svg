@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-label="六项决定在各语言中由谁来做：CUDA 中全部由程序员决定，cuTile 中全部由编译器决定">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <text x="225" y="30" text-anchor="middle" class="f-t s" xml:space="preserve">线程</text>
+  <text x="225" y="46" text-anchor="middle" class="f-t s" xml:space="preserve">映射</text>
+  <text x="319" y="30" text-anchor="middle" class="f-t s" xml:space="preserve">数据</text>
+  <text x="319" y="46" text-anchor="middle" class="f-t s" xml:space="preserve">布局</text>
+  <text x="413" y="30" text-anchor="middle" class="f-t s" xml:space="preserve">存储</text>
+  <text x="413" y="46" text-anchor="middle" class="f-t s" xml:space="preserve">位置</text>
+  <text x="507" y="30" text-anchor="middle" class="f-t s" xml:space="preserve">流水线</text>
+  <text x="507" y="46" text-anchor="middle" class="f-t s" xml:space="preserve"></text>
+  <text x="601" y="30" text-anchor="middle" class="f-t s" xml:space="preserve">warp</text>
+  <text x="601" y="46" text-anchor="middle" class="f-t s" xml:space="preserve">分工</text>
+  <text x="695" y="30" text-anchor="middle" class="f-t s" xml:space="preserve">张量核</text>
+  <text x="695" y="46" text-anchor="middle" class="f-t s" xml:space="preserve">指令</text>
+  <text x="166" y="86" text-anchor="end" class="f-t b" xml:space="preserve">CUDA C++</text>
+  <rect x="180" y="66" width="90" height="32" class="f-box hl"/>
+  <text x="225" y="86" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="274" y="66" width="90" height="32" class="f-box hl"/>
+  <text x="319" y="86" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="368" y="66" width="90" height="32" class="f-box hl"/>
+  <text x="413" y="86" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="462" y="66" width="90" height="32" class="f-box hl"/>
+  <text x="507" y="86" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="556" y="66" width="90" height="32" class="f-box hl"/>
+  <text x="601" y="86" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="650" y="66" width="90" height="32" class="f-box hl"/>
+  <text x="695" y="86" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <text x="166" y="122" text-anchor="end" class="f-t b" xml:space="preserve">CUTLASS (C++)</text>
+  <rect x="180" y="102" width="90" height="32" class="f-box hl"/>
+  <text x="225" y="122" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="274" y="102" width="90" height="32" class="f-box hl"/>
+  <text x="319" y="122" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="368" y="102" width="90" height="32" class="f-box hl"/>
+  <text x="413" y="122" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="462" y="102" width="90" height="32" class="f-box hl"/>
+  <text x="507" y="122" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="556" y="102" width="90" height="32" class="f-box hl"/>
+  <text x="601" y="122" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="650" y="102" width="90" height="32" class="f-box hl"/>
+  <text x="695" y="122" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <text x="166" y="158" text-anchor="end" class="f-t b" xml:space="preserve">CuTe DSL · FlyDSL</text>
+  <rect x="180" y="138" width="90" height="32" class="f-box hl"/>
+  <text x="225" y="158" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="274" y="138" width="90" height="32" class="f-box hl"/>
+  <text x="319" y="158" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="368" y="138" width="90" height="32" class="f-box hl"/>
+  <text x="413" y="158" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="462" y="138" width="90" height="32" class="f-box hl"/>
+  <text x="507" y="158" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="556" y="138" width="90" height="32" class="f-box hl"/>
+  <text x="601" y="158" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="650" y="138" width="90" height="32" class="f-box hl"/>
+  <text x="695" y="158" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <text x="166" y="194" text-anchor="end" class="f-t b" xml:space="preserve">Gluon · TLX</text>
+  <rect x="180" y="174" width="90" height="32" class="f-box hl"/>
+  <text x="225" y="194" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="274" y="174" width="90" height="32" class="f-box hl"/>
+  <text x="319" y="194" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="368" y="174" width="90" height="32" class="f-box hl"/>
+  <text x="413" y="194" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="462" y="174" width="90" height="32" class="f-box hl"/>
+  <text x="507" y="194" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="556" y="174" width="90" height="32" class="f-box hl"/>
+  <text x="601" y="194" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="650" y="174" width="90" height="32" class="f-q"/>
+  <text x="695" y="194" text-anchor="middle" class="f-t s" xml:space="preserve">提示</text>
+  <text x="166" y="230" text-anchor="end" class="f-t b" xml:space="preserve">TileLang</text>
+  <rect x="180" y="210" width="90" height="32" class="f-box"/>
+  <text x="225" y="230" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="274" y="210" width="90" height="32" class="f-box"/>
+  <text x="319" y="230" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="368" y="210" width="90" height="32" class="f-box hl"/>
+  <text x="413" y="230" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="462" y="210" width="90" height="32" class="f-box hl"/>
+  <text x="507" y="230" text-anchor="middle" class="f-t s" xml:space="preserve">程序员</text>
+  <rect x="556" y="210" width="90" height="32" class="f-q"/>
+  <text x="601" y="230" text-anchor="middle" class="f-t s" xml:space="preserve">提示</text>
+  <rect x="650" y="210" width="90" height="32" class="f-box"/>
+  <text x="695" y="230" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <text x="166" y="266" text-anchor="end" class="f-t b" xml:space="preserve">Triton</text>
+  <rect x="180" y="246" width="90" height="32" class="f-box"/>
+  <text x="225" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="274" y="246" width="90" height="32" class="f-box"/>
+  <text x="319" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="368" y="246" width="90" height="32" class="f-box"/>
+  <text x="413" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="462" y="246" width="90" height="32" class="f-q"/>
+  <text x="507" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">提示</text>
+  <rect x="556" y="246" width="90" height="32" class="f-box"/>
+  <text x="601" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="650" y="246" width="90" height="32" class="f-box"/>
+  <text x="695" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <text x="166" y="302" text-anchor="end" class="f-t b" xml:space="preserve">cuTile</text>
+  <rect x="180" y="282" width="90" height="32" class="f-box"/>
+  <text x="225" y="302" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="274" y="282" width="90" height="32" class="f-box"/>
+  <text x="319" y="302" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="368" y="282" width="90" height="32" class="f-box"/>
+  <text x="413" y="302" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="462" y="282" width="90" height="32" class="f-box"/>
+  <text x="507" y="302" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="556" y="282" width="90" height="32" class="f-box"/>
+  <text x="601" y="302" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="650" y="282" width="90" height="32" class="f-box"/>
+  <text x="695" y="302" text-anchor="middle" class="f-t s" xml:space="preserve">编译器</text>
+  <rect x="178" y="331" width="18" height="14" class="f-box hl"/>
+  <text x="202" y="342" class="f-t s" xml:space="preserve">由程序员写明</text>
+  <rect x="303" y="331" width="18" height="14" class="f-q"/>
+  <text x="327" y="342" class="f-t s" xml:space="preserve">程序员可以引导</text>
+  <rect x="440.5" y="331" width="18" height="14" class="f-box"/>
+  <text x="464.5" y="342" class="f-t s" xml:space="preserve">由编译器决定</text>
+</svg>

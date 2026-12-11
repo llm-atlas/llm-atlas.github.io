@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="看待内核智能体加速说法时要问的八个问题">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="10" y="12" width="365" height="64" class="f-box hl"/>
+  <text x="22" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">1. 比什么快？</text>
+  <text x="38" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">eager、torch.compile、某个库、已知最好的内核</text>
+  <rect x="385" y="12" width="365" height="64" class="f-box"/>
+  <text x="397" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">2. 在哪些输入上？</text>
+  <text x="413" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">只在测过的形状上，还是做了扫描</text>
+  <rect x="10" y="86" width="365" height="64" class="f-box"/>
+  <text x="22" y="110" class="f-t b" style="font-size:13px" xml:space="preserve">3. 怎么算正确？</text>
+  <text x="38" y="132" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">一个张量上的 allclose、隐藏测试、契约</text>
+  <rect x="385" y="86" width="365" height="64" class="f-box hl"/>
+  <text x="397" y="110" class="f-t b" style="font-size:13px" xml:space="preserve">4. 端到端吗？</text>
+  <text x="413" y="132" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">内核时间，还是模型每秒 token 数</text>
+  <rect x="10" y="160" width="365" height="64" class="f-box"/>
+  <text x="22" y="184" class="f-t b" style="font-size:13px" xml:space="preserve">5. 平均数还是中位数？</text>
+  <text x="38" y="206" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">少数极大的离群值会拉动平均数</text>
+  <rect x="385" y="160" width="365" height="64" class="f-box"/>
+  <text x="397" y="184" class="f-t b" style="font-size:13px" xml:space="preserve">6. 怎么测的？</text>
+  <text x="413" y="206" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">锁频、清缓存、独立进程</text>
+  <rect x="10" y="234" width="365" height="64" class="f-box"/>
+  <text x="22" y="258" class="f-t b" style="font-size:13px" xml:space="preserve">7. 花了多少？</text>
+  <text x="38" y="280" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">token、GPU 小时、几天的搜索</text>
+  <rect x="385" y="234" width="365" height="64" class="f-box"/>
+  <text x="397" y="258" class="f-t b" style="font-size:13px" xml:space="preserve">8. 有人复现吗？</text>
+  <text x="413" y="280" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">代码和内核是否公开，是否有他人运行</text>
+</svg>

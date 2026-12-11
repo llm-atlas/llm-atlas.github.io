@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" role="img" aria-label="一次 6 小时、95 次改动的自主智能体会话：RSInfer 应用改动与重启所花时间的对比">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <path d="M 230.0 40 L 230.0 200" class="f-link q" style="opacity:.3"/>
+  <text x="230" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">0 h</text>
+  <path d="M 309.4 40 L 309.4 200" class="f-link q" style="opacity:.3"/>
+  <text x="309.412" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">6 h</text>
+  <path d="M 388.8 40 L 388.8 200" class="f-link q" style="opacity:.3"/>
+  <text x="388.824" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">12 h</text>
+  <path d="M 468.2 40 L 468.2 200" class="f-link q" style="opacity:.3"/>
+  <text x="468.235" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">18 h</text>
+  <path d="M 547.6 40 L 547.6 200" class="f-link q" style="opacity:.3"/>
+  <text x="547.647" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">24 h</text>
+  <path d="M 627.1 40 L 627.1 200" class="f-link q" style="opacity:.3"/>
+  <text x="627.059" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">30 h</text>
+  <text x="220" y="66" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">RSInfer</text>
+  <text x="220" y="82" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">95 次在线应用，0 次重启</text>
+  <rect x="230" y="56" width="79.4118" height="24" class="f-bar"/>
+  <rect x="309.412" y="56" width="2.36029" height="24" class="f-bar hl"/>
+  <text x="317.772" y="73" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">6.2 小时</text>
+  <text x="220" y="116" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">热重启</text>
+  <text x="220" y="132" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">95 × 约 5.4 分钟</text>
+  <rect x="230" y="106" width="79.4118" height="24" class="f-bar"/>
+  <rect x="309.412" y="106" width="112.5" height="24" class="f-c2"/>
+  <text x="427.912" y="123" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">14.5 小时</text>
+  <text x="220" y="166" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">冷重启</text>
+  <text x="220" y="182" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">95 × 18–20 分钟（下限）</text>
+  <rect x="230" y="156" width="79.4118" height="24" class="f-bar"/>
+  <rect x="309.412" y="156" width="370.588" height="24" class="f-c2"/>
+  <text x="686" y="173" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">34.0 小时</text>
+  <rect x="230" y="210" width="12" height="12" class="f-bar"/>
+  <text x="248" y="220" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">6 小时智能体工作</text>
+  <rect x="382.5" y="210" width="12" height="12" class="f-bar hl"/>
+  <text x="400.5" y="220" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">RSInfer 在线应用（10.7 分钟）</text>
+  <rect x="685" y="210" width="12" height="12" class="f-c2"/>
+  <text x="703" y="220" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">重启</text>
+</svg>

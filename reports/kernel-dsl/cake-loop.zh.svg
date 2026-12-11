@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 384" role="img" aria-label="CAKE 的循环：智能体编写 CAKE IR，由验证器和代价模型检查，在 GPU 上运行，诊断信息返回给智能体；反复出现的错误变成新的验证规则和 IR 原语">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <rect x="4" y="10" width="200" height="56" class="f-box hl"/>
+  <text x="104" y="35" text-anchor="middle" class="f-t b" xml:space="preserve">智能体</text>
+  <text x="104" y="51" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">提出一个内核</text>
+  <rect x="276" y="10" width="200" height="56" class="f-box"/>
+  <text x="376" y="35" text-anchor="middle" class="f-t b" xml:space="preserve">CAKE IR</text>
+  <text x="376" y="51" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">warp 分工、同步、流水</text>
+  <rect x="276" y="120" width="200" height="56" class="f-box"/>
+  <text x="376" y="145" text-anchor="middle" class="f-t b" xml:space="preserve">验证器</text>
+  <text x="376" y="161" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">+ 代价模型</text>
+  <rect x="276" y="230" width="200" height="56" class="f-box"/>
+  <text x="376" y="255" text-anchor="middle" class="f-t b" xml:space="preserve">编译并运行</text>
+  <text x="376" y="271" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">B200</text>
+  <rect x="4" y="230" width="200" height="56" class="f-box"/>
+  <text x="104" y="255" text-anchor="middle" class="f-t b" xml:space="preserve">诊断</text>
+  <text x="104" y="271" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">局部、有类型</text>
+  <rect x="4" y="330" width="472" height="50" class="f-q"/>
+  <text x="240" y="352" text-anchor="middle" class="f-t b" xml:space="preserve">框架自我进化</text>
+  <text x="240" y="368" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">规则、原语、策略</text>
+  <path d="M 206.0 38.0 L 274.0 38.0 M 267.7 41.0 L 274.0 38.0 L 267.7 35.0" class="f-link"/>
+  <text x="240" y="30" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">编写</text>
+  <path d="M 376.0 68.0 L 376.0 118.0 M 373.0 111.7 L 376.0 118.0 L 379.0 111.7" class="f-link"/>
+  <path d="M 376.0 178.0 L 376.0 228.0 M 373.0 221.7 L 376.0 228.0 L 379.0 221.7" class="f-link"/>
+  <path d="M 274.0 258.0 L 206.0 258.0 M 212.3 255.0 L 206.0 258.0 L 212.3 261.0" class="f-link"/>
+  <path d="M 104.0 228.0 L 104.0 68.0 M 107.0 74.3 L 104.0 68.0 L 101.0 74.3" class="f-link"/>
+  <text x="112" y="150" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">反馈</text>
+  <path d="M 104.0 288.0 L 104.0 328.0 M 101.0 321.7 L 104.0 328.0 L 107.0 321.7" class="f-link q"/>
+  <text x="112" y="314" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">反复出现的错误</text>
+  <path d="M 476 355 L 490 355 L 490 148" class="f-link q"/>
+  <path d="M 490.0 148.0 L 478.0 148.0 M 484.3 145.0 L 478.0 148.0 L 484.3 151.0" class="f-link q"/>
+  <text x="470" y="314" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">新增检查</text>
+</svg>

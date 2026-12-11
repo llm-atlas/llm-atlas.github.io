@@ -1,0 +1,137 @@
+/*! This stylesheet ("Editorial Forest" template) is adapted from beautiful-html-templates
+   (https://github.com/zarazhangrui/beautiful-html-templates), MIT License:
+
+   Copyright (c) 2026 Zara Zhang
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+*/
+/* ------------------------------------------------------------------ reports: "Editorial Forest" skin (light theme)
+   From beautiful-html-templates by Zara Zhang (MIT), template "editorial-forest": oat-cream
+   paper, deep forest green and dusty rose, Source Serif 4 at weight 500 for display and 400 for text, JetBrains Mono
+   uppercase for chrome, 2px rules, flat colour blocks, small radii. Cover and section slides use a light sage
+   register (green title, ink text); content slides are cream with green headings and ink text. Chinese falls back to Noto Serif SC
+   so it stays a serif. Swaps the look only: markup and layouts are Broadside's (app.css). Pink is under 3:1 on cream, so
+   on cream it is a fill only; text accents there are green. */
+[data-theme="light"] .rp-bs {
+  --ef-green: #2e4a2a; --ef-green-deep: #243a21; --ef-green-lite: #3a5a36; --ef-pink: #e89cb1; --ef-pink-deep: #d27e96;
+  --ef-cream: #efe7d4; --ef-cream-2: #e6dcc4; --ef-ink: #1a1a17; --ef-sage: #dde5d0; --ef-sage-2: #cfdcc0; --ef-green-mid: #5b7d52; --ef-rose-tx: #9c4a63;
+  --bs-ink: var(--ef-cream); --bs-ink-alt: var(--ef-cream-2); --bs-orange: var(--ef-green); --bs-cream: var(--ef-ink);
+  --bs-muted: #55554c; --bs-hint: #6e6b5f; --bs-line: rgba(46, 74, 42, .28);
+  --f-disp: "Source Serif 4", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --f-bs: "Source Serif 4", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --bg: var(--ef-cream); --bg-2: var(--ef-cream-2); --bg-3: #ddd2b8; --border: var(--bs-line); --border-strong: rgba(46, 74, 42, .55);
+  --text: var(--ef-ink); --text-2: var(--bs-muted); --text-3: var(--bs-hint); --accent: var(--ef-green);
+  /* the template has two hues; charts need five, so three quiet ones are added in the same earthy register */
+  --cat-1: var(--ef-green); --cat-2: #c4607e; --cat-3: #8aa36f; --cat-4: #b58532; --cat-5: #6f8794;
+  background: var(--ef-cream-2); color: var(--ef-ink);
+}
+[data-theme="light"] body[data-view="reports"] #view { background: #e6dcc4; }
+
+/* type */
+[data-theme="light"] .rp-bs .view-head h2, [data-theme="light"] .rp-bs .rp-card h3, [data-theme="light"] .rp-bs .slide .sl-h,
+[data-theme="light"] .rp-bs .sl-cover h1, [data-theme="light"] .rp-bs .sl-section h2, [data-theme="light"] .rp-bs .rp-stat .v,
+[data-theme="light"] .rp-bs .rp-cover h1, [data-theme="light"] .rp-bs .rp-sec h3, [data-theme="light"] .rp-bs .rp-sec.big h2 {
+  font-family: var(--f-disp); font-weight: 500; letter-spacing: -.02em; }
+[data-theme="light"] .rp-bs .slide .sl-h { color: var(--ef-green); line-height: 1.02; }
+[data-theme="light"] .rp-bs .kicker { color: var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-card h3 { color: var(--ef-green); }
+
+/* control bar */
+[data-theme="light"] .rp-bs .rp-bar { border-bottom: 2px solid var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-bar .rp-name { font-family: var(--f-disp); font-weight: 600; }
+[data-theme="light"] .rp-bs .rp-bar .btn, [data-theme="light"] .rp-bs .rp-bar .seg { border-color: var(--ef-green); border-radius: 4px; }
+[data-theme="light"] .rp-bs .rp-bar .seg button[aria-checked="true"], [data-theme="light"] .rp-bs .rp-bar .btn[aria-pressed="true"] {
+  background: #cfdcc0; color: var(--ef-green); box-shadow: inset 0 -2px 0 var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-card { border-top: 2px solid var(--ef-green); }
+
+/* content slides: cream paper, green chrome rules */
+[data-theme="light"] .rp-bs .slide { background: var(--ef-cream); color: var(--ef-ink); outline: 1px solid rgba(46, 74, 42, .4); }
+[data-theme="light"] .rp-bs .bs-chrome, [data-theme="light"] .rp-bs .bs-foot { border-color: var(--ef-green); border-width: 2px; color: var(--bs-hint); }
+[data-theme="light"] .rp-bs .bs-chrome .kicker { color: var(--ef-green); }
+[data-theme="light"] .rp-bs .slide b { color: var(--ef-ink); font-weight: 600; }
+[data-theme="light"] .rp-bs .slide .sl-text { font-weight: 400; }
+/* Source Serif 4 sets wider than Barlow: text runs a little smaller so the same copy fits the same boxes */
+[data-theme="light"] .rp-bs .slide .sl-text { font-size: .95em; line-height: 1.45; }
+[data-theme="light"] .rp-bs .slide .rp-tbl { font-size: .86em; }
+[data-theme="light"] .rp-bs sup.fn { line-height: 0; }
+[data-theme="light"] .rp-bs sup.fn a { color: var(--ef-green); }
+[data-theme="light"] .rp-bs li::before { content: "—"; color: var(--ef-green); font-weight: 500; }
+[data-theme="light"] .rp-bs .rp-src li::before { content: counter(src, decimal-leading-zero); }
+[data-theme="light"] .rp-bs code { background: var(--ef-cream-2); color: var(--ef-green-deep); border-radius: 2px; }
+[data-theme="light"] .rp-bs .slide a, [data-theme="light"] .rp-bs .rp-article a { color: var(--ef-green); }
+[data-theme="light"] .rp-bs :is(.sl-text, .rp-tbl, .rp-sec > p, .rp-sec li) a { text-decoration: underline;
+  text-decoration-color: var(--ef-pink-deep); text-underline-offset: .18em; }
+[data-theme="light"] .rp-bs .rp-src a { color: var(--bs-muted); text-decoration: none; border-bottom-color: rgba(46, 74, 42, .3); }
+[data-theme="light"] .rp-bs .rp-src li.flash { background: rgba(232, 156, 177, .45); }
+
+/* cover and section slides: a light sage register (the owner found full forest green too dark for a light mode):
+   green serif title, ink text, deep-rose labels (4.5:1 on sage) and the round monogram */
+[data-theme="light"] .rp-bs .slide.reg-orange { background: var(--ef-sage); color: var(--ef-ink); outline-color: rgba(46, 74, 42, .4); }
+[data-theme="light"] .rp-bs .slide.reg-orange a { color: var(--ef-green); }
+[data-theme="light"] .rp-bs .slide.reg-orange li::before { color: var(--ef-green); }
+[data-theme="light"] .rp-bs .bs-num { color: var(--ef-rose-tx); letter-spacing: .18em; }
+[data-theme="light"] .rp-bs .bs-rule { display: none; }
+[data-theme="light"] .rp-bs .sl-cover h1 { color: var(--ef-green); line-height: .95; font-size: 7em; }
+[data-theme="light"] .rp-bs .sl-section h2 { color: var(--ef-green); line-height: .98; font-size: 5em; }
+[data-theme="light"] .rp-bs .sl-cover .sl-sub, [data-theme="light"] .rp-bs .sl-section p { color: var(--ef-ink); font-weight: 400; }
+[data-theme="light"] .rp-bs .bs-meta { border-top: 2px solid var(--ef-green); color: var(--ef-green); }
+[data-theme="light"] .rp-bs .slide.reg-orange::after { content: "LA"; position: absolute; right: 3.5em; top: 2.3em; width: 5em; height: 5em;
+  border: 2px solid var(--ef-rose-tx); border-radius: 50%; display: grid; place-items: center; color: var(--ef-rose-tx);
+  font-family: var(--f-mono); font-weight: 500; font-size: .95em; letter-spacing: .1em; }
+
+/* figures */
+[data-theme="light"] .rp-bs .rp-tbl th, [data-theme="light"] .rp-bs .rp-tbl td { border-bottom-color: rgba(46, 74, 42, .22); }
+[data-theme="light"] .rp-bs .rp-tbl thead th { color: var(--ef-green); border-bottom: 2px solid var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-tbl tbody th { color: var(--ef-green); font-weight: 600; }
+/* stat cards become the template's tiles: cream-2 with a green border, the accented one solid green with pink figure */
+[data-theme="light"] .rp-bs .rp-stats { gap: 0 1.1em; }
+[data-theme="light"] .rp-bs .rp-stat { border: 2px solid var(--ef-green); border-radius: 6px; background: var(--ef-cream-2); padding: .9em 1em 1em; }
+[data-theme="light"] .rp-bs .rp-stat .v { color: var(--ef-green); font-size: 3.9em; line-height: .95; letter-spacing: -.03em; }
+[data-theme="light"] .rp-bs .slide .rp-stat .v { font-size: min(3.9em, 34cqw); }
+/* the accented tile: light sage with a heavier green top rule (a solid green tile read as too dark in light mode) */
+[data-theme="light"] .rp-bs .rp-stat.hl { background: var(--ef-sage-2); border-top-width: .38em; }
+[data-theme="light"] .rp-bs .rp-stat.hl .n { color: #3f5c3a; }
+[data-theme="light"] .rp-bs .fig-attn .rp-fig-body.attn-diag { border: 2px solid var(--ef-green); border-radius: 6px; background: #f5efe2; }
+[data-theme="light"] .rp-bs .rp-bars .b-kv { fill: #8f8b7a; } [data-theme="light"] .rp-bs .rp-bars .b-kv.hl { fill: var(--ef-green-mid); }
+[data-theme="light"] .rp-bs .rp-bars .b-kv.short { fill: none; stroke: #7c7867; } [data-theme="light"] .rp-bs .rp-bars .b-kv.short.hl { stroke: var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-bars .b-mha { fill: #e2d6bc; }
+[data-theme="light"] .rp-bs .rp-bars .val.hl { fill: var(--ef-green); }
+[data-theme="light"] .rp-bs .tr-key i.sw.kv { background: #8f8b7a; } [data-theme="light"] .rp-bs .tr-key i.sw.hl { background: var(--ef-green-mid); }
+[data-theme="light"] .rp-bs .tr-key i.sw.kv.short { background: none; border-color: #7c7867; }
+[data-theme="light"] .rp-bs .tr-key i.sw.mha { background: #e2d6bc; border-color: rgba(46, 74, 42, .35); }
+[data-theme="light"] .rp-bs .rp-fig svg .f-bar { fill: #cfc4a8; } [data-theme="light"] .rp-bs .rp-fig svg .f-bar.hl { fill: var(--ef-green-mid); }
+[data-theme="light"] .rp-bs .rp-fig svg .f-box { fill: var(--ef-cream-2); stroke: rgba(46, 74, 42, .5); }
+[data-theme="light"] .rp-bs .rp-fig svg .f-box.hl { fill: rgba(232, 156, 177, .45); stroke: var(--ef-pink-deep); }
+[data-theme="light"] .rp-bs .rp-fig svg .f-q { fill: var(--ef-cream); stroke: var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-fig svg .f-attn { fill: var(--ef-sage-2); stroke: var(--ef-green); stroke-width: 2; }
+[data-theme="light"] .rp-bs .rp-fig svg .f-attn + text.f-t.b { fill: var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-fig svg .f-link { stroke: var(--ef-pink-deep); } [data-theme="light"] .rp-bs .rp-fig svg .f-link.q { stroke: var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-fig svg .f-t.b { font-family: var(--f-disp); font-weight: 600; }
+
+/* overview and article */
+[data-theme="light"] .rp-bs .rp-thumb { border-top: 2px solid rgba(46, 74, 42, .4); font-family: var(--f-disp); font-weight: 500; font-size: 17px; }
+[data-theme="light"] .rp-bs .rp-thumb.sec { color: var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-thumb.cur, [data-theme="light"] .rp-bs .rp-thumb:hover { border-top-color: var(--ef-pink-deep); }
+[data-theme="light"] .rp-bs .rp-article { background: var(--ef-cream); }
+[data-theme="light"] .rp-bs .rp-cover, [data-theme="light"] .rp-bs .rp-sec.big { background: var(--ef-sage); color: var(--ef-ink); border-radius: 6px; }
+[data-theme="light"] .rp-bs .rp-cover h1, [data-theme="light"] .rp-bs .rp-sec.big h2 { color: var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-cover .sl-sub, [data-theme="light"] .rp-bs .rp-sec.big p { color: var(--ef-ink); }
+[data-theme="light"] .rp-bs .rp-sec { border-top: 2px solid var(--ef-green); }
+[data-theme="light"] .rp-bs .rp-sec h3 { color: var(--ef-green); }

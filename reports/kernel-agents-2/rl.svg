@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="How kernel models are trained: data, supervised fine-tuning, reinforcement learning on kernel rewards">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="20" y="60" width="130" height="60" class="f-box"/>
+  <text x="85" y="87" text-anchor="middle" class="f-t b" xml:space="preserve">Data</text>
+  <text x="85" y="103" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">PyTorch→kernel pairs</text>
+  <rect x="170" y="60" width="130" height="60" class="f-box"/>
+  <text x="235" y="87" text-anchor="middle" class="f-t b" xml:space="preserve">SFT</text>
+  <text x="235" y="103" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">learn the format</text>
+  <path d="M 150.0 90.0 L 168.0 90.0 M 161.7 93.0 L 168.0 90.0 L 161.7 87.0" class="f-link"/>
+  <rect x="320" y="60" width="130" height="60" class="f-box hl"/>
+  <text x="385" y="87" text-anchor="middle" class="f-t b" xml:space="preserve">RL</text>
+  <text x="385" y="103" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">multi-turn, GRPO-style</text>
+  <path d="M 300.0 90.0 L 318.0 90.0 M 311.7 93.0 L 318.0 90.0 L 311.7 87.0" class="f-link"/>
+  <rect x="500" y="60" width="230" height="60" class="f-box"/>
+  <text x="615" y="87" text-anchor="middle" class="f-t b" xml:space="preserve">Kernel model</text>
+  <text x="615" y="103" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">7B–32B, runs locally</text>
+  <path d="M 450.0 90.0 L 498.0 90.0 M 491.7 93.0 L 498.0 90.0 L 491.7 87.0" class="f-link"/>
+  <rect x="250" y="190" width="128" height="44" class="f-box"/>
+  <text x="314" y="209" text-anchor="middle" class="f-t b" xml:space="preserve">compiles</text>
+  <text x="314" y="225" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">small reward</text>
+  <path d="M 314 190 L 385 124" class="f-link q"/>
+  <rect x="390" y="190" width="128" height="44" class="f-box"/>
+  <text x="454" y="209" text-anchor="middle" class="f-t b" xml:space="preserve">correct</text>
+  <text x="454" y="225" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">required</text>
+  <path d="M 454 190 L 385 124" class="f-link q"/>
+  <rect x="530" y="190" width="128" height="44" class="f-box"/>
+  <text x="594" y="209" text-anchor="middle" class="f-t b" xml:space="preserve">faster</text>
+  <text x="594" y="225" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">scaled by speedup</text>
+  <path d="M 594 190 L 385 124" class="f-link q"/>
+  <rect x="670" y="190" width="128" height="44" class="f-box"/>
+  <text x="734" y="209" text-anchor="middle" class="f-t b" xml:space="preserve">not hacked</text>
+  <text x="734" y="225" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">checks, part 3</text>
+  <path d="M 734 190 L 385 124" class="f-link q"/>
+  <text x="20" y="270" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Pitfalls the papers report: rewarding correctness alone gives 'lazy' kernels that copy PyTorch;</text>
+  <text x="20" y="288" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">rewarding speed alone gives kernels that cheat the timer. Dr. Kernel adds profiling-based rewards.</text>
+  <text x="20" y="168" class="f-t b" xml:space="preserve">GPU environment</text>
+</svg>

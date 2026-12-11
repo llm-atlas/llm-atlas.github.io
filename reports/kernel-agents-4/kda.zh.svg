@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" role="img" aria-label="KDA-Pilot 在 B200 上对十个 SGLang 扩散模型内核任务的加速">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <path d="M 390.0 14 L 390.0 280" class="f-link q"/>
+  <text x="394" y="294" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1× = SGLang 基线</text>
+  <text x="240" y="37" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">fuse_scale_shift</text>
+  <rect x="250" y="24" width="384.986" height="18" class="f-bar"/>
+  <text x="640.986" y="37" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2.75×</text>
+  <text x="240" y="63" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">group_norm_silu</text>
+  <rect x="250" y="50" width="323.652" height="18" class="f-bar"/>
+  <text x="579.652" y="63" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2.31×</text>
+  <text x="240" y="89" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">causal_conv3d_cat_pad</text>
+  <rect x="250" y="76" width="288.4" height="18" class="f-bar hl"/>
+  <text x="544.4" y="89" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2.06×</text>
+  <text x="240" y="115" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">cutedsl_norm_tanh_mul_add</text>
+  <rect x="250" y="102" width="209.342" height="18" class="f-bar"/>
+  <text x="465.342" y="115" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.50×</text>
+  <text x="240" y="141" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">rotary_embedding</text>
+  <rect x="250" y="128" width="208.768" height="18" class="f-bar"/>
+  <text x="464.768" y="141" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.49×</text>
+  <text x="240" y="167" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">norm_infer</text>
+  <rect x="250" y="154" width="189.322" height="18" class="f-bar"/>
+  <text x="445.322" y="167" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.35×</text>
+  <text x="240" y="193" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">cutedsl_norm_scale_shift</text>
+  <rect x="250" y="180" width="184.814" height="18" class="f-bar hl"/>
+  <text x="440.814" y="193" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.32×</text>
+  <text x="240" y="219" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">attention_concat_copy</text>
+  <rect x="250" y="206" width="182" height="18" class="f-bar"/>
+  <text x="438" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.30×</text>
+  <text x="240" y="245" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">qknorm_rope</text>
+  <rect x="250" y="232" width="158.774" height="18" class="f-bar"/>
+  <text x="414.774" y="245" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.13×</text>
+  <text x="240" y="271" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">residual_gate_add</text>
+  <rect x="250" y="258" width="155.4" height="18" class="f-bar hl"/>
+  <text x="411.4" y="271" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.11×</text>
+  <text x="250" y="314" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">生产形状上墙钟时间的几何平均</text>
+  <text x="250" y="330" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">高亮：三个已合入 PR 对应的内核（residual_gate_add：后续行）</text>
+</svg>

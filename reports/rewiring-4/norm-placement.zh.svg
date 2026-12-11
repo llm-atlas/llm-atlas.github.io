@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="归一化放在哪里：后置、前置、Peri-LN / 三明治、nGPT，以及无归一化的 DyT">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="80" y="22" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">后置 LN（2017）</text>
+  <path d="M 28 250 L 28 40" class="f-link q"/>
+  <text x="22" y="262" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">残差</text>
+  <rect x="44" y="176" width="100" height="50" class="f-box"/>
+  <text x="94" y="206" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">块</text>
+  <rect x="44" y="116" width="100" height="50" class="f-box"/>
+  <text x="94" y="146" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">相加</text>
+  <rect x="44" y="56" width="100" height="50" class="f-box hl"/>
+  <text x="94" y="86" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">归一化</text>
+  <text x="14" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">最初的做法；效果强，</text>
+  <text x="14" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">但深了不稳定。</text>
+  <text x="230" y="22" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">前置 LN</text>
+  <path d="M 178 250 L 178 40" class="f-link q"/>
+  <text x="172" y="262" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">残差</text>
+  <rect x="194" y="176" width="100" height="50" class="f-box hl"/>
+  <text x="244" y="206" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">归一化</text>
+  <rect x="194" y="116" width="100" height="50" class="f-box"/>
+  <text x="244" y="146" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">块</text>
+  <rect x="194" y="56" width="100" height="50" class="f-box"/>
+  <text x="244" y="86" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">相加</text>
+  <text x="164" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">GPT-2 以来的默认；</text>
+  <text x="164" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">稳定，但残差流增长。</text>
+  <text x="380" y="22" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">Peri-LN / 三明治</text>
+  <path d="M 328 250 L 328 40" class="f-link q"/>
+  <text x="322" y="262" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">残差</text>
+  <rect x="344" y="191" width="100" height="35" class="f-box hl"/>
+  <text x="394" y="213.5" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">归一化</text>
+  <rect x="344" y="146" width="100" height="35" class="f-box"/>
+  <text x="394" y="168.5" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">块</text>
+  <rect x="344" y="101" width="100" height="35" class="f-box hl"/>
+  <text x="394" y="123.5" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">归一化</text>
+  <rect x="344" y="56" width="100" height="35" class="f-box"/>
+  <text x="394" y="78.5" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">相加</text>
+  <text x="314" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">块的输入输出都归一</text>
+  <text x="314" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">化；Gemma、Ouro、</text>
+  <text x="314" y="312" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">OLMo 2 式。</text>
+  <text x="530" y="22" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">nGPT</text>
+  <path d="M 478 250 L 478 40" class="f-link q"/>
+  <text x="472" y="262" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">残差</text>
+  <rect x="494" y="191" width="100" height="35" class="f-box hl"/>
+  <text x="544" y="213.5" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">归一化</text>
+  <rect x="494" y="146" width="100" height="35" class="f-box"/>
+  <text x="544" y="168.5" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">块</text>
+  <rect x="494" y="101" width="100" height="35" class="f-box hl"/>
+  <text x="544" y="123.5" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">归一化</text>
+  <rect x="494" y="56" width="100" height="35" class="f-box hl"/>
+  <text x="544" y="78.5" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">相加后归一</text>
+  <text x="464" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">一切都在球面上；</text>
+  <text x="464" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Dory。</text>
+  <text x="680" y="22" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">DyT / Derf</text>
+  <path d="M 628 250 L 628 40" class="f-link q"/>
+  <text x="622" y="262" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">残差</text>
+  <rect x="644" y="176" width="100" height="50" class="f-box hl"/>
+  <text x="694" y="206" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">tanh(αx)</text>
+  <rect x="644" y="116" width="100" height="50" class="f-box"/>
+  <text x="694" y="146" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">块</text>
+  <rect x="644" y="56" width="100" height="50" class="f-box"/>
+  <text x="694" y="86" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">相加</text>
+  <text x="614" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">完全不用归一化；还</text>
+  <text x="614" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">没有 LLM 采用。</text>
+</svg>

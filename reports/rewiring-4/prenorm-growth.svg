@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-label="Schematic: with pre-norm residuals the hidden state grows with depth; learned residuals keep it level">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 70 30 L 70 240 L 520 240" class="f-link q" style="opacity:.5"/>
+  <text x="295" y="262" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">layer depth →</text>
+  <text x="78" y="36" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">size of hidden state</text>
+  <path d="M 70.0 230.0 L 81.2 215.6 L 92.5 206.7 L 103.8 199.0 L 115.0 192.1 L 126.2 185.7 L 137.5 179.6 L 148.8 173.9 L 160.0 168.4 L 171.2 163.1 L 182.5 158.0 L 193.8 153.0 L 205.0 148.2 L 216.2 143.5 L 227.5 138.9 L 238.8 134.4 L 250.0 130.0 L 261.2 125.6 L 272.5 121.4 L 283.8 117.2 L 295.0 113.0 L 306.2 109.0 L 317.5 105.0 L 328.8 101.0 L 340.0 97.1 L 351.2 93.3 L 362.5 89.5 L 373.8 85.7 L 385.0 82.0 L 396.2 78.3 L 407.5 74.7 L 418.8 71.0 L 430.0 67.5 L 441.2 63.9 L 452.5 60.4 L 463.8 57.0 L 475.0 53.5 L 486.2 50.1 L 497.5 46.7 L 508.8 43.3 L 520.0 40.0" class="f-link" style="stroke-width:2.6"/>
+  <path d="M 70.0 200.0 L 81.2 198.7 L 92.5 197.4 L 103.8 196.3 L 115.0 195.3 L 126.2 194.6 L 137.5 194.1 L 148.8 194.0 L 160.0 194.2 L 171.2 194.6 L 182.5 195.3 L 193.8 196.3 L 205.0 197.4 L 216.2 198.7 L 227.5 200.1 L 238.8 201.4 L 250.0 202.7 L 261.2 203.8 L 272.5 204.7 L 283.8 205.4 L 295.0 205.9 L 306.2 206.0 L 317.5 205.8 L 328.8 205.4 L 340.0 204.6 L 351.2 203.7 L 362.5 202.5 L 373.8 201.2 L 385.0 199.9 L 396.2 198.6 L 407.5 197.3 L 418.8 196.2 L 430.0 195.2 L 441.2 194.5 L 452.5 194.1 L 463.8 194.0 L 475.0 194.2 L 486.2 194.7 L 497.5 195.4 L 508.8 196.4 L 520.0 197.5" class="f-link q" style="stroke-width:2"/>
+  <text x="530" y="54" class="f-t b" style="font-size:13px" xml:space="preserve">Pre-norm, plain sum</text>
+  <text x="530" y="72" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">each layer adds with weight</text>
+  <text x="530" y="86" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">1; later layers must write</text>
+  <text x="530" y="100" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">louder to be heard</text>
+  <text x="530" y="196" class="f-t b" style="font-size:13px" xml:space="preserve">Learned or gated residual</text>
+  <text x="530" y="214" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">AttnRes, mHC, gates, nGPT:</text>
+  <text x="530" y="228" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">the stream stays level</text>
+  <text x="70" y="286" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Schematic, no data. Pre-norm keeps training stable, but early layers' contributions are</text>
+  <text x="70" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">diluted and late layers waste capacity; this is the problem most of this part attacks.</text>
+</svg>

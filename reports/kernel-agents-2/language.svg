@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Which language agents succeed in: correctness by language, and a DSL with speed-of-light guidance">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="20" y="22" class="f-t b" xml:space="preserve">Correct kernels, one turn</text>
+  <text x="20" y="40" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelBench, open-weight models</text>
+  <text x="100" y="80" text-anchor="end" class="f-t b" xml:space="preserve">Triton</text>
+  <rect x="110" y="64" width="134.64" height="16" class="f-bar hl"/>
+  <text x="250.64" y="77" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">30.6%</text>
+  <rect x="110" y="84" width="134.64" height="16" class="f-c1"/>
+  <text x="250.64" y="97" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">30.6%</text>
+  <text x="100" y="132" text-anchor="end" class="f-t b" xml:space="preserve">CUDA</text>
+  <rect x="110" y="116" width="0" height="16" class="f-bar hl"/>
+  <text x="116" y="129" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">0%</text>
+  <rect x="110" y="136" width="215.6" height="16" class="f-c1"/>
+  <text x="331.6" y="149" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">49%</text>
+  <text x="100" y="184" text-anchor="end" class="f-t b" xml:space="preserve">TileLang</text>
+  <rect x="110" y="168" width="0" height="16" class="f-bar hl"/>
+  <text x="116" y="181" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">0%</text>
+  <rect x="110" y="188" width="127.6" height="16" class="f-c1"/>
+  <text x="243.6" y="201" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">29%</text>
+  <text x="100" y="236" text-anchor="end" class="f-t b" xml:space="preserve">PTX</text>
+  <rect x="110" y="220" width="0" height="16" class="f-bar hl"/>
+  <text x="116" y="233" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">0%</text>
+  <text x="116" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">not recovered even with repair</text>
+  <rect x="20" y="280" width="12" height="12" class="f-bar hl"/>
+  <text x="38" y="290" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">no docs</text>
+  <rect x="94.2" y="280" width="12" height="12" class="f-c1"/>
+  <text x="112.2" y="290" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">with a 5k-token spec (one model)</text>
+  <path d="M 400 20 L 400 300" class="f-link q"/>
+  <text x="420" y="22" class="f-t b" xml:space="preserve">Speedup vs PyTorch (geomean)</text>
+  <text x="420" y="40" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">59 KernelBench problems, H100</text>
+  <text x="420" y="64" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">raw CUDA/CUTLASS, GPT-5-mini</text>
+  <rect x="420" y="70" width="56" height="20" class="f-bar"/>
+  <text x="482" y="85" class="f-t b" xml:space="preserve">0.40×</text>
+  <text x="420" y="110" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">muCUTLASS DSL</text>
+  <rect x="420" y="116" width="177.8" height="20" class="f-bar"/>
+  <text x="603.8" y="131" class="f-t b" xml:space="preserve">1.27×</text>
+  <text x="420" y="156" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">DSL + speed-of-light guidance</text>
+  <rect x="420" y="162" width="218.4" height="20" class="f-bar hl"/>
+  <text x="644.4" y="177" class="f-t b" xml:space="preserve">1.56×</text>
+  <text x="420" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">same, GPT-5</text>
+  <rect x="420" y="208" width="289.8" height="20" class="f-bar hl"/>
+  <text x="715.8" y="223" class="f-t b" xml:space="preserve">2.07×</text>
+  <path d="M 560 56 L 560 250" class="f-link q"/>
+  <text x="560" y="266" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1× = PyTorch</text>
+</svg>

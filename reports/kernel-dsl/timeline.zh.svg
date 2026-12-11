@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="内核语言的时间线，对照 NVIDIA GPU 世代，2019 至 2026 年">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <text x="40" y="26" class="f-t s" xml:space="preserve">NVIDIA 世代</text>
+  <rect x="160.4" y="36" width="151.8" height="30" class="f-box"/>
+  <text x="168.4" y="56" class="f-t b" xml:space="preserve">Ampere</text>
+  <rect x="315.2" y="36" width="237.8" height="30" class="f-box"/>
+  <text x="323.2" y="56" class="f-t b" xml:space="preserve">Hopper</text>
+  <rect x="556" y="36" width="169" height="30" class="f-box"/>
+  <text x="564" y="56" class="f-t b" xml:space="preserve">Blackwell</text>
+  <path d="M 40 112 L 728 112" class="f-link q"/>
+  <text x="40" y="102" text-anchor="middle" class="f-t s" xml:space="preserve">2019</text>
+  <text x="126" y="102" text-anchor="middle" class="f-t s" xml:space="preserve">2020</text>
+  <text x="212" y="102" text-anchor="middle" class="f-t s" xml:space="preserve">2021</text>
+  <text x="298" y="102" text-anchor="middle" class="f-t s" xml:space="preserve">2022</text>
+  <text x="384" y="102" text-anchor="middle" class="f-t s" xml:space="preserve">2023</text>
+  <text x="470" y="102" text-anchor="middle" class="f-t s" xml:space="preserve">2024</text>
+  <text x="556" y="102" text-anchor="middle" class="f-t s" xml:space="preserve">2025</text>
+  <text x="642" y="102" text-anchor="middle" class="f-t s" xml:space="preserve">2026</text>
+  <text x="728" y="102" text-anchor="middle" class="f-t s" xml:space="preserve">2027</text>
+  <path d="M 83.0 114 L 83.0 136" class="f-link q"/>
+  <circle cx="83" cy="112" r="3.5" class="f-bar"/>
+  <text x="89" y="144" class="f-t b" xml:space="preserve">Triton 论文</text>
+  <path d="M 259.3 114 L 259.3 160" class="f-link q"/>
+  <circle cx="259.3" cy="112" r="3.5" class="f-bar"/>
+  <text x="265.3" y="168" class="f-t b" xml:space="preserve">Triton 开源</text>
+  <path d="M 384.0 114 L 384.0 136" class="f-link q"/>
+  <circle cx="384" cy="112" r="3.5" class="f-bar"/>
+  <text x="390" y="144" class="f-t b" xml:space="preserve">CUTLASS 3 + CuTe</text>
+  <path d="M 581.8 114 L 581.8 160" class="f-link q"/>
+  <circle cx="581.8" cy="112" r="3.5" class="f-bar"/>
+  <text x="575.8" y="168" text-anchor="end" class="f-t b" xml:space="preserve">TileLang</text>
+  <path d="M 594.7 114 L 594.7 184" class="f-link q"/>
+  <circle cx="594.7" cy="112" r="3.5" class="f-bar"/>
+  <text x="588.7" y="192" text-anchor="end" class="f-t b" xml:space="preserve">CuTe DSL（CUTLASS 4）</text>
+  <path d="M 635.1 114 L 635.1 208" class="f-link"/>
+  <circle cx="635.12" cy="112" r="3.5" class="f-bar hl"/>
+  <text x="629.12" y="216" text-anchor="end" class="f-t b" xml:space="preserve">cuTile + Tile IR</text>
+  <path d="M 659.2 114 L 659.2 232" class="f-link q"/>
+  <circle cx="659.2" cy="112" r="3.5" class="f-bar"/>
+  <text x="653.2" y="240" text-anchor="end" class="f-t b" xml:space="preserve">用 CuTe DSL 写的 FlashAttention-4</text>
+  <path d="M 693.6 114 L 693.6 256" class="f-link q"/>
+  <circle cx="693.6" cy="112" r="3.5" class="f-bar"/>
+  <text x="687.6" y="264" text-anchor="end" class="f-t b" xml:space="preserve">CAKE（智能体 + IR）</text>
+  <path d="M 704.8 114 L 704.8 280" class="f-link q"/>
+  <circle cx="704.78" cy="112" r="3.5" class="f-bar"/>
+  <text x="698.78" y="288" text-anchor="end" class="f-t b" xml:space="preserve">TileLang 支持昇腾 950</text>
+  <path d="M 710.8 114 L 710.8 304" class="f-link q"/>
+  <circle cx="710.8" cy="112" r="3.5" class="f-bar"/>
+  <text x="704.8" y="312" text-anchor="end" class="f-t b" xml:space="preserve">FlyDSL 进入 PyTorch</text>
+</svg>

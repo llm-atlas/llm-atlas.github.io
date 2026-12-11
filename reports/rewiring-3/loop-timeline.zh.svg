@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" role="img" aria-label="2024 年末到 2026 年的循环与递归深度语言模型：论文、研究模型与产品模型">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="20" y="18" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Universal Transformer（2018）最早提出这个想法；2024 年它回来了。</text>
+  <path d="M 108.6 30 L 108.6 252" class="f-link q" style="opacity:.3"/>
+  <text x="112.571" y="34" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2025</text>
+  <path d="M 374.3 30 L 374.3 252" class="f-link q" style="opacity:.3"/>
+  <text x="378.286" y="34" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2026</text>
+  <rect x="42.1429" y="52" width="120.8" height="20" class="f-box"/>
+  <text x="48.1429" y="66" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Relaxed Recursive</text>
+  <rect x="130.714" y="92" width="82.4" height="20" class="f-bar"/>
+  <text x="136.714" y="106" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Huginn-3.5B</text>
+  <rect x="130.714" y="132" width="96.8" height="20" class="f-box"/>
+  <text x="136.714" y="146" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">循环即隐式 CoT</text>
+  <rect x="197.143" y="172" width="63.2" height="20" class="f-box"/>
+  <text x="203.143" y="186" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">PonderLM</text>
+  <rect x="241.429" y="52" width="146.4" height="20" class="f-box"/>
+  <text x="247.429" y="66" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Mixture-of-Recursions</text>
+  <rect x="307.857" y="92" width="37.6" height="20" class="f-bar"/>
+  <text x="313.857" y="106" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Ouro</text>
+  <rect x="307.857" y="132" width="102.24" height="20" class="f-box"/>
+  <text x="313.857" y="146" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">并行循环（PLT）</text>
+  <rect x="330" y="172" width="59.36" height="20" class="f-box"/>
+  <text x="336" y="186" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">后加递归</text>
+  <rect x="418.571" y="212" width="146.4" height="20" class="f-bar hl"/>
+  <text x="424.571" y="226" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">IQuest Coder 40B-Loop</text>
+  <rect x="440.714" y="52" width="83.04" height="20" class="f-box"/>
+  <text x="446.714" y="66" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">循环的扩展律</text>
+  <rect x="485" y="92" width="88.8" height="20" class="f-bar"/>
+  <text x="491" y="106" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">LoopCoder-v2</text>
+  <rect x="507.143" y="132" width="88.8" height="20" class="f-bar hl"/>
+  <text x="513.143" y="146" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Nanbeige 4.2</text>
+  <rect x="573.571" y="172" width="131.68" height="20" class="f-box"/>
+  <text x="579.571" y="186" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">How to loop（FAIR）</text>
+  <rect x="573.571" y="212" width="125.28" height="20" class="f-bar hl"/>
+  <text x="579.571" y="226" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Dory 1.0（NVIDIA）</text>
+  <rect x="595.714" y="52" width="101.6" height="20" class="f-bar hl"/>
+  <text x="601.714" y="66" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Inkling 2 Mini</text>
+  <rect x="595.714" y="92" width="56.8" height="20" class="f-bar hl"/>
+  <text x="601.714" y="106" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">GLM-5.4</text>
+  <rect x="20" y="260" width="12" height="12" class="f-box"/>
+  <text x="38" y="270" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">论文</text>
+  <rect x="83.38" y="260" width="12" height="12" class="f-bar"/>
+  <text x="101.38" y="270" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">发布的研究模型</text>
+  <rect x="215.21" y="260" width="12" height="12" class="f-bar hl"/>
+  <text x="233.21" y="270" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">产品或旗舰模型</text>
+</svg>

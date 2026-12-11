@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="Engram's U-shaped law: loss is lowest when about 20–25% of the sparse parameter budget goes to memory">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <rect x="168" y="30" width="24.5" height="200" class="f-bar hl" style="opacity:.3"/>
+  <text x="180.25" y="22" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">20–25%</text>
+  <path d="M 70.0 167.9 L 79.8 171.6 L 89.6 175.0 L 99.4 178.1 L 109.2 180.8 L 119.0 183.2 L 128.8 185.2 L 138.6 186.8 L 148.4 188.2 L 158.2 189.1 L 168.0 189.7 L 177.8 190.0 L 187.6 190.0 L 197.4 189.8 L 207.2 189.6 L 217.0 189.3 L 226.8 188.9 L 236.6 188.3 L 246.4 187.7 L 256.2 187.0 L 266.0 186.1 L 275.8 185.2 L 285.6 184.2 L 295.4 183.0 L 305.2 181.8 L 315.0 180.4 L 324.8 179.0 L 334.6 177.4 L 344.4 175.8 L 354.2 174.1 L 364.0 172.2 L 373.8 170.3 L 383.6 168.2 L 393.4 166.1 L 403.2 163.8 L 413.0 161.5 L 422.8 159.0 L 432.6 156.4 L 442.4 153.8 L 452.2 151.0 L 462.0 148.2 L 471.8 145.2 L 481.6 142.2 L 491.4 139.0 L 501.2 135.7 L 511.0 132.4 L 520.8 128.9 L 530.6 125.3 L 540.4 121.7 L 550.2 117.9 L 560.0 114.0" class="f-link" style="stroke-width:2.4"/>
+  <path d="M 70 30 L 70 230 L 560 230" class="f-link q" style="opacity:.5"/>
+  <text x="70" y="248" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">0%</text>
+  <text x="192.5" y="248" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">25%</text>
+  <text x="315" y="248" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">50%</text>
+  <text x="437.5" y="248" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">75%</text>
+  <text x="560" y="248" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">100%</text>
+  <text x="315" y="268" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">share of sparse parameters given to n-gram memory (rest to MoE experts)</text>
+  <text x="560" y="36" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">loss (schematic)</text>
+  <text x="79.8" y="110" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">all experts</text>
+  <text x="550.2" y="110" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">all memory</text>
+  <text x="580" y="60" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Fixed total parameters</text>
+  <text x="580" y="74" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">and compute. All-MoE</text>
+  <text x="580" y="88" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">wastes depth rebuilding</text>
+  <text x="580" y="102" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">facts; all-memory has</text>
+  <text x="580" y="116" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">too little computation.</text>
+  <text x="70" y="290" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Shape and optimum from the Engram paper; the curve is drawn by us, not their data.</text>
+</svg>
