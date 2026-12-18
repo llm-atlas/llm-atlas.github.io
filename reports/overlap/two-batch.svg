@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="Two-batch overlap: one batch waits for its own dispatch and combine; two half-batches take turns">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_systems.py -->
+  <text x="20" y="24" class="f-t b">One batch: the SMs wait for every all-to-all</text>
+  <text x="140" y="49" text-anchor="end" class="f-t s">SMs</text>
+  <text x="140" y="75" text-anchor="end" class="f-t s">link</text>
+  <rect x="150" y="36" width="117" height="18" class="f-q"/>
+  <text x="208.5" y="50" text-anchor="middle" class="f-t b">attn</text>
+  <rect x="270" y="62" width="97" height="18" class="f-box hl"/>
+  <text x="318.5" y="76" text-anchor="middle" class="f-t b">dispatch</text>
+  <rect x="370" y="36" width="117" height="18" class="f-q"/>
+  <text x="428.5" y="50" text-anchor="middle" class="f-t b">experts</text>
+  <rect x="490" y="62" width="97" height="18" class="f-box hl"/>
+  <text x="538.5" y="76" text-anchor="middle" class="f-t b">combine</text>
+  <rect x="590" y="36" width="117" height="18" class="f-q"/>
+  <text x="648.5" y="50" text-anchor="middle" class="f-t b">attn</text>
+  <text x="20" y="144" class="f-t b">Two halves, A and B, take turns</text>
+  <text x="140" y="169" text-anchor="end" class="f-t s">SMs</text>
+  <text x="140" y="195" text-anchor="end" class="f-t s">link</text>
+  <rect x="150" y="156" width="77" height="18" class="f-q"/>
+  <text x="188.5" y="170" text-anchor="middle" class="f-t b">A attn</text>
+  <rect x="230" y="156" width="77" height="18" class="f-q"/>
+  <text x="268.5" y="170" text-anchor="middle" class="f-t b">B attn</text>
+  <rect x="310" y="156" width="77" height="18" class="f-q"/>
+  <text x="348.5" y="170" text-anchor="middle" class="f-t b">A experts</text>
+  <rect x="390" y="156" width="77" height="18" class="f-q"/>
+  <text x="428.5" y="170" text-anchor="middle" class="f-t b">B experts</text>
+  <rect x="470" y="156" width="77" height="18" class="f-q"/>
+  <text x="508.5" y="170" text-anchor="middle" class="f-t b">A attn</text>
+  <rect x="550" y="156" width="77" height="18" class="f-q"/>
+  <text x="588.5" y="170" text-anchor="middle" class="f-t b">B attn</text>
+  <rect x="230" y="182" width="77" height="18" class="f-box hl"/>
+  <text x="268.5" y="196" text-anchor="middle" class="f-t b">A dispatch</text>
+  <rect x="310" y="182" width="77" height="18" class="f-box hl"/>
+  <text x="348.5" y="196" text-anchor="middle" class="f-t b">B dispatch</text>
+  <rect x="390" y="182" width="77" height="18" class="f-box hl"/>
+  <text x="428.5" y="196" text-anchor="middle" class="f-t b">A combine</text>
+  <rect x="470" y="182" width="77" height="18" class="f-box hl"/>
+  <text x="508.5" y="196" text-anchor="middle" class="f-t b">B combine</text>
+  <text x="20" y="250" class="f-t s">Each half is half as large, so each kernel is less efficient.</text>
+  <text x="20" y="268" class="f-t s">In decode the batch must be big enough to split: no gain below about</text>
+  <text x="20" y="286" class="f-t s">64–128 tokens in SGLang's measurements.</text>
+  <rect x="20" y="320" width="18" height="12" class="f-q"/>
+  <text x="44" y="330" class="f-t s">compute</text>
+  <rect x="119.2" y="320" width="18" height="12" class="f-box hl"/>
+  <text x="143.2" y="330" class="f-t s">all-to-all</text>
+  <text x="740" y="330" text-anchor="end" class="f-t s">schematic; one layer; time →</text>
+</svg>

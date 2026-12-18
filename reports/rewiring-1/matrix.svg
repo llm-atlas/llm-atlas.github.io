@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img" aria-label="Readiness sub-scores for every idea in the series">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="219" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">S</text>
+  <text x="240" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">R</text>
+  <text x="261" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">A</text>
+  <text x="282" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">K</text>
+  <text x="303" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">T</text>
+  <text x="324" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">C</text>
+  <text x="350" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Σ</text>
+  <rect x="4" y="29" width="4" height="11" class="f-c1"/>
+  <text x="12" y="39" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Adjacent-layer KV sharing</text>
+  <rect x="210" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="294" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="28" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="39" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">12</text>
+  <rect x="4" y="45" width="4" height="11" class="f-c1"/>
+  <text x="12" y="55" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Global KV once (YOCO, CED)</text>
+  <rect x="210" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="44" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="44" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="55" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">11</text>
+  <rect x="4" y="61" width="4" height="11" class="f-c1"/>
+  <text x="12" y="71" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Index + KV sharing (sparse)</text>
+  <rect x="210" y="60" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="60" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="60" width="17" height="13" class="f-bar"/>
+  <rect x="273" y="60" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="60" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="60" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="71" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="4" y="77" width="4" height="11" class="f-c1"/>
+  <text x="12" y="87" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Post-hoc KV sharing</text>
+  <rect x="210" y="76" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="273" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="76" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="76" width="17" height="13" class="f-bar"/>
+  <text x="350" y="87" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">8</text>
+  <rect x="4" y="93" width="4" height="11" class="f-c1"/>
+  <text x="12" y="103" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Delta KV across layers</text>
+  <rect x="210" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="231" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="252" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="92" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="92" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="92" width="17" height="13" class="f-bar"/>
+  <text x="350" y="103" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">3</text>
+  <rect x="4" y="109" width="4" height="11" class="f-c2"/>
+  <text x="12" y="119" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Fixed middle-stack loops</text>
+  <rect x="210" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="108" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="108" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="108" width="17" height="13" class="f-bar"/>
+  <text x="350" y="119" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="4" y="125" width="4" height="11" class="f-c2"/>
+  <text x="12" y="135" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Loops with shared KV</text>
+  <rect x="210" y="124" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="124" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="124" width="17" height="13" class="f-bar"/>
+  <rect x="273" y="124" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="124" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="124" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="135" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">8</text>
+  <rect x="4" y="141" width="4" height="11" class="f-c2"/>
+  <text x="12" y="151" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Adaptive depth, exit gates</text>
+  <rect x="210" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="140" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="273" y="140" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="294" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="140" width="17" height="13" class="f-bar"/>
+  <text x="350" y="151" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">6</text>
+  <rect x="4" y="157" width="4" height="11" class="f-c2"/>
+  <text x="12" y="167" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Retrofitted recurrence</text>
+  <rect x="210" y="156" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="156" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="156" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="156" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="156" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="156" width="17" height="13" class="f-bar"/>
+  <text x="350" y="167" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">5</text>
+  <rect x="4" y="173" width="4" height="11" class="f-c2"/>
+  <text x="12" y="183" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Tiny recursive models (text)</text>
+  <rect x="210" y="172" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="231" y="172" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="252" y="172" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="172" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="172" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="172" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <text x="350" y="183" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">2</text>
+  <rect x="4" y="189" width="4" height="11" class="f-c3"/>
+  <text x="12" y="199" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Sandwich / Peri-LN</text>
+  <rect x="210" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="294" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="188" width="17" height="13" class="f-bar"/>
+  <text x="350" y="199" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">11</text>
+  <rect x="4" y="205" width="4" height="11" class="f-c3"/>
+  <text x="12" y="215" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">mHC, gated multi-stream</text>
+  <rect x="210" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="204" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="204" width="17" height="13" class="f-bar"/>
+  <text x="350" y="215" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">10</text>
+  <rect x="4" y="221" width="4" height="11" class="f-c3"/>
+  <text x="12" y="231" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Attention residuals</text>
+  <rect x="210" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="220" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="220" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="220" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="231" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">10</text>
+  <rect x="4" y="237" width="4" height="11" class="f-c3"/>
+  <text x="12" y="247" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Residual gate (Muse Spark)</text>
+  <rect x="210" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="236" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="252" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="294" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="236" width="17" height="13" class="f-bar"/>
+  <text x="350" y="247" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="4" y="253" width="4" height="11" class="f-c3"/>
+  <text x="12" y="263" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Value residuals</text>
+  <rect x="210" y="252" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="252" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="252" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="252" width="17" height="13" class="f-bar hl"/>
+  <rect x="294" y="252" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="252" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="263" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="4" y="269" width="4" height="11" class="f-c3"/>
+  <text x="12" y="279" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Dense depth mixing (MUDD)</text>
+  <rect x="210" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="268" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="268" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="268" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="279" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">7</text>
+  <rect x="4" y="285" width="4" height="11" class="f-c3"/>
+  <text x="12" y="295" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">AltUp / LAuReL</text>
+  <rect x="210" y="284" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="284" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="252" y="284" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="284" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="284" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="284" width="17" height="13" class="f-bar"/>
+  <text x="350" y="295" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">7</text>
+  <rect x="4" y="301" width="4" height="11" class="f-c3"/>
+  <text x="12" y="311" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">nGPT (hypersphere)</text>
+  <rect x="210" y="300" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="273" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="300" width="17" height="13" class="f-bar"/>
+  <text x="350" y="311" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">7</text>
+  <rect x="4" y="317" width="4" height="11" class="f-c3"/>
+  <text x="12" y="327" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Next-gen hyper-connections</text>
+  <rect x="210" y="316" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="252" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="316" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="316" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="316" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="327" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">5</text>
+  <rect x="4" y="333" width="4" height="11" class="f-c3"/>
+  <text x="12" y="343" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Norm-free (DyT, Derf)</text>
+  <rect x="210" y="332" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="231" y="332" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="332" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="332" width="17" height="13" class="f-bar hl"/>
+  <rect x="294" y="332" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="315" y="332" width="17" height="13" class="f-bar"/>
+  <text x="350" y="343" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">4</text>
+  <text x="599" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">S</text>
+  <text x="620" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">R</text>
+  <text x="641" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">A</text>
+  <text x="662" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">K</text>
+  <text x="683" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">T</text>
+  <text x="704" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">C</text>
+  <text x="730" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Σ</text>
+  <rect x="384" y="29" width="4" height="11" class="f-c4"/>
+  <text x="392" y="39" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">N-gram lookup (Engram)</text>
+  <rect x="590" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="28" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="28" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="39" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">11</text>
+  <rect x="384" y="45" width="4" height="11" class="f-c4"/>
+  <text x="392" y="55" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Per-layer embeddings</text>
+  <rect x="590" y="44" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="44" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="44" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="55" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">10</text>
+  <rect x="384" y="61" width="4" height="11" class="f-c4"/>
+  <text x="392" y="71" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Product-key memory layers</text>
+  <rect x="590" y="60" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="60" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="60" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="60" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="674" y="60" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="60" width="17" height="13" class="f-bar"/>
+  <text x="730" y="71" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">5</text>
+  <rect x="384" y="77" width="4" height="11" class="f-c4"/>
+  <text x="392" y="87" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Test-time memory (Titans)</text>
+  <rect x="590" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="76" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="76" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="674" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="76" width="17" height="13" class="f-bar"/>
+  <text x="730" y="87" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">4</text>
+  <rect x="384" y="93" width="4" height="11" class="f-c4"/>
+  <text x="392" y="103" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Memory retrofits</text>
+  <rect x="590" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="611" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="632" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="92" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="92" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="92" width="17" height="13" class="f-bar"/>
+  <text x="730" y="103" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">4</text>
+  <rect x="384" y="109" width="4" height="11" class="f-c5"/>
+  <text x="392" y="119" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Muon with a stabiliser</text>
+  <rect x="590" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="108" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="108" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="108" width="17" height="13" class="f-bar"/>
+  <text x="730" y="119" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="384" y="125" width="4" height="11" class="f-c5"/>
+  <text x="392" y="135" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Faster orthogonalisation</text>
+  <rect x="590" y="124" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="124" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="632" y="124" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="124" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="124" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="124" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="135" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">7</text>
+  <rect x="384" y="141" width="4" height="11" class="f-c5"/>
+  <text x="392" y="151" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Muon variants</text>
+  <rect x="590" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="140" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="140" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="140" width="17" height="13" class="f-bar"/>
+  <text x="730" y="151" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">6</text>
+  <rect x="384" y="157" width="4" height="11" class="f-c5"/>
+  <text x="392" y="167" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Norm-controlled optimizers</text>
+  <rect x="590" y="156" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="156" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="632" y="156" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="156" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="156" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="156" width="17" height="13" class="f-bar"/>
+  <text x="730" y="167" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">6</text>
+  <rect x="384" y="173" width="4" height="11" class="f-c5"/>
+  <text x="392" y="183" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">SOAP / Shampoo</text>
+  <rect x="590" y="172" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="172" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="172" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="172" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="172" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="172" width="17" height="13" class="f-bar"/>
+  <text x="730" y="183" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">6</text>
+  <rect x="384" y="189" width="4" height="11" class="f-c6"/>
+  <text x="392" y="199" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Multi-token prediction</text>
+  <rect x="590" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="188" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="199" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">12</text>
+  <rect x="384" y="205" width="4" height="11" class="f-c6"/>
+  <text x="392" y="215" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Short conv. / Canon layers</text>
+  <rect x="590" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="204" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="204" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="215" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">11</text>
+  <rect x="384" y="221" width="4" height="11" class="f-c6"/>
+  <text x="392" y="231" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Delta-rule mixers (hybrids)</text>
+  <rect x="590" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="220" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="220" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="231" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">11</text>
+  <rect x="384" y="237" width="4" height="11" class="f-c6"/>
+  <text x="392" y="247" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Block diffusion LMs</text>
+  <rect x="590" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="236" width="17" height="13" class="f-bar"/>
+  <rect x="653" y="236" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="236" width="17" height="13" class="f-bar"/>
+  <text x="730" y="247" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="384" y="253" width="4" height="11" class="f-c6"/>
+  <text x="392" y="263" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">RWKV, pure recurrent LLM</text>
+  <rect x="590" y="252" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="252" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="252" width="17" height="13" class="f-bar"/>
+  <rect x="653" y="252" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="252" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="252" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="263" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="384" y="269" width="4" height="11" class="f-c6"/>
+  <text x="392" y="279" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Differential attention</text>
+  <rect x="590" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="653" y="268" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="268" width="17" height="13" class="f-bar"/>
+  <text x="730" y="279" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">7</text>
+  <rect x="384" y="285" width="4" height="11" class="f-c6"/>
+  <text x="392" y="295" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Byte-level, dynamic chunks</text>
+  <rect x="590" y="284" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="284" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="284" width="17" height="13" class="f-bar"/>
+  <rect x="653" y="284" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="674" y="284" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="284" width="17" height="13" class="f-bar"/>
+  <text x="730" y="295" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">6</text>
+  <rect x="384" y="301" width="4" height="11" class="f-c6"/>
+  <text x="392" y="311" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Latent reasoning (Coconut)</text>
+  <rect x="590" y="300" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="611" y="300" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="632" y="300" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="300" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <text x="730" y="311" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">2</text>
+  <rect x="384" y="317" width="4" height="11" class="f-c6"/>
+  <text x="392" y="327" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Energy-based models</text>
+  <rect x="590" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="611" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="632" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="674" y="316" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <text x="730" y="327" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">1</text>
+  <text x="10" y="360" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">S scale · R replication · A adoption · K serving fit · T training stability · C gain for cost.</text>
+  <text x="10" y="374" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Full: 2, partial: 1, none: 0.</text>
+</svg>

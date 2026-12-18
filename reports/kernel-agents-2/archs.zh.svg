@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="四种智能体架构：带工具的单个智能体、规划者加工作者、分角色团队、演化种群">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="95" y="22" text-anchor="middle" class="f-t b" xml:space="preserve">单个智能体</text>
+  <text x="95" y="40" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">工具循环</text>
+  <text x="285" y="22" text-anchor="middle" class="f-t b" xml:space="preserve">规划者 + 工作者</text>
+  <text x="285" y="40" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Cursor、GEAK v4</text>
+  <text x="475" y="22" text-anchor="middle" class="f-t b" xml:space="preserve">分角色团队</text>
+  <text x="475" y="40" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelAgent、Astra、MaxKernel</text>
+  <text x="665" y="22" text-anchor="middle" class="f-t b" xml:space="preserve">种群</text>
+  <text x="665" y="40" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AVO、K-Search、KernelEvolve</text>
+  <rect x="50" y="70" width="90" height="40" class="f-box hl"/>
+  <text x="95" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">智能体</text>
+  <rect x="30" y="150" width="64" height="26" class="f-box"/>
+  <text x="62" y="168" text-anchor="middle" class="f-t b" xml:space="preserve">nvcc</text>
+  <path d="M 95 110 L 62 150" class="f-link q"/>
+  <rect x="100" y="184" width="64" height="26" class="f-box"/>
+  <text x="132" y="202" text-anchor="middle" class="f-t b" xml:space="preserve">测试</text>
+  <path d="M 95 110 L 132 184" class="f-link q"/>
+  <rect x="30" y="218" width="64" height="26" class="f-box"/>
+  <text x="62" y="236" text-anchor="middle" class="f-t b" xml:space="preserve">计时</text>
+  <path d="M 95 110 L 62 218" class="f-link q"/>
+  <rect x="100" y="252" width="64" height="26" class="f-box"/>
+  <text x="132" y="270" text-anchor="middle" class="f-t b" xml:space="preserve">NCU</text>
+  <path d="M 95 110 L 132 252" class="f-link q"/>
+  <rect x="240" y="70" width="100" height="40" class="f-box hl"/>
+  <text x="290" y="95" text-anchor="middle" class="f-t b" xml:space="preserve">规划者</text>
+  <rect x="205" y="160" width="38" height="30" class="f-box"/>
+  <text x="224" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">W</text>
+  <path d="M 290.0 110.0 L 224.0 158.0 M 227.3 151.8 L 224.0 158.0 L 230.9 156.8" class="f-link"/>
+  <rect x="249" y="160" width="38" height="30" class="f-box"/>
+  <text x="268" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">W</text>
+  <path d="M 290.0 110.0 L 268.0 158.0 M 267.9 151.0 L 268.0 158.0 L 273.4 153.5" class="f-link"/>
+  <rect x="293" y="160" width="38" height="30" class="f-box"/>
+  <text x="312" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">W</text>
+  <path d="M 290.0 110.0 L 312.0 158.0 M 306.6 153.5 L 312.0 158.0 L 312.1 151.0" class="f-link"/>
+  <rect x="337" y="160" width="38" height="30" class="f-box"/>
+  <text x="356" y="180" text-anchor="middle" class="f-t b" xml:space="preserve">W</text>
+  <path d="M 290.0 110.0 L 356.0 158.0 M 349.1 156.8 L 356.0 158.0 L 352.7 151.8" class="f-link"/>
+  <rect x="220" y="222" width="140" height="30" class="f-box"/>
+  <text x="290" y="242" text-anchor="middle" class="f-t b" xml:space="preserve">共享基准</text>
+  <path d="M 224 190 L 254 222" class="f-link q"/>
+  <path d="M 268 190 L 298 222" class="f-link q"/>
+  <path d="M 312 190 L 342 222" class="f-link q"/>
+  <path d="M 356 190 L 386 222" class="f-link q"/>
+  <rect x="433" y="85" width="84" height="26" class="f-box hl"/>
+  <text x="475" y="103" text-anchor="middle" class="f-t b" xml:space="preserve">编排</text>
+  <path d="M 491.1 107.3 L 512.6 119.7" class="f-link"/>
+  <rect x="486.694" y="116" width="84" height="26" class="f-box"/>
+  <text x="528.694" y="134" text-anchor="middle" class="f-t b" xml:space="preserve">剖析</text>
+  <path d="M 528.7 147.6 L 528.7 172.4" class="f-link"/>
+  <rect x="486.694" y="178" width="84" height="26" class="f-box"/>
+  <text x="528.694" y="196" text-anchor="middle" class="f-t b" xml:space="preserve">诊断</text>
+  <path d="M 512.6 200.3 L 491.1 212.7" class="f-link"/>
+  <rect x="433" y="209" width="84" height="26" class="f-box"/>
+  <text x="475" y="227" text-anchor="middle" class="f-t b" xml:space="preserve">开方</text>
+  <path d="M 458.9 212.7 L 437.4 200.3" class="f-link"/>
+  <rect x="379.306" y="178" width="84" height="26" class="f-box"/>
+  <text x="421.306" y="196" text-anchor="middle" class="f-t b" xml:space="preserve">编写</text>
+  <path d="M 421.3 172.4 L 421.3 147.6" class="f-link"/>
+  <rect x="379.306" y="116" width="84" height="26" class="f-box"/>
+  <text x="421.306" y="134" text-anchor="middle" class="f-t b" xml:space="preserve">基准</text>
+  <path d="M 437.4 119.7 L 458.9 107.3" class="f-link"/>
+  <circle cx="600" cy="80" r="6" class="f-bar hl"/>
+  <circle cx="626" cy="80" r="6" class="f-bar"/>
+  <circle cx="652" cy="80" r="6" class="f-bar"/>
+  <circle cx="678" cy="80" r="6" class="f-bar"/>
+  <circle cx="704" cy="80" r="6" class="f-bar"/>
+  <circle cx="730" cy="80" r="6" class="f-bar hl"/>
+  <path d="M 670.0 92.0 L 670.0 136.0 M 667.0 129.7 L 670.0 136.0 L 673.0 129.7" class="f-link q"/>
+  <text x="758" y="84" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 1 代</text>
+  <circle cx="600" cy="150" r="6" class="f-bar hl"/>
+  <circle cx="626" cy="150" r="6" class="f-bar"/>
+  <circle cx="652" cy="150" r="6" class="f-bar hl"/>
+  <circle cx="678" cy="150" r="6" class="f-bar hl"/>
+  <circle cx="704" cy="150" r="6" class="f-bar"/>
+  <circle cx="730" cy="150" r="6" class="f-bar"/>
+  <path d="M 670.0 162.0 L 670.0 206.0 M 667.0 199.7 L 670.0 206.0 L 673.0 199.7" class="f-link q"/>
+  <text x="758" y="154" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 2 代</text>
+  <circle cx="600" cy="220" r="6" class="f-bar"/>
+  <circle cx="626" cy="220" r="6" class="f-bar"/>
+  <circle cx="652" cy="220" r="6" class="f-bar"/>
+  <circle cx="678" cy="220" r="8" class="f-bar hl"/>
+  <circle cx="704" cy="220" r="6" class="f-bar"/>
+  <circle cx="730" cy="220" r="6" class="f-bar"/>
+  <text x="758" y="224" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 3 代</text>
+  <text x="670" y="290" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">高亮：保留到下一代</text>
+</svg>

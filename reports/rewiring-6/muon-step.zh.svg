@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="一次 Muon 更新：梯度、动量、Newton–Schulz 正交化、缩放后的更新；嵌入、输出头和归一化仍用 AdamW">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <rect x="10" y="40" width="130" height="46" class="f-box"/>
+  <text x="75" y="60" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">梯度</text>
+  <text x="75" y="76" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">某个矩阵的</text>
+  <path d="M 142.0 63.0 L 158.0 63.0 M 151.7 66.0 L 158.0 63.0 L 151.7 60.0" class="f-link"/>
+  <rect x="160" y="40" width="140" height="46" class="f-box"/>
+  <text x="230" y="60" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">动量</text>
+  <text x="230" y="76" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">滑动平均</text>
+  <path d="M 302.0 63.0 L 318.0 63.0 M 311.7 66.0 L 318.0 63.0 L 311.7 60.0" class="f-link"/>
+  <rect x="320" y="40" width="200" height="46" class="f-box hl"/>
+  <text x="420" y="60" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">正交化</text>
+  <text x="420" y="76" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">约 5 步 Newton–Schulz</text>
+  <path d="M 522.0 63.0 L 538.0 63.0 M 531.7 66.0 L 538.0 63.0 L 531.7 60.0" class="f-link"/>
+  <rect x="540" y="40" width="210" height="46" class="f-box"/>
+  <text x="645" y="60" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">更新</text>
+  <text x="645" y="76" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">按 AdamW 的尺度缩放</text>
+  <text x="460" y="114" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">奇异值</text>
+  <text x="390" y="150" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">之前</text>
+  <rect x="400" y="122" width="14" height="48" class="f-bar"/>
+  <rect x="420" y="143.6" width="14" height="26.4" class="f-bar"/>
+  <rect x="440" y="155.6" width="14" height="14.4" class="f-bar"/>
+  <rect x="460" y="164.24" width="14" height="5.76" class="f-bar"/>
+  <rect x="480" y="167.6" width="14" height="2.4" class="f-bar"/>
+  <rect x="500" y="169.04" width="14" height="0.96" class="f-bar"/>
+  <text x="390" y="220" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">之后</text>
+  <rect x="400" y="186" width="14" height="48" class="f-bar hl"/>
+  <rect x="420" y="186" width="14" height="48" class="f-bar hl"/>
+  <rect x="440" y="186" width="14" height="48" class="f-bar hl"/>
+  <rect x="460" y="186" width="14" height="48" class="f-bar hl"/>
+  <rect x="480" y="186" width="14" height="48" class="f-bar hl"/>
+  <rect x="500" y="186" width="14" height="48" class="f-bar hl"/>
+  <text x="460" y="254" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">每个方向移动同样多</text>
+  <rect x="10" y="130" width="280" height="54" class="f-box"/>
+  <text x="150" y="154" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">AdamW</text>
+  <text x="150" y="170" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">嵌入、输出头、归一化、偏置</text>
+  <text x="10" y="206" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Muon 只用于网络内部的二维权重矩阵；其余</text>
+  <text x="10" y="220" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">仍用 AdamW。</text>
+  <text x="560" y="140" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">AdamW 的更新被少数方向主导。</text>
+  <text x="560" y="154" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Muon 把它们拉平，少见的方向</text>
+  <text x="560" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">也能学到东西。</text>
+</svg>

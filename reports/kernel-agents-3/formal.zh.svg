@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 386" role="img" aria-label="GPU 内核形式化验证工具：按目标和工作流阶段分布">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="268" y="30" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">内存与数据竞争安全</text>
+  <text x="464" y="30" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">等价性（实数意义下）</text>
+  <text x="660" y="30" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">浮点误差界</text>
+  <path d="M 20 44.0 L 758.0 44.0" class="f-link q" style="opacity:.35"/>
+  <text x="156" y="90" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">智能体循环</text>
+  <text x="156" y="107" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">每一轮的反馈</text>
+  <path d="M 20 140.0 L 758.0 140.0" class="f-link q" style="opacity:.35"/>
+  <text x="156" y="186" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">合并关卡</text>
+  <text x="156" y="203" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">内核上线之前</text>
+  <path d="M 20 236.0 L 758.0 236.0" class="f-link q" style="opacity:.35"/>
+  <text x="156" y="282" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">审计</text>
+  <text x="156" y="299" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">已有的生产内核</text>
+  <path d="M 20 332.0 L 758.0 332.0" class="f-link q" style="opacity:.35"/>
+  <rect x="176" y="66" width="184" height="52" class="f-box hl"/>
+  <text x="268" y="89" text-anchor="middle" class="f-t b" xml:space="preserve">KernelArmor</text>
+  <text x="268" y="105" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA · SMT</text>
+  <rect x="372" y="51" width="184" height="38" class="f-box hl"/>
+  <text x="464" y="67" text-anchor="middle" class="f-t b" xml:space="preserve">Gimlet 检查器</text>
+  <text x="464" y="83" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Triton · Z3</text>
+  <rect x="372" y="95" width="184" height="38" class="f-box hl"/>
+  <text x="464" y="111" text-anchor="middle" class="f-t b" xml:space="preserve">RESOLVE</text>
+  <text x="464" y="127" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">融合 GEMM · F*</text>
+  <rect x="176" y="162" width="184" height="52" class="f-box"/>
+  <text x="268" y="185" text-anchor="middle" class="f-t b" xml:space="preserve">ProofWright</text>
+  <text x="268" y="201" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA · VerCors</text>
+  <rect x="372" y="147" width="184" height="38" class="f-box"/>
+  <text x="464" y="163" text-anchor="middle" class="f-t b" xml:space="preserve">ProofWright</text>
+  <text x="464" y="179" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA · Rocq</text>
+  <rect x="372" y="191" width="184" height="38" class="f-box"/>
+  <text x="464" y="207" text-anchor="middle" class="f-t b" xml:space="preserve">LARK</text>
+  <text x="464" y="223" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">GPU 内核 · Lean 4</text>
+  <rect x="568" y="162" width="184" height="52" class="f-box"/>
+  <text x="660" y="185" text-anchor="middle" class="f-t b" xml:space="preserve">Velvet + VerCors</text>
+  <text x="660" y="201" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA · Lean</text>
+  <rect x="176" y="243" width="184" height="38" class="f-box"/>
+  <text x="268" y="259" text-anchor="middle" class="f-t b" xml:space="preserve">TensorRace</text>
+  <text x="268" y="275" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">tile DSL 内核 · SMT</text>
+  <rect x="176" y="287" width="184" height="38" class="f-box"/>
+  <text x="268" y="303" text-anchor="middle" class="f-t b" xml:space="preserve">SentryWard</text>
+  <text x="268" y="319" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">PTX · happens-before</text>
+  <rect x="372" y="243" width="184" height="38" class="f-box"/>
+  <text x="464" y="259" text-anchor="middle" class="f-t b" xml:space="preserve">TxVerify</text>
+  <text x="464" y="275" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">PTX · Lean 4</text>
+  <rect x="372" y="287" width="184" height="38" class="f-box"/>
+  <text x="464" y="303" text-anchor="middle" class="f-t b" xml:space="preserve">TensorLean</text>
+  <text x="464" y="319" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">PTX · Lean 4 + SMT</text>
+  <rect x="568" y="258" width="184" height="52" class="f-box"/>
+  <text x="660" y="281" text-anchor="middle" class="f-t b" xml:space="preserve">TensorLean</text>
+  <text x="660" y="297" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">PTX · 舍入误差界</text>
+  <text x="170" y="354" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">我们按各工具的主要结果放置；有些工具覆盖不止一列。</text>
+  <text x="170" y="370" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">高亮：内置于智能体循环的工具。</text>
+</svg>

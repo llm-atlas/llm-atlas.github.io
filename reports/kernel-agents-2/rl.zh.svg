@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="内核模型怎么训练：数据、监督微调、以内核为奖励的强化学习">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="20" y="60" width="130" height="60" class="f-box"/>
+  <text x="85" y="87" text-anchor="middle" class="f-t b" xml:space="preserve">数据</text>
+  <text x="85" y="103" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">PyTorch→内核样本对</text>
+  <rect x="170" y="60" width="130" height="60" class="f-box"/>
+  <text x="235" y="87" text-anchor="middle" class="f-t b" xml:space="preserve">SFT</text>
+  <text x="235" y="103" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">学会格式</text>
+  <path d="M 150.0 90.0 L 168.0 90.0 M 161.7 93.0 L 168.0 90.0 L 161.7 87.0" class="f-link"/>
+  <rect x="320" y="60" width="130" height="60" class="f-box hl"/>
+  <text x="385" y="87" text-anchor="middle" class="f-t b" xml:space="preserve">RL</text>
+  <text x="385" y="103" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">多轮，GRPO 类</text>
+  <path d="M 300.0 90.0 L 318.0 90.0 M 311.7 93.0 L 318.0 90.0 L 311.7 87.0" class="f-link"/>
+  <rect x="500" y="60" width="230" height="60" class="f-box"/>
+  <text x="615" y="87" text-anchor="middle" class="f-t b" xml:space="preserve">内核模型</text>
+  <text x="615" y="103" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">7B–32B，可本地运行</text>
+  <path d="M 450.0 90.0 L 498.0 90.0 M 491.7 93.0 L 498.0 90.0 L 491.7 87.0" class="f-link"/>
+  <rect x="250" y="190" width="128" height="44" class="f-box"/>
+  <text x="314" y="209" text-anchor="middle" class="f-t b" xml:space="preserve">能编译</text>
+  <text x="314" y="225" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">小奖励</text>
+  <path d="M 314 190 L 385 124" class="f-link q"/>
+  <rect x="390" y="190" width="128" height="44" class="f-box"/>
+  <text x="454" y="209" text-anchor="middle" class="f-t b" xml:space="preserve">正确</text>
+  <text x="454" y="225" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">必须</text>
+  <path d="M 454 190 L 385 124" class="f-link q"/>
+  <rect x="530" y="190" width="128" height="44" class="f-box"/>
+  <text x="594" y="209" text-anchor="middle" class="f-t b" xml:space="preserve">更快</text>
+  <text x="594" y="225" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">按加速比</text>
+  <path d="M 594 190 L 385 124" class="f-link q"/>
+  <rect x="670" y="190" width="128" height="44" class="f-box"/>
+  <text x="734" y="209" text-anchor="middle" class="f-t b" xml:space="preserve">没作弊</text>
+  <text x="734" y="225" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">检查，见第 3 部分</text>
+  <path d="M 734 190 L 385 124" class="f-link q"/>
+  <text x="20" y="270" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">论文报告的陷阱：只奖励正确，得到照抄 PyTorch 的“偷懒”内核；</text>
+  <text x="20" y="288" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">只奖励速度，得到骗过计时器的内核。Dr. Kernel 加入了基于剖析的奖励。</text>
+  <text x="20" y="168" class="f-t b" xml:space="preserve">GPU 环境</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="内核智能体分类：六种类型及示例系统">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="300" y="14" width="160" height="40" class="f-box hl"/>
+  <text x="380" y="39" text-anchor="middle" class="f-t b" xml:space="preserve">内核智能体</text>
+  <path d="M 380 54 L 380 74 L 68.0 74 L 68.0 92" class="f-link q"/>
+  <rect x="10" y="92" width="116" height="52" class="f-box"/>
+  <text x="68" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">单次生成</text>
+  <text x="68" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">5 项</text>
+  <text x="16" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">一个提示，</text>
+  <text x="16" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">一个内核</text>
+  <text x="16" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelLLM 类</text>
+  <text x="16" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">VSCuda（2023）</text>
+  <text x="16" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">QiMeng-Attention</text>
+  <path d="M 380 54 L 380 74 L 194.0 74 L 194.0 92" class="f-link q"/>
+  <rect x="136" y="92" width="116" height="52" class="f-box hl"/>
+  <text x="194" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">智能体工作流</text>
+  <text x="194" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">74 项</text>
+  <text x="142" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">生成、测试、</text>
+  <text x="142" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">剖析、修改</text>
+  <text x="142" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Astra</text>
+  <text x="142" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">STARK、CudaForge</text>
+  <text x="142" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">PyTorch KernelAgent</text>
+  <text x="142" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">GEAK、CAKE</text>
+  <path d="M 380 54 L 380 74 L 320.0 74 L 320.0 92" class="f-link q"/>
+  <rect x="262" y="92" width="116" height="52" class="f-box"/>
+  <text x="320" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">搜索 / 演化</text>
+  <text x="320" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">35 项</text>
+  <text x="268" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">大量候选，</text>
+  <text x="268" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">留下最好的</text>
+  <text x="268" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AVO（NVIDIA）</text>
+  <text x="268" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">EvoEngineer</text>
+  <text x="268" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">K-Search、KernelBand</text>
+  <text x="268" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CompoundingKernel</text>
+  <path d="M 380 54 L 380 74 L 446.0 74 L 446.0 92" class="f-link q"/>
+  <rect x="388" y="92" width="116" height="52" class="f-box hl"/>
+  <text x="446" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">训练的模型</text>
+  <text x="446" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">50 项</text>
+  <text x="394" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">SFT + 以内核</text>
+  <text x="394" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">为奖励的 RL</text>
+  <text x="394" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Kevin、CUDA-L1/L2</text>
+  <text x="394" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AutoTriton、TritonRL</text>
+  <text x="394" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA Agent</text>
+  <text x="394" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Dr. Kernel</text>
+  <path d="M 380 54 L 380 74 L 572.0 74 L 572.0 92" class="f-link q"/>
+  <rect x="514" y="92" width="116" height="52" class="f-box"/>
+  <text x="572" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">产业系统</text>
+  <text x="572" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">28 项</text>
+  <text x="520" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">开源或内部</text>
+  <text x="520" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">工具集</text>
+  <text x="520" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelEvolve（Meta）</text>
+  <text x="520" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Cursor + NVIDIA</text>
+  <text x="520" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CANNBot、Neuron</text>
+  <text x="520" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KDA-Pilot</text>
+  <path d="M 380 54 L 380 74 L 698.0 74 L 698.0 92" class="f-link q"/>
+  <rect x="640" y="92" width="116" height="52" class="f-box"/>
+  <text x="698" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">通用智能体</text>
+  <text x="698" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">43 项</text>
+  <text x="646" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">内核只是</text>
+  <text x="646" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">众多任务之一</text>
+  <text x="646" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AlphaEvolve 类</text>
+  <text x="646" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">MLEvolver</text>
+  <text x="646" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">autoresearch</text>
+  <text x="646" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">框架</text>
+  <text x="10" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">数量：awesome-kernel-agent，截至 2026-11-27（“内核智能体”部分加通用系统）。</text>
+</svg>

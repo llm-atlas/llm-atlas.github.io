@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="内核智能体工作的四条线索，2025 年初到 2026 年底">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="220" y="22" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2025 年初</text>
+  <text x="436" y="22" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2025 年底到 2026 年中</text>
+  <text x="652" y="22" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2026 年底</text>
+  <text x="6" y="72" class="f-t b" style="font-size:13px" xml:space="preserve">训练</text>
+  <rect x="120" y="36" width="200" height="60" class="f-box"/>
+  <text x="220" y="63" text-anchor="middle" class="f-t b" xml:space="preserve">在样本对上微调</text>
+  <text x="220" y="79" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelLLM，2025-05</text>
+  <path d="M 320.0 66.0 L 335.0 66.0 M 328.7 69.0 L 335.0 66.0 L 328.7 63.0" class="f-link"/>
+  <rect x="336" y="36" width="200" height="60" class="f-box"/>
+  <text x="436" y="63" text-anchor="middle" class="f-t b" xml:space="preserve">多轮强化学习</text>
+  <text x="436" y="79" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Kevin、CUDA-L1，2025-07</text>
+  <path d="M 536.0 66.0 L 551.0 66.0 M 544.7 69.0 L 551.0 66.0 L 544.7 63.0" class="f-link"/>
+  <rect x="552" y="36" width="200" height="60" class="f-box hl"/>
+  <text x="652" y="63" text-anchor="middle" class="f-t b" xml:space="preserve">防作弊 RL + 智能体</text>
+  <text x="652" y="79" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Dr. Kernel、CUDA Agent</text>
+  <text x="6" y="144" class="f-t b" style="font-size:13px" xml:space="preserve">智能体循环</text>
+  <rect x="120" y="108" width="200" height="60" class="f-box"/>
+  <text x="220" y="135" text-anchor="middle" class="f-t b" xml:space="preserve">编译、修错</text>
+  <text x="220" y="151" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AI CUDA Engineer，2025-02</text>
+  <path d="M 320.0 138.0 L 335.0 138.0 M 328.7 141.0 L 335.0 138.0 L 328.7 135.0" class="f-link"/>
+  <rect x="336" y="108" width="200" height="60" class="f-box"/>
+  <text x="436" y="135" text-anchor="middle" class="f-t b" xml:space="preserve">分角色团队 + 剖析器</text>
+  <text x="436" y="151" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Astra、CudaForge</text>
+  <path d="M 536.0 138.0 L 551.0 138.0 M 544.7 141.0 L 551.0 138.0 L 544.7 135.0" class="f-link"/>
+  <rect x="552" y="108" width="200" height="60" class="f-box hl"/>
+  <text x="652" y="135" text-anchor="middle" class="f-t b" xml:space="preserve">记忆、技能、搜索</text>
+  <text x="652" y="151" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelClaw、daVinci-kernel</text>
+  <text x="6" y="216" class="f-t b" style="font-size:13px" xml:space="preserve">编译器</text>
+  <rect x="120" y="180" width="200" height="60" class="f-box"/>
+  <text x="220" y="207" text-anchor="middle" class="f-t b" xml:space="preserve">编译器当黑盒</text>
+  <text x="220" y="223" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">输出 CUDA 或 Triton</text>
+  <path d="M 320.0 210.0 L 335.0 210.0 M 328.7 213.0 L 335.0 210.0 L 328.7 207.0" class="f-link"/>
+  <rect x="336" y="180" width="200" height="60" class="f-box"/>
+  <text x="436" y="207" text-anchor="middle" class="f-t b" xml:space="preserve">更高层的目标</text>
+  <text x="436" y="223" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CuTeGen、FACT、DSL</text>
+  <path d="M 536.0 210.0 L 551.0 210.0 M 544.7 213.0 L 551.0 210.0 L 544.7 207.0" class="f-link"/>
+  <rect x="552" y="180" width="200" height="60" class="f-box hl"/>
+  <text x="652" y="207" text-anchor="middle" class="f-t b" xml:space="preserve">智能体配合或替代编译器</text>
+  <text x="652" y="223" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CAKE、AI as a Compiler</text>
+  <text x="6" y="288" class="f-t b" style="font-size:13px" xml:space="preserve">评测</text>
+  <rect x="120" y="252" width="200" height="60" class="f-box"/>
+  <text x="220" y="279" text-anchor="middle" class="f-t b" xml:space="preserve">一个形状、一块 GPU</text>
+  <text x="220" y="295" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelBench、TritonBench</text>
+  <path d="M 320.0 282.0 L 335.0 282.0 M 328.7 285.0 L 335.0 282.0 L 328.7 279.0" class="f-link"/>
+  <rect x="336" y="252" width="200" height="60" class="f-box"/>
+  <text x="436" y="279" text-anchor="middle" class="f-t b" xml:space="preserve">隐藏测试、真实基线</text>
+  <text x="436" y="295" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelBench-Verified</text>
+  <path d="M 536.0 282.0 L 551.0 282.0 M 544.7 285.0 L 551.0 282.0 L 544.7 279.0" class="f-link"/>
+  <rect x="552" y="252" width="200" height="60" class="f-box hl"/>
+  <text x="652" y="279" text-anchor="middle" class="f-t b" xml:space="preserve">生产轨迹</text>
+  <text x="652" y="295" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FastKernels、Atrex-Bench</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="在 H200 上，要让每个专家不再受显存带宽限制，每层需要的 token 数：约 820、6,600 和 11,500">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_systems.py -->
+  <text x="20" y="66" class="f-t b">Mixtral</text>
+  <text x="20" y="84" class="f-t s">E/k = 4</text>
+  <rect x="180" y="50" width="28.0167" height="28" class="f-bar"/>
+  <text x="216.017" y="69" class="f-t b">约 820 个 token</text>
+  <text x="20" y="136" class="f-t b">DeepSeek-V3</text>
+  <text x="20" y="154" class="f-t s">E/k = 32</text>
+  <rect x="180" y="120" width="225.5" height="28" class="f-bar"/>
+  <text x="413.5" y="139" class="f-t b">约 6,600 个 token</text>
+  <text x="20" y="206" class="f-t b">Kimi K3</text>
+  <text x="20" y="224" class="f-t s">E/k = 56</text>
+  <rect x="180" y="190" width="392.917" height="28" class="f-bar hl"/>
+  <text x="580.917" y="209" class="f-t b">约 11,500 个 token</text>
+  <path d="M 187.03833333333333 36 L 187.03833333333333 262" class="f-link q"/>
+  <text x="193.038" y="30" class="f-t s">单个专家：约 206 个 token</text>
+  <path d="M 180 270 L 590 270" class="f-link q" style="stroke-dasharray:none;opacity:.5"/>
+  <text x="180" y="288" text-anchor="middle" class="f-t s">0</text>
+  <text x="282.5" y="288" text-anchor="middle" class="f-t s">3,000</text>
+  <text x="385" y="288" text-anchor="middle" class="f-t s">6,000</text>
+  <text x="487.5" y="288" text-anchor="middle" class="f-t s">9,000</text>
+  <text x="590" y="288" text-anchor="middle" class="f-t s">12,000</text>
+  <text x="590" y="306" text-anchor="end" class="f-t s">该层批次中的 token 数</text>
+  <text x="20" y="334" class="f-t s">≈ 206 × E/k。图谱中的 H200 屋顶线：1,979 TFLOPS FP8，4.8 TB/s。</text>
+</svg>

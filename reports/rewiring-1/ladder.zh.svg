@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 386" role="img" aria-label="本系列评分的全部想法，按成熟度层级排列，并标出满分 12 分的得分">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <rect x="8" y="8" width="186" height="26" class="f-box hl"/>
+  <text x="101" y="26" text-anchor="middle" class="f-t b" xml:space="preserve">已落地</text>
+  <rect x="8" y="42" width="4" height="15" class="f-c6"/>
+  <text x="17" y="54" class="f-t b" style="font-size:11.5px" xml:space="preserve">12</text>
+  <text x="35" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">多 token 预测</text>
+  <rect x="8" y="61.5" width="4" height="15" class="f-c1"/>
+  <text x="17" y="73.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">12</text>
+  <text x="35" y="73.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">相邻层共享 KV</text>
+  <rect x="8" y="81" width="4" height="15" class="f-c6"/>
+  <text x="17" y="93" class="f-t b" style="font-size:11.5px" xml:space="preserve">11</text>
+  <text x="35" y="93" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">短卷积 / Canon 层</text>
+  <rect x="8" y="100.5" width="4" height="15" class="f-c6"/>
+  <text x="17" y="112.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">11</text>
+  <text x="35" y="112.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">混合模型中的 delta 规则层</text>
+  <rect x="8" y="120" width="4" height="15" class="f-c1"/>
+  <text x="17" y="132" class="f-t b" style="font-size:11.5px" xml:space="preserve">11</text>
+  <text x="35" y="132" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">全局 KV 只算一次（YOCO、CED）</text>
+  <rect x="8" y="139.5" width="4" height="15" class="f-c3"/>
+  <text x="17" y="151.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">11</text>
+  <text x="35" y="151.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">三明治 / Peri-LN 归一化</text>
+  <rect x="8" y="159" width="4" height="15" class="f-c4"/>
+  <text x="17" y="171" class="f-t b" style="font-size:11.5px" xml:space="preserve">11</text>
+  <text x="35" y="171" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">哈希 n-gram 查表（Engram）</text>
+  <rect x="8" y="178.5" width="4" height="15" class="f-c3"/>
+  <text x="17" y="190.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">10</text>
+  <text x="35" y="190.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">mHC 与门控多流残差</text>
+  <rect x="8" y="198" width="4" height="15" class="f-c3"/>
+  <text x="17" y="210" class="f-t b" style="font-size:11.5px" xml:space="preserve">10</text>
+  <text x="35" y="210" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">注意力残差</text>
+  <rect x="8" y="217.5" width="4" height="15" class="f-c4"/>
+  <text x="17" y="229.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">10</text>
+  <text x="35" y="229.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">逐层嵌入</text>
+  <rect x="8" y="237" width="4" height="15" class="f-c2"/>
+  <text x="17" y="249" class="f-t b" style="font-size:11.5px" xml:space="preserve">9</text>
+  <text x="35" y="249" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">固定次数的中段循环</text>
+  <rect x="8" y="256.5" width="4" height="15" class="f-c3"/>
+  <text x="17" y="268.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">9</text>
+  <text x="35" y="268.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">保方差残差门</text>
+  <rect x="8" y="276" width="4" height="15" class="f-c5"/>
+  <text x="17" y="288" class="f-t b" style="font-size:11.5px" xml:space="preserve">9</text>
+  <text x="35" y="288" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">带稳定手段的 Muon</text>
+  <rect x="8" y="295.5" width="4" height="15" class="f-c3"/>
+  <text x="17" y="307.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">7</text>
+  <text x="35" y="307.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">AltUp / LAuReL</text>
+  <rect x="197" y="8" width="186" height="26" class="f-box"/>
+  <text x="290" y="26" text-anchor="middle" class="f-t b" xml:space="preserve">已规模化</text>
+  <rect x="197" y="42" width="4" height="15" class="f-c6"/>
+  <text x="206" y="54" class="f-t b" style="font-size:11.5px" xml:space="preserve">9</text>
+  <text x="224" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">块扩散语言模型</text>
+  <rect x="197" y="61.5" width="4" height="15" class="f-c6"/>
+  <text x="206" y="73.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">9</text>
+  <text x="224" y="73.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">纯循环 LLM：RWKV</text>
+  <rect x="197" y="81" width="4" height="15" class="f-c1"/>
+  <text x="206" y="93" class="f-t b" style="font-size:11.5px" xml:space="preserve">9</text>
+  <text x="224" y="93" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">稀疏层共享索引与 KV</text>
+  <rect x="197" y="100.5" width="4" height="15" class="f-c2"/>
+  <text x="206" y="112.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">8</text>
+  <text x="224" y="112.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">共享 KV 的循环</text>
+  <rect x="197" y="120" width="4" height="15" class="f-c3"/>
+  <text x="206" y="132" class="f-t b" style="font-size:11.5px" xml:space="preserve">7</text>
+  <text x="224" y="132" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">nGPT（超球面）</text>
+  <rect x="197" y="139.5" width="4" height="15" class="f-c4"/>
+  <text x="206" y="151.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">5</text>
+  <text x="224" y="151.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">乘积键记忆层</text>
+  <rect x="386" y="8" width="186" height="26" class="f-box"/>
+  <text x="479" y="26" text-anchor="middle" class="f-t b" xml:space="preserve">有潜力</text>
+  <rect x="386" y="42" width="4" height="15" class="f-c3"/>
+  <text x="395" y="54" class="f-t b" style="font-size:11.5px" xml:space="preserve">9</text>
+  <text x="413" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">值残差</text>
+  <rect x="386" y="61.5" width="4" height="15" class="f-c1"/>
+  <text x="395" y="73.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">8</text>
+  <text x="413" y="73.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">训练后的 KV 共享</text>
+  <rect x="386" y="81" width="4" height="15" class="f-c6"/>
+  <text x="395" y="93" class="f-t b" style="font-size:11.5px" xml:space="preserve">7</text>
+  <text x="413" y="93" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">差分注意力</text>
+  <rect x="386" y="100.5" width="4" height="15" class="f-c3"/>
+  <text x="395" y="112.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">7</text>
+  <text x="413" y="112.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">稠密跨层混合（MUDD）</text>
+  <rect x="386" y="120" width="4" height="15" class="f-c5"/>
+  <text x="395" y="132" class="f-t b" style="font-size:11.5px" xml:space="preserve">7</text>
+  <text x="413" y="132" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">更快的正交化</text>
+  <rect x="386" y="139.5" width="4" height="15" class="f-c6"/>
+  <text x="395" y="151.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">6</text>
+  <text x="413" y="151.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">字节级 + 动态分块</text>
+  <rect x="386" y="159" width="4" height="15" class="f-c2"/>
+  <text x="395" y="171" class="f-t b" style="font-size:11.5px" xml:space="preserve">6</text>
+  <text x="413" y="171" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">自适应深度 / 退出门</text>
+  <rect x="386" y="178.5" width="4" height="15" class="f-c5"/>
+  <text x="395" y="190.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">6</text>
+  <text x="413" y="190.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">Muon 变体</text>
+  <rect x="386" y="198" width="4" height="15" class="f-c5"/>
+  <text x="395" y="210" class="f-t b" style="font-size:11.5px" xml:space="preserve">6</text>
+  <text x="413" y="210" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">控制范数的优化器</text>
+  <rect x="386" y="217.5" width="4" height="15" class="f-c5"/>
+  <text x="395" y="229.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">6</text>
+  <text x="413" y="229.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">SOAP / Shampoo</text>
+  <rect x="386" y="237" width="4" height="15" class="f-c2"/>
+  <text x="395" y="249" class="f-t b" style="font-size:11.5px" xml:space="preserve">5</text>
+  <text x="413" y="249" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">给已训练模型加循环</text>
+  <rect x="386" y="256.5" width="4" height="15" class="f-c3"/>
+  <text x="395" y="268.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">5</text>
+  <text x="413" y="268.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">新一代超连接</text>
+  <rect x="386" y="276" width="4" height="15" class="f-c4"/>
+  <text x="395" y="288" class="f-t b" style="font-size:11.5px" xml:space="preserve">4</text>
+  <text x="413" y="288" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">测试时记忆（Titans、TTT）</text>
+  <rect x="575" y="8" width="186" height="26" class="f-box"/>
+  <text x="668" y="26" text-anchor="middle" class="f-t b" xml:space="preserve">推测性</text>
+  <rect x="575" y="42" width="4" height="15" class="f-c3"/>
+  <text x="584" y="54" class="f-t b" style="font-size:11.5px" xml:space="preserve">4</text>
+  <text x="602" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">去归一化（DyT、Derf）</text>
+  <rect x="575" y="61.5" width="4" height="15" class="f-c4"/>
+  <text x="584" y="73.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">4</text>
+  <text x="602" y="73.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">给已训练模型加记忆</text>
+  <rect x="575" y="81" width="4" height="15" class="f-c1"/>
+  <text x="584" y="93" class="f-t b" style="font-size:11.5px" xml:space="preserve">3</text>
+  <text x="602" y="93" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">跨层增量 KV</text>
+  <rect x="575" y="100.5" width="4" height="15" class="f-c6"/>
+  <text x="584" y="112.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">2</text>
+  <text x="602" y="112.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">连续隐空间推理</text>
+  <rect x="575" y="120" width="4" height="15" class="f-c2"/>
+  <text x="584" y="132" class="f-t b" style="font-size:11.5px" xml:space="preserve">2</text>
+  <text x="602" y="132" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">用于语言的微型递归模型</text>
+  <rect x="575" y="139.5" width="4" height="15" class="f-c6"/>
+  <text x="584" y="151.5" class="f-t b" style="font-size:11.5px" xml:space="preserve">1</text>
+  <text x="602" y="151.5" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:500" xml:space="preserve">基于能量的 Transformer</text>
+  <rect x="8" y="338.5" width="12" height="12" class="f-c1"/>
+  <text x="26" y="348.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 2 部分 只缓存一次</text>
+  <rect x="179.12" y="338.5" width="12" height="12" class="f-c2"/>
+  <text x="197.12" y="348.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 3 部分 循环</text>
+  <rect x="309.17" y="338.5" width="12" height="12" class="f-c3"/>
+  <text x="327.17" y="348.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 4 部分 残差</text>
+  <rect x="8" y="356.5" width="12" height="12" class="f-c4"/>
+  <text x="26" y="366.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 5 部分 记忆</text>
+  <rect x="138.05" y="356.5" width="12" height="12" class="f-c5"/>
+  <text x="156.05" y="366.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 6 部分 优化器</text>
+  <rect x="281.79" y="356.5" width="12" height="12" class="f-c6"/>
+  <text x="299.79" y="366.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 1 部分（更远处）</text>
+</svg>

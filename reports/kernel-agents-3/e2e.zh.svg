@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="智能体优化内核的内核加速与端到端加速对比">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <path d="M 300.0 40 L 300.0 272" class="f-link q" style="opacity:.3"/>
+  <text x="300" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">1×</text>
+  <path d="M 345.1 40 L 345.1 272" class="f-link q" style="opacity:.3"/>
+  <text x="345.07" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">1.25×</text>
+  <path d="M 381.9 40 L 381.9 272" class="f-link q" style="opacity:.3"/>
+  <text x="381.895" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">1.5×</text>
+  <path d="M 440.0 40 L 440.0 272" class="f-link q" style="opacity:.3"/>
+  <text x="440" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">2×</text>
+  <path d="M 521.9 40 L 521.9 272" class="f-link q" style="opacity:.3"/>
+  <text x="521.895" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">3×</text>
+  <path d="M 625.1 40 L 625.1 272" class="f-link q" style="opacity:.3"/>
+  <text x="625.07" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">5×</text>
+  <path d="M 720.0 40 L 720.0 272" class="f-link q" style="opacity:.3"/>
+  <text x="720" y="32" text-anchor="middle" class="f-t s" xml:space="preserve">8×</text>
+  <text x="288" y="62" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">Cosmos3 卷积 cat/pad</text>
+  <text x="288" y="77" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">SGLang #29281，B200</text>
+  <path d="M 304.2 60 L 443.0 60" class="f-link"/>
+  <circle cx="443.007" cy="60" r="6" class="f-bar"/>
+  <circle cx="304.198" cy="60" r="6" class="f-bar hl"/>
+  <text x="288" y="100" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">Qwen-Image norm-scale-shift</text>
+  <text x="288" y="115" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">SGLang #27392，B200</text>
+  <path d="M 323.8 98 L 349.7 98" class="f-link"/>
+  <circle cx="349.702" cy="98" r="6" class="f-bar"/>
+  <circle cx="323.79" cy="98" r="6" class="f-bar hl"/>
+  <text x="288" y="138" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">LTX-2.3 残差门</text>
+  <text x="288" y="153" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">SGLang #29361，B200</text>
+  <path d="M 306.4 136 L 324.7 136" class="f-link"/>
+  <circle cx="324.685" cy="136" r="6" class="f-bar"/>
+  <circle cx="306.362" cy="136" r="6" class="f-bar hl"/>
+  <text x="288" y="176" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">SGLang 中的分页预填充 GQA</text>
+  <text x="288" y="191" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">Cursor + NVIDIA，TTFT</text>
+  <path d="M 306.0 174 L 423.2 174" class="f-link"/>
+  <circle cx="423.159" cy="174" r="6" class="f-bar"/>
+  <circle cx="305.97" cy="174" r="6" class="f-bar hl"/>
+  <text x="288" y="214" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">推荐模型内核</text>
+  <text x="288" y="229" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">DLRM-Bench，预测值</text>
+  <path d="M 316.7 212 L 388.8 212" class="f-link"/>
+  <circle cx="388.778" cy="212" r="6" class="f-bar"/>
+  <circle cx="316.719" cy="212" r="6" class="f-bar hl"/>
+  <text x="288" y="252" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">最好的智能体内核组</text>
+  <text x="288" y="267" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">FastKernels：内核 1.6–6.6×，端到端 ≤1.25×</text>
+  <path d="M 345.1 250 L 681.1 250" class="f-link"/>
+  <circle cx="681.145" cy="250" r="6" class="f-bar"/>
+  <circle cx="345.07" cy="250" r="6" class="f-bar hl"/>
+  <rect x="300" y="286" width="12" height="12" class="f-bar"/>
+  <text x="318" y="296" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">内核加速</text>
+  <rect x="390" y="286" width="12" height="12" class="f-bar hl"/>
+  <text x="408" y="296" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">端到端加速</text>
+</svg>

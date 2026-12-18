@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="2023 至 2026 年的 RWKV 版本，以及它的想法去了哪里">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 40 56 L 720 56" class="f-link"/>
+  <text x="40" y="38" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2023</text>
+  <path d="M 40.0 50 L 40.0 62" class="f-link"/>
+  <text x="210" y="38" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2024</text>
+  <path d="M 210.0 50 L 210.0 62" class="f-link"/>
+  <text x="380" y="38" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2025</text>
+  <path d="M 380.0 50 L 380.0 62" class="f-link"/>
+  <text x="550" y="38" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2026</text>
+  <path d="M 550.0 50 L 550.0 62" class="f-link"/>
+  <circle cx="96.6667" cy="56" r="6" class="f-bar hl"/>
+  <text x="96.6667" y="80" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">RWKV-4</text>
+  <text x="96.6667" y="94" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">论文</text>
+  <circle cx="252.5" cy="56" r="6" class="f-bar hl"/>
+  <text x="252.5" y="80" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Eagle / Finch</text>
+  <text x="252.5" y="94" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">v5、v6</text>
+  <circle cx="408.333" cy="56" r="6" class="f-bar hl"/>
+  <text x="408.333" y="80" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">RWKV-7 Goose</text>
+  <text x="408.333" y="94" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">delta 规则状态</text>
+  <circle cx="436.667" cy="56" r="6" class="f-bar hl"/>
+  <path d="M 436.7 62 L 436.7 140" class="f-link q" style="opacity:.5"/>
+  <text x="436.667" y="152" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">DeepEmbed</text>
+  <text x="436.667" y="166" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">发布</text>
+  <circle cx="507.5" cy="56" r="6" class="f-bar hl"/>
+  <path d="M 507.5 62 L 507.5 104" class="f-link q" style="opacity:.5"/>
+  <text x="507.5" y="116" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">RWKV-8 ROSA</text>
+  <text x="507.5" y="130" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">发布</text>
+  <circle cx="663.333" cy="56" r="6" class="f-bar hl"/>
+  <text x="663.333" y="80" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">RWKV7-G1k</text>
+  <text x="663.333" y="94" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">2.9B</text>
+  <text x="40" y="182" class="f-t b" style="font-size:13px" xml:space="preserve">它的想法去了哪里</text>
+  <rect x="40" y="196" width="215" height="64" class="f-box"/>
+  <text x="147.5" y="217" text-anchor="middle" class="f-t b" xml:space="preserve">GoldFinch（2024）</text>
+  <text x="147.5" y="233" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">RWKV 层为注意力层</text>
+  <text x="147.5" y="249" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">生成一份缓存 · 第 2 部分</text>
+  <rect x="273" y="196" width="215" height="64" class="f-box hl"/>
+  <text x="380.5" y="217" text-anchor="middle" class="f-t b" xml:space="preserve">delta 规则层</text>
+  <text x="380.5" y="233" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Qwen、Kimi、GLM 混合模型中的</text>
+  <text x="380.5" y="249" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Gated DeltaNet、KDA</text>
+  <rect x="506" y="196" width="215" height="64" class="f-box"/>
+  <text x="613.5" y="217" text-anchor="middle" class="f-t b" xml:space="preserve">把状态当作测试时</text>
+  <text x="613.5" y="233" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">学习的记忆</text>
+  <text x="613.5" y="249" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第 5 部分</text>
+  <text x="40" y="284" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">日期：arXiv 和 Hugging Face 上的论文与模型名；DeepEmbed 与 ROSA 来自 RWKV wiki（只有发布说明，无</text>
+  <text x="40" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">论文）。</text>
+</svg>

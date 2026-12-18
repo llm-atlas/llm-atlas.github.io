@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img" aria-label="本系列每个想法的成熟度分项得分">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="219" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">规</text>
+  <text x="240" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">复</text>
+  <text x="261" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">采</text>
+  <text x="282" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">署</text>
+  <text x="303" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">稳</text>
+  <text x="324" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">益</text>
+  <text x="350" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Σ</text>
+  <rect x="4" y="29" width="4" height="11" class="f-c1"/>
+  <text x="12" y="39" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">相邻层共享 KV</text>
+  <rect x="210" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="294" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="28" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="39" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">12</text>
+  <rect x="4" y="45" width="4" height="11" class="f-c1"/>
+  <text x="12" y="55" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">全局 KV 只算一次（YOCO、CED）</text>
+  <rect x="210" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="44" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="44" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="55" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">11</text>
+  <rect x="4" y="61" width="4" height="11" class="f-c1"/>
+  <text x="12" y="71" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">稀疏层共享索引与 KV</text>
+  <rect x="210" y="60" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="60" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="60" width="17" height="13" class="f-bar"/>
+  <rect x="273" y="60" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="60" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="60" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="71" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="4" y="77" width="4" height="11" class="f-c1"/>
+  <text x="12" y="87" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">训练后的 KV 共享</text>
+  <rect x="210" y="76" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="273" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="76" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="76" width="17" height="13" class="f-bar"/>
+  <text x="350" y="87" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">8</text>
+  <rect x="4" y="93" width="4" height="11" class="f-c1"/>
+  <text x="12" y="103" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">跨层增量 KV</text>
+  <rect x="210" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="231" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="252" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="92" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="92" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="92" width="17" height="13" class="f-bar"/>
+  <text x="350" y="103" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">3</text>
+  <rect x="4" y="109" width="4" height="11" class="f-c2"/>
+  <text x="12" y="119" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">固定次数的中段循环</text>
+  <rect x="210" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="108" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="108" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="108" width="17" height="13" class="f-bar"/>
+  <text x="350" y="119" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="4" y="125" width="4" height="11" class="f-c2"/>
+  <text x="12" y="135" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">共享 KV 的循环</text>
+  <rect x="210" y="124" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="124" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="124" width="17" height="13" class="f-bar"/>
+  <rect x="273" y="124" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="124" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="124" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="135" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">8</text>
+  <rect x="4" y="141" width="4" height="11" class="f-c2"/>
+  <text x="12" y="151" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">自适应深度 / 退出门</text>
+  <rect x="210" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="140" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="273" y="140" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="294" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="140" width="17" height="13" class="f-bar"/>
+  <text x="350" y="151" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">6</text>
+  <rect x="4" y="157" width="4" height="11" class="f-c2"/>
+  <text x="12" y="167" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">给已训练模型加循环</text>
+  <rect x="210" y="156" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="156" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="156" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="156" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="156" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="156" width="17" height="13" class="f-bar"/>
+  <text x="350" y="167" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">5</text>
+  <rect x="4" y="173" width="4" height="11" class="f-c2"/>
+  <text x="12" y="183" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">用于语言的微型递归模型</text>
+  <rect x="210" y="172" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="231" y="172" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="252" y="172" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="172" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="172" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="172" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <text x="350" y="183" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">2</text>
+  <rect x="4" y="189" width="4" height="11" class="f-c3"/>
+  <text x="12" y="199" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">三明治 / Peri-LN 归一化</text>
+  <rect x="210" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="294" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="188" width="17" height="13" class="f-bar"/>
+  <text x="350" y="199" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">11</text>
+  <rect x="4" y="205" width="4" height="11" class="f-c3"/>
+  <text x="12" y="215" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">mHC 与门控多流残差</text>
+  <rect x="210" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="204" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="204" width="17" height="13" class="f-bar"/>
+  <text x="350" y="215" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">10</text>
+  <rect x="4" y="221" width="4" height="11" class="f-c3"/>
+  <text x="12" y="231" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">注意力残差</text>
+  <rect x="210" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="220" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="220" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="220" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="231" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">10</text>
+  <rect x="4" y="237" width="4" height="11" class="f-c3"/>
+  <text x="12" y="247" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">保方差残差门</text>
+  <rect x="210" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="236" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="252" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="294" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="236" width="17" height="13" class="f-bar"/>
+  <text x="350" y="247" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="4" y="253" width="4" height="11" class="f-c3"/>
+  <text x="12" y="263" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">值残差</text>
+  <rect x="210" y="252" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="252" width="17" height="13" class="f-bar hl"/>
+  <rect x="252" y="252" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="252" width="17" height="13" class="f-bar hl"/>
+  <rect x="294" y="252" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="252" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="263" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="4" y="269" width="4" height="11" class="f-c3"/>
+  <text x="12" y="279" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">稠密跨层混合（MUDD）</text>
+  <rect x="210" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="268" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="268" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="268" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="279" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">7</text>
+  <rect x="4" y="285" width="4" height="11" class="f-c3"/>
+  <text x="12" y="295" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">AltUp / LAuReL</text>
+  <rect x="210" y="284" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="284" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="252" y="284" width="17" height="13" class="f-bar hl"/>
+  <rect x="273" y="284" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="284" width="17" height="13" class="f-bar hl"/>
+  <rect x="315" y="284" width="17" height="13" class="f-bar"/>
+  <text x="350" y="295" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">7</text>
+  <rect x="4" y="301" width="4" height="11" class="f-c3"/>
+  <text x="12" y="311" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">nGPT（超球面）</text>
+  <rect x="210" y="300" width="17" height="13" class="f-bar hl"/>
+  <rect x="231" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="273" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="300" width="17" height="13" class="f-bar"/>
+  <text x="350" y="311" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">7</text>
+  <rect x="4" y="317" width="4" height="11" class="f-c3"/>
+  <text x="12" y="327" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">新一代超连接</text>
+  <rect x="210" y="316" width="17" height="13" class="f-bar"/>
+  <rect x="231" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="252" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="316" width="17" height="13" class="f-bar"/>
+  <rect x="294" y="316" width="17" height="13" class="f-bar"/>
+  <rect x="315" y="316" width="17" height="13" class="f-bar hl"/>
+  <text x="350" y="327" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">5</text>
+  <rect x="4" y="333" width="4" height="11" class="f-c3"/>
+  <text x="12" y="343" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">去归一化（DyT、Derf）</text>
+  <rect x="210" y="332" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="231" y="332" width="17" height="13" class="f-bar"/>
+  <rect x="252" y="332" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="273" y="332" width="17" height="13" class="f-bar hl"/>
+  <rect x="294" y="332" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="315" y="332" width="17" height="13" class="f-bar"/>
+  <text x="350" y="343" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">4</text>
+  <text x="599" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">规</text>
+  <text x="620" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">复</text>
+  <text x="641" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">采</text>
+  <text x="662" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">署</text>
+  <text x="683" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">稳</text>
+  <text x="704" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">益</text>
+  <text x="730" y="18" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Σ</text>
+  <rect x="384" y="29" width="4" height="11" class="f-c4"/>
+  <text x="392" y="39" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">哈希 n-gram 查表（Engram）</text>
+  <rect x="590" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="28" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="28" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="28" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="39" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">11</text>
+  <rect x="384" y="45" width="4" height="11" class="f-c4"/>
+  <text x="392" y="55" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">逐层嵌入</text>
+  <rect x="590" y="44" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="44" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="44" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="44" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="55" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">10</text>
+  <rect x="384" y="61" width="4" height="11" class="f-c4"/>
+  <text x="392" y="71" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">乘积键记忆层</text>
+  <rect x="590" y="60" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="60" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="60" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="60" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="674" y="60" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="60" width="17" height="13" class="f-bar"/>
+  <text x="730" y="71" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">5</text>
+  <rect x="384" y="77" width="4" height="11" class="f-c4"/>
+  <text x="392" y="87" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">测试时记忆（Titans、TTT）</text>
+  <rect x="590" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="76" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="76" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="674" y="76" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="76" width="17" height="13" class="f-bar"/>
+  <text x="730" y="87" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">4</text>
+  <rect x="384" y="93" width="4" height="11" class="f-c4"/>
+  <text x="392" y="103" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">给已训练模型加记忆</text>
+  <rect x="590" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="611" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="632" y="92" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="92" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="92" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="92" width="17" height="13" class="f-bar"/>
+  <text x="730" y="103" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">4</text>
+  <rect x="384" y="109" width="4" height="11" class="f-c5"/>
+  <text x="392" y="119" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">带稳定手段的 Muon</text>
+  <rect x="590" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="108" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="108" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="108" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="108" width="17" height="13" class="f-bar"/>
+  <text x="730" y="119" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="384" y="125" width="4" height="11" class="f-c5"/>
+  <text x="392" y="135" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">更快的正交化</text>
+  <rect x="590" y="124" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="124" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="632" y="124" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="124" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="124" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="124" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="135" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">7</text>
+  <rect x="384" y="141" width="4" height="11" class="f-c5"/>
+  <text x="392" y="151" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Muon 变体</text>
+  <rect x="590" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="140" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="140" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="140" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="140" width="17" height="13" class="f-bar"/>
+  <text x="730" y="151" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">6</text>
+  <rect x="384" y="157" width="4" height="11" class="f-c5"/>
+  <text x="392" y="167" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">控制范数的优化器</text>
+  <rect x="590" y="156" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="156" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="632" y="156" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="156" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="156" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="156" width="17" height="13" class="f-bar"/>
+  <text x="730" y="167" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">6</text>
+  <rect x="384" y="173" width="4" height="11" class="f-c5"/>
+  <text x="392" y="183" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">SOAP / Shampoo</text>
+  <rect x="590" y="172" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="172" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="172" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="172" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="172" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="172" width="17" height="13" class="f-bar"/>
+  <text x="730" y="183" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">6</text>
+  <rect x="384" y="189" width="4" height="11" class="f-c6"/>
+  <text x="392" y="199" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">多 token 预测</text>
+  <rect x="590" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="188" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="188" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="199" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">12</text>
+  <rect x="384" y="205" width="4" height="11" class="f-c6"/>
+  <text x="392" y="215" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">短卷积 / Canon 层</text>
+  <rect x="590" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="204" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="204" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="204" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="215" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">11</text>
+  <rect x="384" y="221" width="4" height="11" class="f-c6"/>
+  <text x="392" y="231" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">混合模型中的 delta 规则层</text>
+  <rect x="590" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="653" y="220" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="220" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="220" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="231" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">11</text>
+  <rect x="384" y="237" width="4" height="11" class="f-c6"/>
+  <text x="392" y="247" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">块扩散语言模型</text>
+  <rect x="590" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="236" width="17" height="13" class="f-bar"/>
+  <rect x="653" y="236" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="236" width="17" height="13" class="f-bar hl"/>
+  <rect x="695" y="236" width="17" height="13" class="f-bar"/>
+  <text x="730" y="247" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="384" y="253" width="4" height="11" class="f-c6"/>
+  <text x="392" y="263" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">纯循环 LLM：RWKV</text>
+  <rect x="590" y="252" width="17" height="13" class="f-bar hl"/>
+  <rect x="611" y="252" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="252" width="17" height="13" class="f-bar"/>
+  <rect x="653" y="252" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="252" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="252" width="17" height="13" class="f-bar hl"/>
+  <text x="730" y="263" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">9</text>
+  <rect x="384" y="269" width="4" height="11" class="f-c6"/>
+  <text x="392" y="279" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">差分注意力</text>
+  <rect x="590" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="632" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="653" y="268" width="17" height="13" class="f-bar hl"/>
+  <rect x="674" y="268" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="268" width="17" height="13" class="f-bar"/>
+  <text x="730" y="279" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">7</text>
+  <rect x="384" y="285" width="4" height="11" class="f-c6"/>
+  <text x="392" y="295" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">字节级 + 动态分块</text>
+  <rect x="590" y="284" width="17" height="13" class="f-bar"/>
+  <rect x="611" y="284" width="17" height="13" class="f-bar hl"/>
+  <rect x="632" y="284" width="17" height="13" class="f-bar"/>
+  <rect x="653" y="284" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="674" y="284" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="284" width="17" height="13" class="f-bar"/>
+  <text x="730" y="295" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">6</text>
+  <rect x="384" y="301" width="4" height="11" class="f-c6"/>
+  <text x="392" y="311" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">连续隐空间推理</text>
+  <rect x="590" y="300" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="611" y="300" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="632" y="300" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="674" y="300" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="300" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <text x="730" y="311" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">2</text>
+  <rect x="384" y="317" width="4" height="11" class="f-c6"/>
+  <text x="392" y="327" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">基于能量的 Transformer</text>
+  <rect x="590" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="611" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="632" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="653" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <rect x="674" y="316" width="17" height="13" class="f-bar"/>
+  <rect x="695" y="316" width="17" height="13" class="f-box" style="opacity:.3"/>
+  <text x="730" y="327" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">1</text>
+  <text x="10" y="360" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">规 = 规模 · 复 = 复现 · 采 = 采用 · 署 = 部署适配 · 稳 = 训练稳定性 · 益 = 收益/成本。充分 2，部分 1，</text>
+  <text x="10" y="374" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">无 0。</text>
+</svg>

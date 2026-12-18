@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="循环模型在三遍循环中处理 KV 缓存的四种方式">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="387" y="22" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">循环层上的三遍</text>
+  <text x="236" y="58" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">每遍都缓存</text>
+  <text x="236" y="76" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Ouro、Huginn（默认）</text>
+  <rect x="250" y="42" width="86" height="30" class="f-bar hl"/>
+  <text x="293" y="62" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">写 KV</text>
+  <rect x="344" y="42" width="86" height="30" class="f-bar hl"/>
+  <text x="387" y="62" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">写 KV</text>
+  <rect x="438" y="42" width="86" height="30" class="f-bar hl"/>
+  <text x="481" y="62" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">写 KV</text>
+  <text x="542" y="62" class="f-t b" style="font-size:13px" xml:space="preserve">KV × r</text>
+  <text x="236" y="120" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">共享第一遍的 KV</text>
+  <text x="236" y="138" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">PLT、IQuest Loop、MoR 变体</text>
+  <rect x="250" y="104" width="86" height="30" class="f-bar hl"/>
+  <text x="293" y="124" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">写 KV</text>
+  <rect x="344" y="104" width="86" height="30" class="f-box"/>
+  <text x="387" y="124" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">读第 1 遍</text>
+  <rect x="438" y="104" width="86" height="30" class="f-box"/>
+  <text x="481" y="124" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">读第 1 遍</text>
+  <text x="542" y="124" class="f-t b" style="font-size:13px" xml:space="preserve">≈ 1× + 窗口</text>
+  <text x="236" y="182" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">只缓存最后一遍</text>
+  <text x="236" y="200" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">循环 CED（编码器循环）</text>
+  <rect x="250" y="166" width="86" height="30" class="f-box"/>
+  <text x="293" y="186" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">不缓存</text>
+  <rect x="344" y="166" width="86" height="30" class="f-box"/>
+  <text x="387" y="186" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">不缓存</text>
+  <rect x="438" y="166" width="86" height="30" class="f-bar hl"/>
+  <text x="481" y="186" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">写 KV</text>
+  <text x="542" y="186" class="f-t b" style="font-size:13px" xml:space="preserve">1× 全局</text>
+  <text x="236" y="244" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">复用稀疏 KV 与索引</text>
+  <text x="236" y="262" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">GLM-5.4（稀疏注意力）</text>
+  <rect x="250" y="228" width="86" height="30" class="f-bar hl"/>
+  <text x="293" y="248" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">写 KV</text>
+  <rect x="344" y="228" width="86" height="30" class="f-box"/>
+  <text x="387" y="248" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">复用 KV 与索引</text>
+  <rect x="438" y="228" width="86" height="30" class="f-box"/>
+  <text x="481" y="248" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">复用 KV 与索引</text>
+  <text x="542" y="248" class="f-t b" style="font-size:13px" xml:space="preserve">≈ 1× + 窗口</text>
+  <text x="20" y="304" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">共享式设计中，后面几遍只保留一个很短的局部窗口。IQuest 的第二遍通过学出来的门，把对第 1 遍 KV 的全局注意</text>
+  <text x="20" y="318" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">力与局部注意力混合；GLM-5.4 还省去了稀疏注意力索引器的重算，智谱称效果与每遍重算几乎相同。</text>
+</svg>

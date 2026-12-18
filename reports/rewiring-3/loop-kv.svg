@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="Four ways looped models handle the KV cache across three passes">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="387" y="22" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">three passes over the looped layers</text>
+  <text x="236" y="58" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Cache every pass</text>
+  <text x="236" y="76" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Ouro, Huginn (default)</text>
+  <rect x="250" y="42" width="86" height="30" class="f-bar hl"/>
+  <text x="293" y="62" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">writes KV</text>
+  <rect x="344" y="42" width="86" height="30" class="f-bar hl"/>
+  <text x="387" y="62" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">writes KV</text>
+  <rect x="438" y="42" width="86" height="30" class="f-bar hl"/>
+  <text x="481" y="62" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">writes KV</text>
+  <text x="542" y="62" class="f-t b" style="font-size:13px" xml:space="preserve">KV × r</text>
+  <text x="236" y="120" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Share the first pass's KV</text>
+  <text x="236" y="138" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">PLT, IQuest Loop, MoR variant</text>
+  <rect x="250" y="104" width="86" height="30" class="f-bar hl"/>
+  <text x="293" y="124" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">writes KV</text>
+  <rect x="344" y="104" width="86" height="30" class="f-box"/>
+  <text x="387" y="124" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">reads pass 1</text>
+  <rect x="438" y="104" width="86" height="30" class="f-box"/>
+  <text x="481" y="124" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">reads pass 1</text>
+  <text x="542" y="124" class="f-t b" style="font-size:13px" xml:space="preserve">≈ 1× + window</text>
+  <text x="236" y="182" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Cache the last pass</text>
+  <text x="236" y="200" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Looped CED (encoder loops)</text>
+  <rect x="250" y="166" width="86" height="30" class="f-box"/>
+  <text x="293" y="186" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">not cached</text>
+  <rect x="344" y="166" width="86" height="30" class="f-box"/>
+  <text x="387" y="186" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">not cached</text>
+  <rect x="438" y="166" width="86" height="30" class="f-bar hl"/>
+  <text x="481" y="186" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">writes KV</text>
+  <text x="542" y="186" class="f-t b" style="font-size:13px" xml:space="preserve">1× global</text>
+  <text x="236" y="244" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Reuse sparse KV and indices</text>
+  <text x="236" y="262" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">GLM-5.4 (sparse attention)</text>
+  <rect x="250" y="228" width="86" height="30" class="f-bar hl"/>
+  <text x="293" y="248" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">writes KV</text>
+  <rect x="344" y="228" width="86" height="30" class="f-box"/>
+  <text x="387" y="248" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">reuses KV, idx</text>
+  <rect x="438" y="228" width="86" height="30" class="f-box"/>
+  <text x="481" y="248" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">reuses KV, idx</text>
+  <text x="542" y="248" class="f-t b" style="font-size:13px" xml:space="preserve">≈ 1× + window</text>
+  <text x="20" y="304" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Sharing designs keep only a short local window for later passes. IQuest's second pass mixes</text>
+  <text x="20" y="318" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">global attention to pass-1 KV with local attention through a learned gate; GLM-5.4 also skips</text>
+  <text x="20" y="332" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">re-running the sparse-attention indexer, which Z.ai says performs nearly the same as recomputing</text>
+  <text x="20" y="346" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">it.</text>
+</svg>

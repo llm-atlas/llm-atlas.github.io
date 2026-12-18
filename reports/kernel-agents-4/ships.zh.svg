@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img" aria-label="谁在交付智能体写的内核：硬件、语言和进入生产的程度">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="14" y="24" class="f-t s" style="font-size:10px" xml:space="preserve">谁</text>
+  <text x="150" y="24" class="f-t s" style="font-size:10px" xml:space="preserve">系统</text>
+  <text x="360" y="24" class="f-t s" style="font-size:10px" xml:space="preserve">硬件</text>
+  <text x="520" y="24" class="f-t s" style="font-size:10px" xml:space="preserve">语言</text>
+  <text x="640" y="24" class="f-t s" style="font-size:10px" xml:space="preserve">状态（据来源）</text>
+  <rect x="8" y="36" width="744" height="30" class="f-box" style="opacity:.4;stroke:none"/>
+  <text x="14" y="55" class="f-t b" style="font-size:12px" xml:space="preserve">Meta</text>
+  <text x="150" y="55" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelEvolve</text>
+  <text x="360" y="55" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">NVIDIA、AMD、MTIA、CPU</text>
+  <text x="520" y="55" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Triton、CuTe、CUDA…</text>
+  <circle cx="646" cy="51" r="6" class="f-bar hl"/>
+  <text x="658" y="55" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">广告、排序基础设施</text>
+  <text x="14" y="85" class="f-t b" style="font-size:12px" xml:space="preserve">SGLang / RadixArk</text>
+  <text x="150" y="85" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">技能、KDA-Pilot</text>
+  <text x="360" y="85" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">B200</text>
+  <text x="520" y="85" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA、Triton、CuTe</text>
+  <circle cx="646" cy="81" r="6" class="f-bar hl"/>
+  <text x="658" y="85" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">3 个已合入 PR</text>
+  <rect x="8" y="96" width="744" height="30" class="f-box" style="opacity:.4;stroke:none"/>
+  <text x="14" y="115" class="f-t b" style="font-size:12px" xml:space="preserve">AMD</text>
+  <text x="150" y="115" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">GEAK v4、Hyperloom</text>
+  <text x="360" y="115" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">MI300X、MI355X</text>
+  <text x="520" y="115" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Triton、HIP、FlyDSL</text>
+  <circle cx="646" cy="111" r="6" class="f-c1"/>
+  <text x="658" y="115" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">服务性能提升</text>
+  <text x="14" y="145" class="f-t b" style="font-size:12px" xml:space="preserve">阿里巴巴</text>
+  <text x="150" y="145" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">RSInfer 中的 AKA</text>
+  <text x="360" y="145" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">SM100</text>
+  <text x="520" y="145" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA、Triton、TileLang</text>
+  <circle cx="646" cy="141" r="6" class="f-c1"/>
+  <text x="658" y="145" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">引擎软件包</text>
+  <rect x="8" y="156" width="744" height="30" class="f-box" style="opacity:.4;stroke:none"/>
+  <text x="14" y="175" class="f-t b" style="font-size:12px" xml:space="preserve">NVIDIA</text>
+  <text x="150" y="175" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AVO、Sol、TileGym</text>
+  <text x="360" y="175" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">B200</text>
+  <text x="520" y="175" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA、PTX、cuTile</text>
+  <circle cx="646" cy="171" r="6" class="f-bar"/>
+  <text x="658" y="175" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">注意力、视频</text>
+  <text x="14" y="205" class="f-t b" style="font-size:12px" xml:space="preserve">Cursor + NVIDIA</text>
+  <text x="150" y="205" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">规划者 + 工作者</text>
+  <text x="360" y="205" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">B200</text>
+  <text x="520" y="205" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA、CuTe DSL</text>
+  <circle cx="646" cy="201" r="6" class="f-bar"/>
+  <text x="658" y="205" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">结果仓库</text>
+  <rect x="8" y="216" width="744" height="30" class="f-box" style="opacity:.4;stroke:none"/>
+  <text x="14" y="235" class="f-t b" style="font-size:12px" xml:space="preserve">Google</text>
+  <text x="150" y="235" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">MaxKernel</text>
+  <text x="360" y="235" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TPU v5p</text>
+  <text x="520" y="235" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Pallas</text>
+  <circle cx="646" cy="231" r="6" class="f-c1"/>
+  <text x="658" y="235" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">sglang-jax 修复</text>
+  <text x="14" y="265" class="f-t b" style="font-size:12px" xml:space="preserve">AWS</text>
+  <text x="150" y="265" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Neuron agentic dev.</text>
+  <text x="360" y="265" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Trainium、Inferentia</text>
+  <text x="520" y="265" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">NKI</text>
+  <circle cx="646" cy="261" r="6" class="f-c1"/>
+  <text x="658" y="265" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">工具集</text>
+  <rect x="8" y="276" width="744" height="30" class="f-box" style="opacity:.4;stroke:none"/>
+  <text x="14" y="295" class="f-t b" style="font-size:12px" xml:space="preserve">华为</text>
+  <text x="150" y="295" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CANNBot、AKG agent</text>
+  <text x="360" y="295" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">昇腾</text>
+  <text x="520" y="295" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Ascend C、TileLang</text>
+  <circle cx="646" cy="291" r="6" class="f-c1"/>
+  <text x="658" y="295" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">工具集</text>
+  <text x="14" y="325" class="f-t b" style="font-size:12px" xml:space="preserve">Qwen 团队</text>
+  <text x="150" y="325" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Qwen3.7-Max</text>
+  <text x="360" y="325" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">平头哥 PPU</text>
+  <text x="520" y="325" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">对比 Triton 参考</text>
+  <circle cx="646" cy="321" r="6" class="f-bar"/>
+  <text x="658" y="325" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">演示，35 小时</text>
+  <rect x="14" y="348" width="12" height="12" class="f-bar hl"/>
+  <text x="32" y="358" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">已用于生产</text>
+  <rect x="116.5" y="348" width="12" height="12" class="f-c1"/>
+  <text x="134.5" y="358" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">开源，已用于引擎</text>
+  <rect x="256.5" y="348" width="12" height="12" class="f-bar"/>
+  <text x="274.5" y="358" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">研究或演示</text>
+</svg>

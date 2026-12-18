@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-label="七个循环模型中哪些层在循环，按层数同比例绘制">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="745" y="20" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">不同的层 → 每 token 的层运行次数</text>
+  <text x="158" y="57" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Huginn-3.5B</text>
+  <rect x="170" y="44" width="11.2" height="20" class="f-box"/>
+  <rect x="181.2" y="44" width="22.4" height="20" class="f-bar hl"/>
+  <rect x="203.6" y="44" width="11.2" height="20" class="f-box"/>
+  <text x="222.8" y="58" class="f-t b" style="font-size:11px" xml:space="preserve">4 × r</text>
+  <text x="745" y="58" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">8 → 4 + 4r</text>
+  <text x="158" y="95" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Ouro 1.4B</text>
+  <rect x="170" y="82" width="134.4" height="20" class="f-bar hl"/>
+  <text x="237.2" y="96" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">24 × 4</text>
+  <text x="745" y="96" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">24 → 96</text>
+  <text x="158" y="133" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Nanbeige 4.2 3B</text>
+  <rect x="170" y="120" width="123.2" height="20" class="f-bar hl"/>
+  <text x="231.6" y="134" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">22 × 2</text>
+  <text x="745" y="134" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">22 → 44</text>
+  <text x="158" y="171" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">LoopCoder-v2 7B</text>
+  <rect x="170" y="158" width="78.4" height="20" class="f-bar hl"/>
+  <text x="209.2" y="172" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">14 × 2</text>
+  <text x="745" y="172" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">14 → 28</text>
+  <text x="158" y="209" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Dory 1.0 4B</text>
+  <rect x="170" y="196" width="44.8" height="20" class="f-box"/>
+  <rect x="214.8" y="196" width="112" height="20" class="f-bar hl"/>
+  <rect x="326.8" y="196" width="44.8" height="20" class="f-box"/>
+  <text x="270.8" y="210" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">20 × 2</text>
+  <text x="745" y="210" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">36 → 56</text>
+  <text x="158" y="247" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Inkling 2 Mini</text>
+  <rect x="170" y="234" width="33.6" height="20" class="f-box"/>
+  <rect x="203.6" y="234" width="67.2" height="20" class="f-bar hl"/>
+  <rect x="270.8" y="234" width="33.6" height="20" class="f-box"/>
+  <text x="237.2" y="248" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">12 × 3</text>
+  <text x="745" y="248" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">24 → 48</text>
+  <text x="158" y="285" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">GLM-5.4</text>
+  <rect x="170" y="272" width="145.6" height="20" class="f-box"/>
+  <rect x="315.6" y="272" width="156.8" height="20" class="f-bar hl"/>
+  <rect x="472.4" y="272" width="134.4" height="20" class="f-box"/>
+  <text x="394" y="286" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">28 × 2</text>
+  <text x="745" y="286" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">78 → 106</text>
+  <rect x="170" y="306" width="12" height="12" class="f-box"/>
+  <text x="188" y="316" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">只跑一次</text>
+  <rect x="260.76" y="306" width="12" height="12" class="f-bar hl"/>
+  <text x="278.76" y="316" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">循环核心</text>
+  <text x="170" y="338" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Huginn 训练时随机改变循环次数 r。Inkling 2 Mini 是 26B 总参、3.4B 激活的 MoE；</text>
+  <text x="170" y="352" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">GLM-5.4 是 750B 级 MoE（权重尚未发布）。</text>
+</svg>

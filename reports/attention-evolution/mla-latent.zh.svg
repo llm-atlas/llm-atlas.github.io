@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="多头潜在注意力：每个 token 只缓存一个潜在向量，再按头展开">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css) -->
+  <rect x="20" y="120" width="120" height="50" class="f-q"/>
+  <text x="80" y="150" text-anchor="middle" class="f-t b">隐藏状态</text>
+  <path d="M 140 145 L 200 100" class="f-link"/>
+  <path d="M 140 145 L 200 200" class="f-link"/>
+  <rect x="200" y="72" width="170" height="52" class="f-box hl"/>
+  <text x="285" y="96" text-anchor="middle" class="f-t b">潜在向量 c_KV</text>
+  <text x="285" y="114" text-anchor="middle" class="f-t s">512 个数</text>
+  <rect x="200" y="176" width="170" height="52" class="f-box hl"/>
+  <text x="285" y="200" text-anchor="middle" class="f-t b">RoPE 键</text>
+  <text x="285" y="218" text-anchor="middle" class="f-t s">64 个数，各头共用</text>
+  <text x="200" y="60" class="f-t">每个 token、每层缓存</text>
+  <path d="M 370 98 L 440 98" class="f-link q"/>
+  <rect x="440" y="70" width="30" height="56" class="f-box"/>
+  <rect x="476" y="70" width="30" height="56" class="f-box"/>
+  <rect x="512" y="70" width="30" height="56" class="f-box"/>
+  <rect x="548" y="70" width="30" height="56" class="f-box"/>
+  <rect x="584" y="70" width="30" height="56" class="f-box"/>
+  <rect x="620" y="70" width="30" height="56" class="f-box"/>
+  <rect x="656" y="70" width="30" height="56" class="f-box"/>
+  <rect x="692" y="70" width="30" height="56" class="f-box"/>
+  <text x="440" y="60" class="f-t">展开为每个头的 K 和 V</text>
+  <text x="586" y="145" text-anchor="middle" class="f-t s">不缓存：从潜在向量重建</text>
+  <path d="M 370 202 L 740 202" class="f-link q"/>
+  <text x="740" y="194" text-anchor="end" class="f-t s">位置信息放在一个单独的小键里</text>
+  <rect x="20" y="262" width="720" height="56" class="f-box hl"/>
+  <text x="380" y="286" text-anchor="middle" class="f-t b">解码时，展开矩阵被合并进查询和输出矩阵</text>
+  <text x="380" y="306" text-anchor="middle" class="f-t s">因此所有头读取同样的 576 个缓存数，类似 MQA</text>
+</svg>

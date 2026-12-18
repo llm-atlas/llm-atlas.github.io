@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" role="img" aria-label="Triton、CuTe、TileLang 和 cuTile 周围的生态，以及基于它们构建的工具和库">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <rect x="14" y="14" width="370" height="172" class="f-box"/>
+  <text x="26" y="38" class="f-t b" xml:space="preserve">Triton</text>
+  <rect x="26" y="52" width="52" height="22" class="f-box hl"/>
+  <text x="34" y="67" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Gluon</text>
+  <rect x="84" y="52" width="37.6" height="22" class="f-box hl"/>
+  <text x="92" y="67" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TLX</text>
+  <rect x="127.6" y="52" width="122.6" height="22" class="f-box hl"/>
+  <text x="135.6" y="67" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TLE · FlagTree</text>
+  <rect x="26" y="82" width="145.6" height="22" class="f-q"/>
+  <text x="34" y="97" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Triton-distributed</text>
+  <rect x="177.6" y="82" width="44.8" height="22" class="f-q"/>
+  <text x="185.6" y="97" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Iris</text>
+  <rect x="228.4" y="82" width="59.2" height="22" class="f-q"/>
+  <text x="236.4" y="97" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Helion</text>
+  <rect x="26" y="112" width="109.6" height="22" class="f-q"/>
+  <text x="34" y="127" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Triton-Ascend</text>
+  <rect x="141.6" y="112" width="80.8" height="22" class="f-q"/>
+  <text x="149.6" y="127" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Intel XPU</text>
+  <rect x="228.4" y="112" width="73.6" height="22" class="f-q"/>
+  <text x="236.4" y="127" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Inductor</text>
+  <rect x="308" y="112" width="52" height="22" class="f-q"/>
+  <text x="316" y="127" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Liger</text>
+  <rect x="26" y="142" width="66.4" height="22" class="f-q"/>
+  <text x="34" y="157" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Unsloth</text>
+  <rect x="98.4" y="142" width="37.6" height="22" class="f-q"/>
+  <text x="106.4" y="157" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FLA</text>
+  <rect x="142" y="142" width="73.6" height="22" class="f-q"/>
+  <text x="150" y="157" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FlagGems</text>
+  <rect x="221.6" y="142" width="52" height="22" class="f-q"/>
+  <text x="229.6" y="157" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AITER</text>
+  <rect x="396" y="14" width="350" height="136" class="f-box"/>
+  <text x="408" y="38" class="f-t b" xml:space="preserve">CuTe</text>
+  <rect x="408" y="52" width="95.2" height="22" class="f-q"/>
+  <text x="416" y="67" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUTLASS C++</text>
+  <rect x="509.2" y="52" width="73.6" height="22" class="f-box hl"/>
+  <text x="517.2" y="67" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CuTe DSL</text>
+  <rect x="588.8" y="52" width="106.8" height="22" class="f-box hl"/>
+  <text x="596.8" y="67" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FlyDSL（AMD）</text>
+  <rect x="408" y="82" width="37.6" height="22" class="f-q"/>
+  <text x="416" y="97" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FA4</text>
+  <rect x="451.6" y="82" width="52" height="22" class="f-q"/>
+  <text x="459.6" y="97" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">QuACK</text>
+  <rect x="509.6" y="82" width="88" height="22" class="f-q"/>
+  <text x="517.6" y="97" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FlashInfer</text>
+  <rect x="603.6" y="82" width="88" height="22" class="f-q"/>
+  <text x="611.6" y="97" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">NVSHMEM4Py</text>
+  <rect x="408" y="112" width="124" height="22" class="f-q"/>
+  <text x="416" y="127" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Inductor NVGEMM</text>
+  <rect x="538" y="112" width="102.4" height="22" class="f-q"/>
+  <text x="546" y="127" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Megatron MoE</text>
+  <rect x="14" y="236" width="370" height="100" class="f-box"/>
+  <text x="26" y="260" class="f-t b" xml:space="preserve">TileLang</text>
+  <rect x="26" y="274" width="95.2" height="22" class="f-q"/>
+  <text x="34" y="289" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TileKernels</text>
+  <rect x="127.2" y="274" width="80.8" height="22" class="f-q"/>
+  <text x="135.2" y="289" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TileScale</text>
+  <rect x="214" y="274" width="42" height="22" class="f-box hl"/>
+  <text x="222" y="289" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">昇腾</text>
+  <rect x="262" y="274" width="42" height="22" class="f-box hl"/>
+  <text x="270" y="289" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">沐曦</text>
+  <rect x="26" y="304" width="68" height="22" class="f-box hl"/>
+  <text x="34" y="319" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">摩尔线程</text>
+  <rect x="100" y="304" width="42" height="22" class="f-box hl"/>
+  <text x="108" y="319" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">海光</text>
+  <rect x="148" y="304" width="52" height="22" class="f-q"/>
+  <text x="156" y="319" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Metal</text>
+  <rect x="206" y="304" width="37.6" height="22" class="f-q"/>
+  <text x="214" y="319" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">LSP</text>
+  <rect x="249.6" y="304" width="66.4" height="22" class="f-q"/>
+  <text x="257.6" y="319" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Puzzles</text>
+  <rect x="396" y="236" width="350" height="100" class="f-box"/>
+  <text x="408" y="260" class="f-t b" xml:space="preserve">cuTile</text>
+  <rect x="408" y="274" width="66.4" height="22" class="f-box hl"/>
+  <text x="416" y="289" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Tile IR</text>
+  <rect x="480.4" y="274" width="66.4" height="22" class="f-q"/>
+  <text x="488.4" y="289" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TileGym</text>
+  <rect x="552.8" y="274" width="91" height="22" class="f-q"/>
+  <text x="560.8" y="289" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">SIMT 互操作</text>
+  <rect x="408" y="304" width="137" height="22" class="f-q"/>
+  <text x="416" y="319" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Triton → Tile IR</text>
+  <path d="M 384 176 C 404 196, 414 214, 424 236" class="f-link" style="stroke-dasharray:5 4"/>
+  <text x="436" y="200" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Tile IR 后端</text>
+</svg>

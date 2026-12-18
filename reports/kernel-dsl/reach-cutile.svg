@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 364" role="img" aria-label="cuTile and Triton both compile to CUDA Tile IR, which the NVIDIA driver compiles for each GPU; thread code still goes through PTX">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <rect x="4" y="150" width="120" height="54" class="f-box hl"/>
+  <text x="64" y="174" text-anchor="middle" class="f-t b" xml:space="preserve">CUDA Tile IR</text>
+  <text x="64" y="190" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">tile instruction set</text>
+  <path d="M 126 177 C 160 177, 160 34.5, 196 34.5" class="f-link"/>
+  <rect x="198" y="15.5" width="278" height="38" class="f-box"/>
+  <text x="210" y="32.5" class="f-t b" xml:space="preserve">cuTile</text>
+  <text x="210" y="47.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Python, NVIDIA</text>
+  <path d="M 126 177 C 160 177, 160 87.5, 196 87.5" class="f-link q"/>
+  <rect x="198" y="68.5" width="278" height="38" class="f-q"/>
+  <text x="210" y="85.5" class="f-t b" xml:space="preserve">Triton</text>
+  <text x="210" y="100.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Tile IR backend</text>
+  <path d="M 126 177 C 160 177, 160 140.5, 196 140.5" class="f-link"/>
+  <rect x="198" y="121.5" width="278" height="38" class="f-box"/>
+  <text x="210" y="138.5" class="f-t b" xml:space="preserve">SIMT calls</text>
+  <text x="210" y="153.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">thread code inside</text>
+  <path d="M 126 177 C 160 177, 160 193.5, 196 193.5" class="f-link"/>
+  <rect x="198" y="174.5" width="278" height="38" class="f-box"/>
+  <text x="210" y="191.5" class="f-t b" xml:space="preserve">Ampere, Ada</text>
+  <text x="210" y="206.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">supported</text>
+  <path d="M 126 177 C 160 177, 160 246.5, 196 246.5" class="f-link"/>
+  <rect x="198" y="227.5" width="278" height="38" class="f-box"/>
+  <text x="210" y="244.5" class="f-t b" xml:space="preserve">Blackwell</text>
+  <text x="210" y="259.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">first target</text>
+  <path d="M 126 177 C 160 177, 160 299.5, 196 299.5" class="f-link q"/>
+  <rect x="198" y="280.5" width="278" height="38" class="f-q"/>
+  <text x="210" y="297.5" class="f-t b" xml:space="preserve">Hopper</text>
+  <text x="210" y="312.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">not in a June 2026 study</text>
+  <path d="M 4 336 L 24 336" class="f-link"/>
+  <text x="30" y="340" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">supported</text>
+  <path d="M 4 354 L 24 354" class="f-link q"/>
+  <text x="30" y="358" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">incubator or missing</text>
+</svg>

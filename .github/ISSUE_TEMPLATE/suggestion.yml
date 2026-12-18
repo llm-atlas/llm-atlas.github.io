@@ -1,0 +1,50 @@
+name: Suggest something / 提建议
+description: A model, family, idea, report topic, data source or site feature you would like to see. 希望添加的模型、思路、报告主题、数据或功能。
+title: "[Suggestion] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. English or Chinese is fine.
+        感谢建议，中英文均可。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind? / 类型
+      options:
+        - A model or family to add / 添加模型或系列
+        - An idea or technique / 思路或技术
+        - A report topic / 报告主题
+        - A correction or better source / 更正或更好的来源
+        - A site feature / 网站功能
+        - Something else / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Your suggestion / 你的建议
+      description: What, and why it would help. For a model, the Hugging Face link. 内容与理由；模型请附 Hugging Face 链接。
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources (optional) / 来源（可选）
+      description: Papers, model cards, blog posts or code. 论文、模型卡、博客或代码。
+  - type: input
+    id: page
+    attributes:
+      label: Page / 页面
+      description: Filled in when you use the Feedback link on the site. 从网站的反馈链接进入时自动填写。
+      placeholder: https://llm-atlas.github.io/...
+  - type: input
+    id: where
+    attributes:
+      label: Where on the site / 位置
+  - type: input
+    id: lang
+    attributes:
+      label: Site language / 网站语言
+      placeholder: en / zh

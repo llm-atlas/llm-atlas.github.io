@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Taxonomy of kernel agents: six types with example systems">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="300" y="14" width="160" height="40" class="f-box hl"/>
+  <text x="380" y="39" text-anchor="middle" class="f-t b" xml:space="preserve">Kernel agents</text>
+  <path d="M 380 54 L 380 74 L 68.0 74 L 68.0 92" class="f-link q"/>
+  <rect x="10" y="92" width="116" height="52" class="f-box"/>
+  <text x="68" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">Single pass</text>
+  <text x="68" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">5 entries</text>
+  <text x="16" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">one prompt,</text>
+  <text x="16" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">one kernel</text>
+  <text x="16" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelLLM-style</text>
+  <text x="16" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">VSCuda (2023)</text>
+  <text x="16" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">QiMeng-Attention</text>
+  <path d="M 380 54 L 380 74 L 194.0 74 L 194.0 92" class="f-link q"/>
+  <rect x="136" y="92" width="116" height="52" class="f-box hl"/>
+  <text x="194" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">Agentic workflow</text>
+  <text x="194" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">74</text>
+  <text x="142" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">generate, test,</text>
+  <text x="142" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">profile, revise</text>
+  <text x="142" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Astra</text>
+  <text x="142" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">STARK, CudaForge</text>
+  <text x="142" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">PyTorch KernelAgent</text>
+  <text x="142" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">GEAK, CAKE</text>
+  <path d="M 380 54 L 380 74 L 320.0 74 L 320.0 92" class="f-link q"/>
+  <rect x="262" y="92" width="116" height="52" class="f-box"/>
+  <text x="320" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">Search / evolution</text>
+  <text x="320" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">35</text>
+  <text x="268" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">many candidates,</text>
+  <text x="268" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">keep the best</text>
+  <text x="268" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AVO (NVIDIA)</text>
+  <text x="268" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">EvoEngineer</text>
+  <text x="268" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">K-Search, KernelBand</text>
+  <text x="268" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CompoundingKernel</text>
+  <path d="M 380 54 L 380 74 L 446.0 74 L 446.0 92" class="f-link q"/>
+  <rect x="388" y="92" width="116" height="52" class="f-box hl"/>
+  <text x="446" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">Trained model</text>
+  <text x="446" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">50</text>
+  <text x="394" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">SFT + RL on</text>
+  <text x="394" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">kernel rewards</text>
+  <text x="394" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Kevin, CUDA-L1/L2</text>
+  <text x="394" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AutoTriton, TritonRL</text>
+  <text x="394" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA Agent</text>
+  <text x="394" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Dr. Kernel</text>
+  <path d="M 380 54 L 380 74 L 572.0 74 L 572.0 92" class="f-link q"/>
+  <rect x="514" y="92" width="116" height="52" class="f-box"/>
+  <text x="572" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">Industry system</text>
+  <text x="572" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">28</text>
+  <text x="520" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">open or in-house</text>
+  <text x="520" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">toolkits</text>
+  <text x="520" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelEvolve (Meta)</text>
+  <text x="520" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Cursor + NVIDIA</text>
+  <text x="520" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CANNBot, Neuron</text>
+  <text x="520" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KDA-Pilot</text>
+  <path d="M 380 54 L 380 74 L 698.0 74 L 698.0 92" class="f-link q"/>
+  <rect x="640" y="92" width="116" height="52" class="f-box"/>
+  <text x="698" y="115" text-anchor="middle" class="f-t b" xml:space="preserve">General agent</text>
+  <text x="698" y="131" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">43</text>
+  <text x="646" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">kernels are one</text>
+  <text x="646" y="185" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">task of many</text>
+  <text x="646" y="202" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AlphaEvolve-style</text>
+  <text x="646" y="219" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">MLEvolver</text>
+  <text x="646" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">autoresearch</text>
+  <text x="646" y="253" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">harnesses</text>
+  <text x="10" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Counts: awesome-kernel-agent, cutoff 2026-11-27 (its 'kernel agents' section plus general systems).</text>
+</svg>

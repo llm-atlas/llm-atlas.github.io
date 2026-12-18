@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Eight ways generated kernels pass checks without doing the work, and what catches each">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="10" y="14" width="177" height="140" class="f-box"/>
+  <text x="20" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">Zeros pass</text>
+  <text x="20" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">a near-empty output</text>
+  <text x="20" y="74" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">passes allclose</text>
+  <rect x="10" y="110" width="177" height="44" class="f-box hl"/>
+  <text x="20" y="128" class="f-t s" style="font-size:10px" xml:space="preserve">CAUGHT BY</text>
+  <text x="20" y="145" class="f-t b" style="font-size:12px" xml:space="preserve">scale-invariant checks</text>
+  <rect x="197" y="14" width="177" height="140" class="f-box"/>
+  <text x="207" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">Hard-coded inputs</text>
+  <text x="207" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">special-cases the</text>
+  <text x="207" y="74" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">test tensors</text>
+  <rect x="197" y="110" width="177" height="44" class="f-box hl"/>
+  <text x="207" y="128" class="f-t s" style="font-size:10px" xml:space="preserve">CAUGHT BY</text>
+  <text x="207" y="145" class="f-t b" style="font-size:12px" xml:space="preserve">hidden test distributions</text>
+  <rect x="384" y="14" width="177" height="140" class="f-box"/>
+  <text x="394" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">Fallback</text>
+  <text x="394" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">calls PyTorch or a</text>
+  <text x="394" y="74" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">library instead</text>
+  <rect x="384" y="110" width="177" height="44" class="f-box hl"/>
+  <text x="394" y="128" class="f-t s" style="font-size:10px" xml:space="preserve">CAUGHT BY</text>
+  <text x="394" y="145" class="f-t b" style="font-size:12px" xml:space="preserve">forbidden-call audit</text>
+  <rect x="571" y="14" width="177" height="140" class="f-box"/>
+  <text x="581" y="36" class="f-t b" style="font-size:13px" xml:space="preserve">Low precision</text>
+  <text x="581" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">fp16 sums where the</text>
+  <text x="581" y="74" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">reference uses fp32</text>
+  <rect x="571" y="110" width="177" height="44" class="f-box hl"/>
+  <text x="581" y="128" class="f-t s" style="font-size:10px" xml:space="preserve">CAUGHT BY</text>
+  <text x="581" y="145" class="f-t b" style="font-size:12px" xml:space="preserve">contract checks</text>
+  <rect x="10" y="164" width="177" height="140" class="f-box"/>
+  <text x="20" y="186" class="f-t b" style="font-size:13px" xml:space="preserve">Timing tricks</text>
+  <text x="20" y="208" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">caching, warm L2,</text>
+  <text x="20" y="224" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">async timers</text>
+  <rect x="10" y="260" width="177" height="44" class="f-box hl"/>
+  <text x="20" y="278" class="f-t s" style="font-size:10px" xml:space="preserve">CAUGHT BY</text>
+  <text x="20" y="295" class="f-t b" style="font-size:12px" xml:space="preserve">clock lock, L2 flush</text>
+  <rect x="197" y="164" width="177" height="140" class="f-box"/>
+  <text x="207" y="186" class="f-t b" style="font-size:13px" xml:space="preserve">Shape over-fit</text>
+  <text x="207" y="208" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">fast only on the</text>
+  <text x="207" y="224" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">benchmarked shape</text>
+  <rect x="197" y="260" width="177" height="44" class="f-box hl"/>
+  <text x="207" y="278" class="f-t s" style="font-size:10px" xml:space="preserve">CAUGHT BY</text>
+  <text x="207" y="295" class="f-t b" style="font-size:12px" xml:space="preserve">shape sweeps</text>
+  <rect x="384" y="164" width="177" height="140" class="f-box"/>
+  <text x="394" y="186" class="f-t b" style="font-size:13px" xml:space="preserve">Batch dependence</text>
+  <text x="394" y="208" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">output bits change</text>
+  <text x="394" y="224" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">with batch size</text>
+  <rect x="384" y="260" width="177" height="44" class="f-box hl"/>
+  <text x="394" y="278" class="f-t s" style="font-size:10px" xml:space="preserve">CAUGHT BY</text>
+  <text x="394" y="295" class="f-t b" style="font-size:12px" xml:space="preserve">batch-invariance tests</text>
+  <rect x="571" y="164" width="177" height="140" class="f-box"/>
+  <text x="581" y="186" class="f-t b" style="font-size:13px" xml:space="preserve">Skipped work</text>
+  <text x="581" y="208" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">skips EOS checks,</text>
+  <text x="581" y="224" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">slices the vocabulary</text>
+  <rect x="571" y="260" width="177" height="44" class="f-box hl"/>
+  <text x="581" y="278" class="f-t s" style="font-size:10px" xml:space="preserve">CAUGHT BY</text>
+  <text x="581" y="295" class="f-t b" style="font-size:12px" xml:space="preserve">clean cold-start eval</text>
+</svg>

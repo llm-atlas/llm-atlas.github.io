@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="One Muon step: gradient, momentum, Newton–Schulz orthogonalisation, scaled update; embeddings, head and norms stay on AdamW">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <rect x="10" y="40" width="130" height="46" class="f-box"/>
+  <text x="75" y="60" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">gradient</text>
+  <text x="75" y="76" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">of one matrix</text>
+  <path d="M 142.0 63.0 L 158.0 63.0 M 151.7 66.0 L 158.0 63.0 L 151.7 60.0" class="f-link"/>
+  <rect x="160" y="40" width="140" height="46" class="f-box"/>
+  <text x="230" y="60" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">momentum</text>
+  <text x="230" y="76" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">running average</text>
+  <path d="M 302.0 63.0 L 318.0 63.0 M 311.7 66.0 L 318.0 63.0 L 311.7 60.0" class="f-link"/>
+  <rect x="320" y="40" width="200" height="46" class="f-box hl"/>
+  <text x="420" y="60" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">orthogonalise</text>
+  <text x="420" y="76" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">~5 Newton–Schulz steps</text>
+  <path d="M 522.0 63.0 L 538.0 63.0 M 531.7 66.0 L 538.0 63.0 L 531.7 60.0" class="f-link"/>
+  <rect x="540" y="40" width="210" height="46" class="f-box"/>
+  <text x="645" y="60" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">update</text>
+  <text x="645" y="76" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">scaled like AdamW</text>
+  <text x="460" y="114" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">singular values</text>
+  <text x="390" y="150" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">before</text>
+  <rect x="400" y="122" width="14" height="48" class="f-bar"/>
+  <rect x="420" y="143.6" width="14" height="26.4" class="f-bar"/>
+  <rect x="440" y="155.6" width="14" height="14.4" class="f-bar"/>
+  <rect x="460" y="164.24" width="14" height="5.76" class="f-bar"/>
+  <rect x="480" y="167.6" width="14" height="2.4" class="f-bar"/>
+  <rect x="500" y="169.04" width="14" height="0.96" class="f-bar"/>
+  <text x="390" y="220" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">after</text>
+  <rect x="400" y="186" width="14" height="48" class="f-bar hl"/>
+  <rect x="420" y="186" width="14" height="48" class="f-bar hl"/>
+  <rect x="440" y="186" width="14" height="48" class="f-bar hl"/>
+  <rect x="460" y="186" width="14" height="48" class="f-bar hl"/>
+  <rect x="480" y="186" width="14" height="48" class="f-bar hl"/>
+  <rect x="500" y="186" width="14" height="48" class="f-bar hl"/>
+  <text x="460" y="254" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">every direction moves by</text>
+  <text x="460" y="268" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">the same amount</text>
+  <rect x="10" y="130" width="280" height="54" class="f-box"/>
+  <text x="150" y="154" text-anchor="middle" class="f-t b" style="font-size:13px" xml:space="preserve">AdamW</text>
+  <text x="150" y="170" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">embeddings, head, norms, biases</text>
+  <text x="10" y="206" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Muon is only for 2-D weight matrices</text>
+  <text x="10" y="220" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">inside the network; the rest stays on</text>
+  <text x="10" y="234" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">AdamW.</text>
+  <text x="560" y="140" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">AdamW's update is</text>
+  <text x="560" y="154" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">dominated by a few</text>
+  <text x="560" y="168" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">directions. Muon</text>
+  <text x="560" y="182" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">equalises them, so rare</text>
+  <text x="560" y="196" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">directions learn too.</text>
+</svg>

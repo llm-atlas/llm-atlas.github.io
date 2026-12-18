@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="Prefill work as tokens times layers: a standard stack against DeepSeek's causal encoder-decoder">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="220" y="20" text-anchor="middle" class="f-t b" xml:space="preserve">Standard: all layers, all tokens</text>
+  <rect x="70" y="30" width="300" height="200" class="f-bar"/>
+  <text x="62" y="40" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">layer 40</text>
+  <text x="62" y="230" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">layer 1</text>
+  <text x="220" y="248" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">prompt tokens →</text>
+  <text x="580" y="20" text-anchor="middle" class="f-t b" xml:space="preserve">CED: half the layers on all tokens</text>
+  <rect x="430" y="130" width="300" height="100" class="f-bar hl"/>
+  <rect x="430" y="30" width="300" height="100" class="f-box" style="opacity:.4"/>
+  <rect x="706" y="30" width="24" height="100" class="f-bar hl"/>
+  <text x="580" y="184" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">encoder (layers 1–20)</text>
+  <text x="570" y="84" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">decoder: skipped</text>
+  <text x="700" y="84" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">window</text>
+  <text x="580" y="248" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">prompt tokens →</text>
+  <text x="10" y="276" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Schematic, to scale in layers only. The report gives O(NL) → O(NL/2 + n_win·L/2) ≈ O(NL/2): about</text>
+  <text x="10" y="290" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">half the prefill computation when the prompt is much longer than the window.</text>
+</svg>

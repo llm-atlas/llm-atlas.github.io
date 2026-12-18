@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="各语言能覆盖的硬件：Triton 最广，TileLang 在昇腾和国产加速器上强，CuTe DSL 和 cuTile 只支持 NVIDIA，FlyDSL 只支持 AMD">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <text x="192" y="30" text-anchor="middle" class="f-t b" xml:space="preserve">NVIDIA</text>
+  <text x="192" y="48" text-anchor="middle" class="f-t s" xml:space="preserve"></text>
+  <text x="276" y="30" text-anchor="middle" class="f-t b" xml:space="preserve">AMD</text>
+  <text x="276" y="48" text-anchor="middle" class="f-t s" xml:space="preserve"></text>
+  <text x="360" y="30" text-anchor="middle" class="f-t b" xml:space="preserve">Intel</text>
+  <text x="360" y="48" text-anchor="middle" class="f-t s" xml:space="preserve">GPU</text>
+  <text x="444" y="30" text-anchor="middle" class="f-t b" xml:space="preserve">昇腾</text>
+  <text x="444" y="48" text-anchor="middle" class="f-t s" xml:space="preserve"></text>
+  <text x="528" y="30" text-anchor="middle" class="f-t b" xml:space="preserve">其他</text>
+  <text x="528" y="48" text-anchor="middle" class="f-t s" xml:space="preserve">国产芯片</text>
+  <text x="612" y="30" text-anchor="middle" class="f-t b" xml:space="preserve">Apple</text>
+  <text x="612" y="48" text-anchor="middle" class="f-t s" xml:space="preserve"></text>
+  <text x="696" y="30" text-anchor="middle" class="f-t b" xml:space="preserve">CPU</text>
+  <text x="696" y="48" text-anchor="middle" class="f-t s" xml:space="preserve"></text>
+  <text x="136" y="94" text-anchor="end" class="f-t b" xml:space="preserve">Triton</text>
+  <path d="M 20 110 L 738 110" class="f-link q" style="opacity:.25"/>
+  <circle cx="192" cy="90" r="9" class="f-bar hl"/>
+  <circle cx="276" cy="90" r="9" class="f-bar hl"/>
+  <circle cx="360" cy="90" r="9" class="f-bar hl"/>
+  <circle cx="444" cy="90" r="9" class="f-bar hl"/>
+  <circle cx="528" cy="90" r="9" class="f-box hl"/>
+  <text x="612" y="94" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <circle cx="696" cy="90" r="9" class="f-box hl"/>
+  <text x="136" y="134" text-anchor="end" class="f-t b" xml:space="preserve">TileLang</text>
+  <path d="M 20 150 L 738 150" class="f-link q" style="opacity:.25"/>
+  <circle cx="192" cy="130" r="9" class="f-bar hl"/>
+  <circle cx="276" cy="130" r="9" class="f-bar hl"/>
+  <text x="360" y="134" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <circle cx="444" cy="130" r="9" class="f-bar hl"/>
+  <circle cx="528" cy="130" r="9" class="f-box hl"/>
+  <circle cx="612" cy="130" r="9" class="f-box hl"/>
+  <text x="696" y="134" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="136" y="174" text-anchor="end" class="f-t b" xml:space="preserve">CuTe DSL</text>
+  <path d="M 20 190 L 738 190" class="f-link q" style="opacity:.25"/>
+  <circle cx="192" cy="170" r="9" class="f-bar hl"/>
+  <text x="276" y="174" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="360" y="174" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="444" y="174" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="528" y="174" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="612" y="174" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="696" y="174" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="136" y="214" text-anchor="end" class="f-t b" xml:space="preserve">FlyDSL</text>
+  <path d="M 20 230 L 738 230" class="f-link q" style="opacity:.25"/>
+  <text x="192" y="214" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <circle cx="276" cy="210" r="9" class="f-bar hl"/>
+  <text x="360" y="214" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="444" y="214" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="528" y="214" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="612" y="214" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="696" y="214" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="136" y="254" text-anchor="end" class="f-t b" xml:space="preserve">cuTile</text>
+  <path d="M 20 270 L 738 270" class="f-link q" style="opacity:.25"/>
+  <circle cx="192" cy="250" r="9" class="f-bar hl"/>
+  <text x="276" y="254" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="360" y="254" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="444" y="254" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="528" y="254" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="612" y="254" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <text x="696" y="254" text-anchor="middle" class="f-t s" xml:space="preserve">·</text>
+  <circle cx="158" cy="296" r="7" class="f-bar hl"/>
+  <text x="172" y="300" class="f-t s" xml:space="preserve">官方、厂商或生产使用</text>
+  <circle cx="458" cy="296" r="7" class="f-box hl"/>
+  <text x="472" y="300" class="f-t s" xml:space="preserve">分叉、发行版或实验性</text>
+</svg>

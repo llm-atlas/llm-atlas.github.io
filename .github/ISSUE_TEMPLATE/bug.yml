@@ -1,0 +1,43 @@
+name: Report a problem / 报告问题
+description: Something on LLM Atlas is wrong or broken (a number, a diagram, a page, a translation). 网站上的内容有误或无法使用。
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve LLM Atlas. English or Chinese is fine.
+        感谢反馈，中英文均可。
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong? / 哪里有问题？
+      description: What you saw, and what you expected instead. A source link helps for wrong numbers. 看到了什么、应该是什么；数字有误时请附来源。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it (optional) / 如何复现（可选）
+      description: Clicks or settings that lead to it, and a screenshot if you can. 触发步骤，可附截图。
+  - type: input
+    id: page
+    attributes:
+      label: Page / 页面
+      description: Filled in when you use the Feedback link on the site. 从网站的反馈链接进入时自动填写。
+      placeholder: https://llm-atlas.github.io/...
+  - type: input
+    id: where
+    attributes:
+      label: Where on the site / 位置
+      description: Page, report or slide. 页面、报告或幻灯片。
+  - type: input
+    id: lang
+    attributes:
+      label: Site language / 网站语言
+      placeholder: en / zh
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device (optional) / 浏览器与设备（可选）
+      placeholder: e.g. Chrome 131 on macOS, Safari on iPhone

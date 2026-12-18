@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="2024 至 2026 年的跨层 KV 共享：论文、训练后方法与已发布模型">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 189.1 24 L 189.1 280" class="f-link q" style="opacity:.3"/>
+  <text x="193.091" y="20" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2025</text>
+  <path d="M 414.5 24 L 414.5 280" class="f-link q" style="opacity:.3"/>
+  <text x="418.545" y="20" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2026</text>
+  <rect x="38.7879" y="40" width="31.2" height="20" class="f-box"/>
+  <text x="44.7879" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">CLA</text>
+  <rect x="38.7879" y="80" width="37.6" height="20" class="f-box"/>
+  <text x="44.7879" y="94" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">LCKV</text>
+  <rect x="38.7879" y="120" width="37.6" height="20" class="f-box"/>
+  <text x="44.7879" y="134" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">YOCO</text>
+  <rect x="57.5758" y="160" width="37.6" height="20" class="f-box"/>
+  <text x="63.5758" y="174" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">MLKV</text>
+  <rect x="57.5758" y="200" width="88.8" height="20" class="f-bar hl"/>
+  <text x="63.5758" y="214" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Character.AI</text>
+  <rect x="76.3636" y="40" width="69.6" height="20" class="f-box"/>
+  <text x="82.3636" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">GoldFinch</text>
+  <rect x="113.939" y="80" width="88.8" height="20" class="f-box"/>
+  <text x="119.939" y="94" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">MixAttention</text>
+  <rect x="132.727" y="160" width="56.8" height="20" class="f-bar"/>
+  <text x="138.727" y="174" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">SwiftKV</text>
+  <rect x="38.7879" y="240" width="69.6" height="20" class="f-bar"/>
+  <text x="44.7879" y="254" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">MiniCache</text>
+  <rect x="151.515" y="120" width="44" height="20" class="f-bar hl"/>
+  <text x="157.515" y="134" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Hymba</text>
+  <rect x="226.667" y="240" width="31.2" height="20" class="f-bar"/>
+  <text x="232.667" y="254" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">xKV</text>
+  <rect x="283.03" y="40" width="63.2" height="20" class="f-bar hl"/>
+  <text x="289.03" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Gemma 3n</text>
+  <rect x="283.03" y="200" width="74.08" height="20" class="f-bar hl"/>
+  <text x="289.03" y="214" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Apple 端侧</text>
+  <rect x="301.818" y="80" width="114.4" height="20" class="f-bar hl"/>
+  <text x="307.818" y="94" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Phi-4-mini-flash</text>
+  <rect x="395.758" y="160" width="69.6" height="20" class="f-bar hl"/>
+  <text x="401.758" y="174" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">T5Gemma 2</text>
+  <rect x="433.333" y="120" width="63.2" height="20" class="f-box"/>
+  <text x="439.333" y="134" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">HySparse</text>
+  <rect x="470.909" y="40" width="56.8" height="20" class="f-bar hl"/>
+  <text x="476.909" y="54" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Gemma 4</text>
+  <rect x="470.909" y="200" width="101.6" height="20" class="f-box"/>
+  <text x="476.909" y="214" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Universal YOCO</text>
+  <rect x="564.848" y="80" width="88.8" height="20" class="f-bar hl"/>
+  <text x="570.848" y="94" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">DeepSeek CED</text>
+  <rect x="602.424" y="160" width="61.28" height="20" class="f-box"/>
+  <text x="608.424" y="174" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">循环 CED</text>
+  <rect x="602.424" y="240" width="50.4" height="20" class="f-bar"/>
+  <text x="608.424" y="254" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">KVPath</text>
+  <rect x="621.212" y="120" width="63.2" height="20" class="f-box"/>
+  <text x="627.212" y="134" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">CED-Loop</text>
+  <rect x="602.424" y="200" width="108" height="20" class="f-bar hl"/>
+  <text x="608.424" y="214" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:11px;font-weight:500" xml:space="preserve">Mistral Large 4</text>
+  <rect x="20" y="288" width="12" height="12" class="f-box"/>
+  <text x="38" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">论文（从头训练）</text>
+  <rect x="165.52" y="288" width="12" height="12" class="f-bar"/>
+  <text x="183.52" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">训练后 / 免训练</text>
+  <rect x="305.86" y="288" width="12" height="12" class="f-bar hl"/>
+  <text x="323.86" y="298" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">已落地或发布的模型</text>
+</svg>

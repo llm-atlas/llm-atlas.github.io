@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" role="img" aria-label="同一个 4×8 形状的两种 CuTe 布局：列优先（步长 1 和 4）和行优先（步长 8 和 1）；坐标 (2, 3) 分别映射到 14 和 19">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <text x="4" y="20" class="f-t b" xml:space="preserve">列优先</text>
+  <text x="476" y="20" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:13px" xml:space="preserve">(4, 8) : (1, 4)</text>
+  <rect x="4" y="30" width="26" height="26" class="f-q"/>
+  <text x="17" y="48" text-anchor="middle" class="f-t s" xml:space="preserve">0</text>
+  <rect x="32" y="30" width="26" height="26" class="f-q"/>
+  <text x="45" y="48" text-anchor="middle" class="f-t s" xml:space="preserve">4</text>
+  <rect x="60" y="30" width="26" height="26" class="f-q"/>
+  <text x="73" y="48" text-anchor="middle" class="f-t s" xml:space="preserve">8</text>
+  <rect x="88" y="30" width="26" height="26" class="f-q"/>
+  <text x="101" y="48" text-anchor="middle" class="f-t s" xml:space="preserve">12</text>
+  <rect x="116" y="30" width="26" height="26" class="f-q"/>
+  <text x="129" y="48" text-anchor="middle" class="f-t s" xml:space="preserve">16</text>
+  <rect x="144" y="30" width="26" height="26" class="f-q"/>
+  <text x="157" y="48" text-anchor="middle" class="f-t s" xml:space="preserve">20</text>
+  <rect x="172" y="30" width="26" height="26" class="f-q"/>
+  <text x="185" y="48" text-anchor="middle" class="f-t s" xml:space="preserve">24</text>
+  <rect x="200" y="30" width="26" height="26" class="f-q"/>
+  <text x="213" y="48" text-anchor="middle" class="f-t s" xml:space="preserve">28</text>
+  <rect x="4" y="58" width="26" height="26" class="f-q"/>
+  <text x="17" y="76" text-anchor="middle" class="f-t s" xml:space="preserve">1</text>
+  <rect x="32" y="58" width="26" height="26" class="f-q"/>
+  <text x="45" y="76" text-anchor="middle" class="f-t s" xml:space="preserve">5</text>
+  <rect x="60" y="58" width="26" height="26" class="f-q"/>
+  <text x="73" y="76" text-anchor="middle" class="f-t s" xml:space="preserve">9</text>
+  <rect x="88" y="58" width="26" height="26" class="f-q"/>
+  <text x="101" y="76" text-anchor="middle" class="f-t s" xml:space="preserve">13</text>
+  <rect x="116" y="58" width="26" height="26" class="f-q"/>
+  <text x="129" y="76" text-anchor="middle" class="f-t s" xml:space="preserve">17</text>
+  <rect x="144" y="58" width="26" height="26" class="f-q"/>
+  <text x="157" y="76" text-anchor="middle" class="f-t s" xml:space="preserve">21</text>
+  <rect x="172" y="58" width="26" height="26" class="f-q"/>
+  <text x="185" y="76" text-anchor="middle" class="f-t s" xml:space="preserve">25</text>
+  <rect x="200" y="58" width="26" height="26" class="f-q"/>
+  <text x="213" y="76" text-anchor="middle" class="f-t s" xml:space="preserve">29</text>
+  <rect x="4" y="86" width="26" height="26" class="f-q"/>
+  <text x="17" y="104" text-anchor="middle" class="f-t s" xml:space="preserve">2</text>
+  <rect x="32" y="86" width="26" height="26" class="f-q"/>
+  <text x="45" y="104" text-anchor="middle" class="f-t s" xml:space="preserve">6</text>
+  <rect x="60" y="86" width="26" height="26" class="f-q"/>
+  <text x="73" y="104" text-anchor="middle" class="f-t s" xml:space="preserve">10</text>
+  <rect x="88" y="86" width="26" height="26" class="f-box hl"/>
+  <text x="101" y="104" text-anchor="middle" class="f-t b" xml:space="preserve">14</text>
+  <rect x="116" y="86" width="26" height="26" class="f-q"/>
+  <text x="129" y="104" text-anchor="middle" class="f-t s" xml:space="preserve">18</text>
+  <rect x="144" y="86" width="26" height="26" class="f-q"/>
+  <text x="157" y="104" text-anchor="middle" class="f-t s" xml:space="preserve">22</text>
+  <rect x="172" y="86" width="26" height="26" class="f-q"/>
+  <text x="185" y="104" text-anchor="middle" class="f-t s" xml:space="preserve">26</text>
+  <rect x="200" y="86" width="26" height="26" class="f-q"/>
+  <text x="213" y="104" text-anchor="middle" class="f-t s" xml:space="preserve">30</text>
+  <rect x="4" y="114" width="26" height="26" class="f-q"/>
+  <text x="17" y="132" text-anchor="middle" class="f-t s" xml:space="preserve">3</text>
+  <rect x="32" y="114" width="26" height="26" class="f-q"/>
+  <text x="45" y="132" text-anchor="middle" class="f-t s" xml:space="preserve">7</text>
+  <rect x="60" y="114" width="26" height="26" class="f-q"/>
+  <text x="73" y="132" text-anchor="middle" class="f-t s" xml:space="preserve">11</text>
+  <rect x="88" y="114" width="26" height="26" class="f-q"/>
+  <text x="101" y="132" text-anchor="middle" class="f-t s" xml:space="preserve">15</text>
+  <rect x="116" y="114" width="26" height="26" class="f-q"/>
+  <text x="129" y="132" text-anchor="middle" class="f-t s" xml:space="preserve">19</text>
+  <rect x="144" y="114" width="26" height="26" class="f-q"/>
+  <text x="157" y="132" text-anchor="middle" class="f-t s" xml:space="preserve">23</text>
+  <rect x="172" y="114" width="26" height="26" class="f-q"/>
+  <text x="185" y="132" text-anchor="middle" class="f-t s" xml:space="preserve">27</text>
+  <rect x="200" y="114" width="26" height="26" class="f-q"/>
+  <text x="213" y="132" text-anchor="middle" class="f-t s" xml:space="preserve">31</text>
+  <text x="240" y="70" class="f-t" style="text-transform:none;letter-spacing:0;font-size:13px" xml:space="preserve">offset = 1·i + 4·j</text>
+  <text x="240" y="100" class="f-t b" xml:space="preserve">(2, 3) → 14</text>
+  <text x="4" y="210" class="f-t b" xml:space="preserve">行优先</text>
+  <text x="476" y="210" text-anchor="end" class="f-t" style="text-transform:none;letter-spacing:0;font-size:13px" xml:space="preserve">(4, 8) : (8, 1)</text>
+  <rect x="4" y="220" width="26" height="26" class="f-q"/>
+  <text x="17" y="238" text-anchor="middle" class="f-t s" xml:space="preserve">0</text>
+  <rect x="32" y="220" width="26" height="26" class="f-q"/>
+  <text x="45" y="238" text-anchor="middle" class="f-t s" xml:space="preserve">1</text>
+  <rect x="60" y="220" width="26" height="26" class="f-q"/>
+  <text x="73" y="238" text-anchor="middle" class="f-t s" xml:space="preserve">2</text>
+  <rect x="88" y="220" width="26" height="26" class="f-q"/>
+  <text x="101" y="238" text-anchor="middle" class="f-t s" xml:space="preserve">3</text>
+  <rect x="116" y="220" width="26" height="26" class="f-q"/>
+  <text x="129" y="238" text-anchor="middle" class="f-t s" xml:space="preserve">4</text>
+  <rect x="144" y="220" width="26" height="26" class="f-q"/>
+  <text x="157" y="238" text-anchor="middle" class="f-t s" xml:space="preserve">5</text>
+  <rect x="172" y="220" width="26" height="26" class="f-q"/>
+  <text x="185" y="238" text-anchor="middle" class="f-t s" xml:space="preserve">6</text>
+  <rect x="200" y="220" width="26" height="26" class="f-q"/>
+  <text x="213" y="238" text-anchor="middle" class="f-t s" xml:space="preserve">7</text>
+  <rect x="4" y="248" width="26" height="26" class="f-q"/>
+  <text x="17" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">8</text>
+  <rect x="32" y="248" width="26" height="26" class="f-q"/>
+  <text x="45" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">9</text>
+  <rect x="60" y="248" width="26" height="26" class="f-q"/>
+  <text x="73" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">10</text>
+  <rect x="88" y="248" width="26" height="26" class="f-q"/>
+  <text x="101" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">11</text>
+  <rect x="116" y="248" width="26" height="26" class="f-q"/>
+  <text x="129" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">12</text>
+  <rect x="144" y="248" width="26" height="26" class="f-q"/>
+  <text x="157" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">13</text>
+  <rect x="172" y="248" width="26" height="26" class="f-q"/>
+  <text x="185" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">14</text>
+  <rect x="200" y="248" width="26" height="26" class="f-q"/>
+  <text x="213" y="266" text-anchor="middle" class="f-t s" xml:space="preserve">15</text>
+  <rect x="4" y="276" width="26" height="26" class="f-q"/>
+  <text x="17" y="294" text-anchor="middle" class="f-t s" xml:space="preserve">16</text>
+  <rect x="32" y="276" width="26" height="26" class="f-q"/>
+  <text x="45" y="294" text-anchor="middle" class="f-t s" xml:space="preserve">17</text>
+  <rect x="60" y="276" width="26" height="26" class="f-q"/>
+  <text x="73" y="294" text-anchor="middle" class="f-t s" xml:space="preserve">18</text>
+  <rect x="88" y="276" width="26" height="26" class="f-box hl"/>
+  <text x="101" y="294" text-anchor="middle" class="f-t b" xml:space="preserve">19</text>
+  <rect x="116" y="276" width="26" height="26" class="f-q"/>
+  <text x="129" y="294" text-anchor="middle" class="f-t s" xml:space="preserve">20</text>
+  <rect x="144" y="276" width="26" height="26" class="f-q"/>
+  <text x="157" y="294" text-anchor="middle" class="f-t s" xml:space="preserve">21</text>
+  <rect x="172" y="276" width="26" height="26" class="f-q"/>
+  <text x="185" y="294" text-anchor="middle" class="f-t s" xml:space="preserve">22</text>
+  <rect x="200" y="276" width="26" height="26" class="f-q"/>
+  <text x="213" y="294" text-anchor="middle" class="f-t s" xml:space="preserve">23</text>
+  <rect x="4" y="304" width="26" height="26" class="f-q"/>
+  <text x="17" y="322" text-anchor="middle" class="f-t s" xml:space="preserve">24</text>
+  <rect x="32" y="304" width="26" height="26" class="f-q"/>
+  <text x="45" y="322" text-anchor="middle" class="f-t s" xml:space="preserve">25</text>
+  <rect x="60" y="304" width="26" height="26" class="f-q"/>
+  <text x="73" y="322" text-anchor="middle" class="f-t s" xml:space="preserve">26</text>
+  <rect x="88" y="304" width="26" height="26" class="f-q"/>
+  <text x="101" y="322" text-anchor="middle" class="f-t s" xml:space="preserve">27</text>
+  <rect x="116" y="304" width="26" height="26" class="f-q"/>
+  <text x="129" y="322" text-anchor="middle" class="f-t s" xml:space="preserve">28</text>
+  <rect x="144" y="304" width="26" height="26" class="f-q"/>
+  <text x="157" y="322" text-anchor="middle" class="f-t s" xml:space="preserve">29</text>
+  <rect x="172" y="304" width="26" height="26" class="f-q"/>
+  <text x="185" y="322" text-anchor="middle" class="f-t s" xml:space="preserve">30</text>
+  <rect x="200" y="304" width="26" height="26" class="f-q"/>
+  <text x="213" y="322" text-anchor="middle" class="f-t s" xml:space="preserve">31</text>
+  <text x="240" y="260" class="f-t" style="text-transform:none;letter-spacing:0;font-size:13px" xml:space="preserve">offset = 8·i + 1·j</text>
+  <text x="240" y="290" class="f-t b" xml:space="preserve">(2, 3) → 19</text>
+  <text x="4" y="370" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">形状相同，步长不同，偏移就不同。</text>
+</svg>

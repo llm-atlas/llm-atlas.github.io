@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-label="Kernel-agent entries per hardware target">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="240" y="29.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">NVIDIA</text>
+  <rect x="250" y="20" width="440" height="11" class="f-bar hl"/>
+  <text x="696" y="29.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">203</text>
+  <text x="240" y="48.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">AMD</text>
+  <rect x="250" y="39" width="71.5271" height="11" class="f-bar"/>
+  <text x="327.527" y="48.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">33</text>
+  <text x="240" y="67.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Ascend</text>
+  <rect x="250" y="58" width="58.5222" height="11" class="f-bar"/>
+  <text x="314.522" y="67.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">27</text>
+  <text x="240" y="86.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Apple</text>
+  <rect x="250" y="77" width="17.3399" height="11" class="f-bar"/>
+  <text x="273.34" y="86.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">8</text>
+  <text x="240" y="105.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">RISC-V</text>
+  <rect x="250" y="96" width="15.1724" height="11" class="f-bar"/>
+  <text x="271.172" y="105.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">7</text>
+  <text x="240" y="124.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">AWS Neuron</text>
+  <rect x="250" y="115" width="13.0049" height="11" class="f-bar"/>
+  <text x="269.005" y="124.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">6</text>
+  <text x="240" y="143.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">CPU</text>
+  <rect x="250" y="134" width="10.8374" height="11" class="f-bar"/>
+  <text x="266.837" y="143.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">5</text>
+  <text x="240" y="162.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Google TPU</text>
+  <rect x="250" y="153" width="10.8374" height="11" class="f-bar"/>
+  <text x="266.837" y="162.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">5</text>
+  <text x="240" y="181.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Mobile GPU</text>
+  <rect x="250" y="172" width="8.66995" height="11" class="f-bar"/>
+  <text x="264.67" y="181.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">4</text>
+  <text x="240" y="200.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Intel</text>
+  <rect x="250" y="191" width="6.50246" height="11" class="f-bar"/>
+  <text x="262.502" y="200.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">3</text>
+  <text x="240" y="219.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Research accel.</text>
+  <rect x="250" y="210" width="6.50246" height="11" class="f-bar"/>
+  <text x="262.502" y="219.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">3</text>
+  <text x="240" y="238.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Moore Threads</text>
+  <rect x="250" y="229" width="4.33498" height="11" class="f-bar"/>
+  <text x="260.335" y="238.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2</text>
+  <text x="240" y="257.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Hygon DCU</text>
+  <rect x="250" y="248" width="4.33498" height="11" class="f-bar"/>
+  <text x="260.335" y="257.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2</text>
+  <text x="240" y="276.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">T-Head PPU</text>
+  <rect x="250" y="267" width="4.33498" height="11" class="f-bar"/>
+  <text x="260.335" y="276.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2</text>
+  <text x="240" y="295.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Meta MTIA</text>
+  <rect x="250" y="286" width="4.33498" height="11" class="f-bar"/>
+  <text x="260.335" y="295.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2</text>
+  <text x="240" y="314.5" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Cambricon / Cerebras / Tenstorrent</text>
+  <rect x="250" y="305" width="6.50246" height="11" class="f-bar"/>
+  <text x="262.502" y="314.5" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">3</text>
+  <text x="250" y="340" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">entries tagged with each target (one entry can have several) · 300 entries</text>
+</svg>
