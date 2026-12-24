@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="Muon 相对 AdamW 的加速：月之暗面称约 2 倍；中立基准中 0.1B 时 1.4 倍，1.2B 时缩小到 1.1 倍">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 260.0 30 L 260.0 240" class="f-link q" style="opacity:.25"/>
+  <text x="260" y="256" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1×</text>
+  <path d="M 401.7 30 L 401.7 240" class="f-link q" style="opacity:.25"/>
+  <text x="401.667" y="256" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.5×</text>
+  <path d="M 543.3 30 L 543.3 240" class="f-link q" style="opacity:.25"/>
+  <text x="543.333" y="256" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2×</text>
+  <text x="248" y="56" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Moonlight</text>
+  <text x="248" y="72" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">月之暗面，对比自己的 AdamW</text>
+  <rect x="260" y="44" width="283.333" height="22" class="f-bar hl"/>
+  <text x="551.333" y="60" class="f-t b" style="font-size:12px" xml:space="preserve">约 2×</text>
+  <text x="248" y="106" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Fantastic optimizers</text>
+  <text x="248" y="122" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">0.1B，对比调好的 AdamW</text>
+  <rect x="260" y="94" width="113.333" height="22" class="f-bar"/>
+  <text x="381.333" y="110" class="f-t b" style="font-size:12px" xml:space="preserve">1.4×</text>
+  <text x="248" y="156" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Fantastic optimizers</text>
+  <text x="248" y="172" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">1.2B，对比调好的 AdamW</text>
+  <rect x="260" y="144" width="28.3333" height="22" class="f-bar"/>
+  <text x="296.333" y="160" class="f-t b" style="font-size:12px" xml:space="preserve">1.1×</text>
+  <text x="248" y="206" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Hyperball（Muon）</text>
+  <text x="248" y="222" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">≤1.2B，对比权重衰减</text>
+  <rect x="260" y="194" width="70.8333" height="22" class="f-bar"/>
+  <text x="338.833" y="210" class="f-t b" style="font-size:12px" xml:space="preserve">1.2–1.3×</text>
+  <rect x="260" y="270" width="12" height="12" class="f-bar hl"/>
+  <text x="278" y="280" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">厂商自己的说法</text>
+  <rect x="391.83" y="270" width="12" height="12" class="f-bar"/>
+  <text x="409.83" y="280" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">中立基准（斯坦福、Marin）</text>
+  <text x="20" y="306" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">加速 = AdamW 达到同样损失所需 token 的倍数。仔细调过的基线和更大的模型会缩小差距；Hyperball 通过固定权</text>
+  <text x="20" y="320" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">重范数找回了一部分。</text>
+</svg>

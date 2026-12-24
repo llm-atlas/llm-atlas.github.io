@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img" aria-label="Which kernel-agent systems use which feedback and techniques">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="273" y="30" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Multi-agent</text>
+  <text x="273" y="44" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">roles</text>
+  <text x="359" y="30" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Profiler</text>
+  <text x="359" y="44" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">NCU etc.</text>
+  <text x="445" y="30" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Roofline</text>
+  <text x="445" y="44" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">SOL target</text>
+  <text x="531" y="30" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Search</text>
+  <text x="531" y="44" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">population</text>
+  <text x="617" y="30" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Knowledge</text>
+  <text x="617" y="44" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">skills, KB</text>
+  <text x="703" y="30" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">RL-trained</text>
+  <text x="703" y="44" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">own model</text>
+  <rect x="10" y="56" width="736" height="19" class="f-box" style="opacity:.35;stroke:none"/>
+  <text x="220" y="70" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">PyTorch KernelAgent</text>
+  <circle cx="273" cy="65.5" r="5.5" class="f-bar hl"/>
+  <circle cx="359" cy="65.5" r="5.5" class="f-bar hl"/>
+  <circle cx="445" cy="65.5" r="5.5" class="f-bar hl"/>
+  <circle cx="531" cy="65.5" r="5.5" class="f-bar hl"/>
+  <circle cx="617" cy="65.5" r="5.5" class="f-bar hl"/>
+  <text x="220" y="89" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">Cursor + NVIDIA</text>
+  <circle cx="273" cy="84.5" r="5.5" class="f-bar hl"/>
+  <circle cx="445" cy="84.5" r="5.5" class="f-bar hl"/>
+  <circle cx="617" cy="84.5" r="5.5" class="f-bar hl"/>
+  <rect x="10" y="94" width="736" height="19" class="f-box" style="opacity:.35;stroke:none"/>
+  <text x="220" y="108" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">GEAK v4 (AMD)</text>
+  <circle cx="273" cy="103.5" r="5.5" class="f-bar hl"/>
+  <circle cx="359" cy="103.5" r="5.5" class="f-bar hl"/>
+  <circle cx="617" cy="103.5" r="5.5" class="f-bar hl"/>
+  <text x="220" y="127" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">AKA (Alibaba)</text>
+  <circle cx="359" cy="122.5" r="5.5" class="f-bar hl"/>
+  <circle cx="445" cy="122.5" r="5.5" class="f-bar hl"/>
+  <circle cx="531" cy="122.5" r="5.5" class="f-bar hl"/>
+  <circle cx="617" cy="122.5" r="5.5" class="f-bar hl"/>
+  <rect x="10" y="132" width="736" height="19" class="f-box" style="opacity:.35;stroke:none"/>
+  <text x="220" y="146" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">KDA-Pilot (SGLang)</text>
+  <circle cx="359" cy="141.5" r="5.5" class="f-bar hl"/>
+  <circle cx="617" cy="141.5" r="5.5" class="f-bar hl"/>
+  <text x="220" y="165" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">MaxKernel (Google)</text>
+  <circle cx="273" cy="160.5" r="5.5" class="f-bar hl"/>
+  <circle cx="359" cy="160.5" r="5.5" class="f-bar hl"/>
+  <circle cx="617" cy="160.5" r="5.5" class="f-bar hl"/>
+  <rect x="10" y="170" width="736" height="19" class="f-box" style="opacity:.35;stroke:none"/>
+  <text x="220" y="184" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">Neuron agentic dev. (AWS)</text>
+  <circle cx="273" cy="179.5" r="5.5" class="f-bar hl"/>
+  <circle cx="359" cy="179.5" r="5.5" class="f-bar hl"/>
+  <circle cx="617" cy="179.5" r="5.5" class="f-bar hl"/>
+  <text x="220" y="203" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">Astra</text>
+  <circle cx="273" cy="198.5" r="5.5" class="f-bar hl"/>
+  <circle cx="359" cy="198.5" r="5.5" class="f-bar hl"/>
+  <rect x="10" y="208" width="736" height="19" class="f-box" style="opacity:.35;stroke:none"/>
+  <text x="220" y="222" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">AVO (NVIDIA)</text>
+  <circle cx="531" cy="217.5" r="5.5" class="f-bar hl"/>
+  <circle cx="617" cy="217.5" r="5.5" class="f-bar hl"/>
+  <text x="220" y="241" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">KernelEvolve (Meta)</text>
+  <circle cx="531" cy="236.5" r="5.5" class="f-bar hl"/>
+  <rect x="10" y="246" width="736" height="19" class="f-box" style="opacity:.35;stroke:none"/>
+  <text x="220" y="260" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">K-Search</text>
+  <circle cx="531" cy="255.5" r="5.5" class="f-bar hl"/>
+  <text x="220" y="279" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">muCUTLASS + SOL</text>
+  <circle cx="445" cy="274.5" r="5.5" class="f-bar hl"/>
+  <rect x="10" y="284" width="736" height="19" class="f-box" style="opacity:.35;stroke:none"/>
+  <text x="220" y="298" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">Kevin</text>
+  <circle cx="703" cy="293.5" r="5.5" class="f-bar hl"/>
+  <text x="220" y="317" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">CUDA Agent</text>
+  <circle cx="359" cy="312.5" r="5.5" class="f-bar hl"/>
+  <circle cx="617" cy="312.5" r="5.5" class="f-bar hl"/>
+  <circle cx="703" cy="312.5" r="5.5" class="f-bar hl"/>
+  <rect x="10" y="322" width="736" height="19" class="f-box" style="opacity:.35;stroke:none"/>
+  <text x="220" y="336" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">Dr. Kernel</text>
+  <circle cx="359" cy="331.5" r="5.5" class="f-bar hl"/>
+  <circle cx="703" cy="331.5" r="5.5" class="f-bar hl"/>
+  <text x="10" y="361" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">From each system's paper or blog (sources on the slide). A blank means the source does not describe it, not that it is absent.</text>
+</svg>

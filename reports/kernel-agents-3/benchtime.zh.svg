@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-label="按发布月份和硬件排列的内核基准，2025 至 2026 年">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="55.5" y="308" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">2025-02</text>
+  <text x="210.5" y="308" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">2025-07</text>
+  <text x="396.5" y="308" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">2026-01</text>
+  <text x="582.5" y="308" text-anchor="middle" class="f-t s" style="font-size:10px" xml:space="preserve">2026-07</text>
+  <path d="M 40 292 L 722 292" class="f-link q"/>
+  <circle cx="55.5" cy="280" r="7" class="f-c1"/>
+  <circle cx="55.5" cy="258" r="7" class="f-c1"/>
+  <text x="65.5" y="262" class="f-t b" style="font-size:12px" xml:space="preserve">KernelBench</text>
+  <circle cx="179.5" cy="280" r="7" class="f-c5"/>
+  <circle cx="210.5" cy="280" r="7" class="f-c4"/>
+  <circle cx="272.5" cy="280" r="7" class="f-c1"/>
+  <circle cx="396.5" cy="280" r="7" class="f-c1"/>
+  <text x="406.5" y="284" class="f-t b" style="font-size:12px" xml:space="preserve">FlashInfer-Bench</text>
+  <circle cx="427.5" cy="280" r="7" class="f-c4"/>
+  <circle cx="427.5" cy="258" r="7" class="f-c1"/>
+  <circle cx="458.5" cy="280" r="7" class="f-c5"/>
+  <circle cx="458.5" cy="258" r="7" class="f-c1"/>
+  <text x="468.5" y="262" class="f-t b" style="font-size:12px" xml:space="preserve">SOL-ExecBench</text>
+  <circle cx="520.5" cy="280" r="7" class="f-c5"/>
+  <circle cx="520.5" cy="258" r="7" class="f-c1"/>
+  <circle cx="520.5" cy="236" r="7" class="f-c5"/>
+  <circle cx="520.5" cy="214" r="7" class="f-c1"/>
+  <circle cx="520.5" cy="192" r="7" class="f-c2"/>
+  <circle cx="520.5" cy="170" r="7" class="f-c1"/>
+  <text x="530.5" y="174" class="f-t b" style="font-size:12px" xml:space="preserve">FastKernels</text>
+  <circle cx="520.5" cy="148" r="7" class="f-c1"/>
+  <circle cx="520.5" cy="126" r="7" class="f-c5"/>
+  <circle cx="551.5" cy="280" r="7" class="f-c1"/>
+  <text x="561.5" y="284" class="f-t b" style="font-size:12px" xml:space="preserve">KernelBench-Verified</text>
+  <circle cx="551.5" cy="258" r="7" class="f-c1"/>
+  <circle cx="582.5" cy="280" r="7" class="f-c4"/>
+  <circle cx="613.5" cy="280" r="7" class="f-c5"/>
+  <circle cx="613.5" cy="258" r="7" class="f-c1"/>
+  <circle cx="644.5" cy="280" r="7" class="f-c4"/>
+  <circle cx="644.5" cy="258" r="7" class="f-c1"/>
+  <circle cx="644.5" cy="236" r="7" class="f-c1"/>
+  <circle cx="644.5" cy="214" r="7" class="f-c5"/>
+  <circle cx="644.5" cy="192" r="7" class="f-c1"/>
+  <circle cx="644.5" cy="170" r="7" class="f-c1"/>
+  <circle cx="644.5" cy="148" r="7" class="f-c1"/>
+  <circle cx="644.5" cy="126" r="7" class="f-c1"/>
+  <circle cx="675.5" cy="280" r="7" class="f-c1"/>
+  <circle cx="675.5" cy="258" r="7" class="f-c1"/>
+  <circle cx="675.5" cy="236" r="7" class="f-c4"/>
+  <circle cx="675.5" cy="214" r="7" class="f-c5"/>
+  <circle cx="706.5" cy="280" r="7" class="f-c3"/>
+  <rect x="40" y="12" width="12" height="12" class="f-c1"/>
+  <text x="58" y="22" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">NVIDIA</text>
+  <rect x="109.6" y="12" width="12" height="12" class="f-c2"/>
+  <text x="127.6" y="22" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AMD</text>
+  <rect x="159.4" y="12" width="12" height="12" class="f-c3"/>
+  <text x="177.4" y="22" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">昇腾</text>
+  <rect x="214.4" y="12" width="12" height="12" class="f-c4"/>
+  <text x="232.4" y="22" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">多种芯片</text>
+  <rect x="294.4" y="12" width="12" height="12" class="f-c5"/>
+  <text x="312.4" y="22" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">其他（TPU、Apple、移动端、CPU）</text>
+  <text x="40" y="42" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">awesome-kernel-agent 列表中的 36 个基准；有标注的是本部分讨论的</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="A hybrid stack: three linear layers per attention layer; memory against context length">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css) -->
+  <text x="20" y="22" class="f-t">1 in 4 layers keeps attention</text>
+  <rect x="20" y="34" width="150" height="18" class="f-box"/>
+  <text x="95" y="47" text-anchor="middle" class="f-t s">linear mixer</text>
+  <rect x="20" y="57" width="150" height="18" class="f-box"/>
+  <text x="95" y="70" text-anchor="middle" class="f-t s">linear mixer</text>
+  <rect x="20" y="80" width="150" height="18" class="f-box"/>
+  <text x="95" y="93" text-anchor="middle" class="f-t s">linear mixer</text>
+  <rect x="20" y="103" width="150" height="18" class="f-box hl"/>
+  <text x="95" y="116" text-anchor="middle" class="f-t s">attention</text>
+  <rect x="20" y="126" width="150" height="18" class="f-box"/>
+  <text x="95" y="139" text-anchor="middle" class="f-t s">linear mixer</text>
+  <rect x="20" y="149" width="150" height="18" class="f-box"/>
+  <text x="95" y="162" text-anchor="middle" class="f-t s">linear mixer</text>
+  <rect x="20" y="172" width="150" height="18" class="f-box"/>
+  <text x="95" y="185" text-anchor="middle" class="f-t s">linear mixer</text>
+  <rect x="20" y="195" width="150" height="18" class="f-box hl"/>
+  <text x="95" y="208" text-anchor="middle" class="f-t s">attention</text>
+  <rect x="20" y="218" width="150" height="18" class="f-box"/>
+  <text x="95" y="231" text-anchor="middle" class="f-t s">linear mixer</text>
+  <rect x="20" y="241" width="150" height="18" class="f-box"/>
+  <text x="95" y="254" text-anchor="middle" class="f-t s">linear mixer</text>
+  <rect x="20" y="264" width="150" height="18" class="f-box"/>
+  <text x="95" y="277" text-anchor="middle" class="f-t s">linear mixer</text>
+  <rect x="20" y="287" width="150" height="18" class="f-box hl"/>
+  <text x="95" y="300" text-anchor="middle" class="f-t s">attention</text>
+  <path d="M 300 50 L 300 290 L 740 290" class="f-link q" style="stroke-dasharray:none;opacity:.6"/>
+  <text x="300" y="308" class="f-t s">context length →</text>
+  <text x="306" y="44" class="f-t s">KV memory</text>
+  <path d="M 300 284 L 740 60" class="f-link q"/>
+  <text x="670" y="64" text-anchor="end" class="f-t s">all-attention model</text>
+  <path d="M 300 262 L 740 206.0" class="f-link" style="stroke-width:2.4"/>
+  <text x="740" y="196.0" text-anchor="end" class="f-t b">hybrid: about 1/4 of the slope</text>
+  <path d="M 300 268 L 740 268" class="f-link q" style="stroke-dasharray:2 3"/>
+  <text x="740" y="280" text-anchor="end" class="f-t s"></text>
+  <text x="740" y="282" text-anchor="end" class="f-t s">linear layers alone: fixed state</text>
+</svg>

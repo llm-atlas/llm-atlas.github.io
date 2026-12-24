@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" role="img" aria-label="上线一个模型或引擎到新加速器所需的时间（报告值，对数坐标），有无智能体对比">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <path d="M 350.7 32 L 350.7 264" class="f-link q" style="opacity:.35"/>
+  <text x="350.695" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1 天</text>
+  <path d="M 463.4 32 L 463.4 264" class="f-link q" style="opacity:.35"/>
+  <text x="463.375" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1 周</text>
+  <path d="M 547.6 32 L 547.6 264" class="f-link q" style="opacity:.35"/>
+  <text x="547.644" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1 个月</text>
+  <path d="M 692.3 32 L 692.3 264" class="f-link q" style="opacity:.35"/>
+  <text x="692.334" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1 年</text>
+  <text x="288" y="62" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Qwen3.7-Max</text>
+  <text x="288" y="79" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">一个 SGLang 内核，平头哥 PPU</text>
+  <rect x="300" y="52" width="72.5424" height="22" class="f-bar hl"/>
+  <text x="378.542" y="68" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">35 小时</text>
+  <text x="288" y="118" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Claude Mythos</text>
+  <text x="288" y="135" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">一个模型的预填充，MI355X</text>
+  <rect x="300" y="108" width="114.311" height="22" class="f-bar hl"/>
+  <text x="420.311" y="124" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">约 3 天</text>
+  <text x="288" y="174" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">SGLang + 智能体</text>
+  <text x="288" y="191" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">引擎移植，两名工程师</text>
+  <rect x="300" y="164" width="163.375" height="22" class="f-bar hl"/>
+  <text x="469.375" y="180" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">不到 1 周</text>
+  <text x="288" y="230" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">不用智能体</text>
+  <text x="288" y="247" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">Anthropic 以往的芯片上线</text>
+  <rect x="300" y="220" width="392.334" height="22" class="f-bar"/>
+  <rect x="652.197" y="220" width="40.1373" height="22" class="f-c6" style="opacity:.6"/>
+  <text x="698.334" y="236" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">6–12 个月</text>
+  <text x="300" y="282" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">均为各来源自报；范围各不相同，都不是完整的生产移植。</text>
+</svg>

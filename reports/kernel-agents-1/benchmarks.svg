@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" role="img" aria-label="Benchmarks most often reported by kernel-agent entries">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="170" y="31" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">KernelBench</text>
+  <rect x="180" y="18" width="500" height="18" class="f-bar hl"/>
+  <text x="686" y="31" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">87</text>
+  <text x="170" y="57" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">FlashInfer-Bench</text>
+  <rect x="180" y="44" width="120.69" height="18" class="f-bar"/>
+  <text x="306.69" y="57" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">21</text>
+  <text x="170" y="83" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">TritonBench</text>
+  <rect x="180" y="70" width="86.2069" height="18" class="f-bar"/>
+  <text x="272.207" y="83" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">15</text>
+  <text x="170" y="109" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">SOL-ExecBench</text>
+  <rect x="180" y="96" width="80.4598" height="18" class="f-bar"/>
+  <text x="266.46" y="109" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">14</text>
+  <text x="170" y="135" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">MultiKernelBench</text>
+  <rect x="180" y="122" width="34.4828" height="18" class="f-bar"/>
+  <text x="220.483" y="135" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">6</text>
+  <text x="170" y="161" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">CANN-Bench</text>
+  <rect x="180" y="148" width="28.7356" height="18" class="f-bar"/>
+  <text x="214.736" y="161" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">5</text>
+  <text x="170" y="187" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">NPUKernelBench</text>
+  <rect x="180" y="174" width="28.7356" height="18" class="f-bar"/>
+  <text x="214.736" y="187" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">5</text>
+  <text x="180" y="216" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">entries reporting results on each benchmark</text>
+</svg>

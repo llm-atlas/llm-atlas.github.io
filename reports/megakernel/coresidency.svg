@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="A global barrier hangs when one block has no SM to run on; with one block per SM it completes">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_systems.py -->
+  <text x="20" y="24" class="f-t b">More blocks than fit at once</text>
+  <rect x="20" y="40" width="108" height="64" class="f-box"/>
+  <text x="74" y="58" text-anchor="middle" class="f-t s">SM0</text>
+  <rect x="34" y="66" width="80" height="28" class="f-q"/>
+  <text x="74" y="85" text-anchor="middle" class="f-t b">block 0</text>
+  <rect x="140" y="40" width="108" height="64" class="f-box"/>
+  <text x="194" y="58" text-anchor="middle" class="f-t s">SM1</text>
+  <rect x="154" y="66" width="80" height="28" class="f-q"/>
+  <text x="194" y="85" text-anchor="middle" class="f-t b">block 1</text>
+  <rect x="260" y="40" width="108" height="64" class="f-box"/>
+  <text x="314" y="58" text-anchor="middle" class="f-t s">SM2</text>
+  <rect x="274" y="66" width="80" height="28" class="f-q"/>
+  <text x="314" y="85" text-anchor="middle" class="f-t b">block 2</text>
+  <rect x="380" y="40" width="108" height="64" class="f-box"/>
+  <text x="434" y="58" text-anchor="middle" class="f-t s">SM3</text>
+  <rect x="394" y="66" width="80" height="28" class="f-q"/>
+  <text x="434" y="85" text-anchor="middle" class="f-t b">block 3</text>
+  <rect x="520" y="40" width="108" height="64" class="f-box hl"/>
+  <text x="574" y="66" text-anchor="middle" class="f-t b">block 4</text>
+  <text x="574" y="86" text-anchor="middle" class="f-t s">waiting for an SM</text>
+  <path d="M 20 124 L 480 124" class="f-link" style="stroke-dasharray:5 4"/>
+  <text x="20" y="144" class="f-t s">blocks 0–3 spin at the barrier and never leave</text>
+  <path d="M 574.0 104.0 L 574.0 120.0 M 571.0 113.7 L 574.0 120.0 L 577.0 113.7" class="f-link"/>
+  <text x="574" y="144" text-anchor="middle" class="f-t s">never starts</text>
+  <text x="20" y="196" class="f-t b">One block per SM</text>
+  <rect x="20" y="212" width="108" height="64" class="f-box"/>
+  <text x="74" y="230" text-anchor="middle" class="f-t s">SM0</text>
+  <rect x="34" y="238" width="80" height="28" class="f-q"/>
+  <text x="74" y="257" text-anchor="middle" class="f-t b">block 0</text>
+  <rect x="140" y="212" width="108" height="64" class="f-box"/>
+  <text x="194" y="230" text-anchor="middle" class="f-t s">SM1</text>
+  <rect x="154" y="238" width="80" height="28" class="f-q"/>
+  <text x="194" y="257" text-anchor="middle" class="f-t b">block 1</text>
+  <rect x="260" y="212" width="108" height="64" class="f-box"/>
+  <text x="314" y="230" text-anchor="middle" class="f-t s">SM2</text>
+  <rect x="274" y="238" width="80" height="28" class="f-q"/>
+  <text x="314" y="257" text-anchor="middle" class="f-t b">block 2</text>
+  <rect x="380" y="212" width="108" height="64" class="f-box"/>
+  <text x="434" y="230" text-anchor="middle" class="f-t s">SM3</text>
+  <rect x="394" y="238" width="80" height="28" class="f-q"/>
+  <text x="434" y="257" text-anchor="middle" class="f-t b">block 3</text>
+  <path d="M 20 296 L 480 296" class="f-link" style="stroke-dasharray:5 4"/>
+  <text x="20" y="316" class="f-t s">all blocks arrive; the barrier opens</text>
+  <text x="520" y="238" class="f-t s">Anything that takes an SM away</text>
+  <text x="520" y="256" class="f-t s">(another process, a green</text>
+  <text x="520" y="274" class="f-t s">context) brings the hang back</text>
+</svg>

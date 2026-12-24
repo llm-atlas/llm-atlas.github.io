@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="Four threads of kernel-agent work, from early 2025 to late 2026">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="220" y="22" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">EARLY 2025</text>
+  <text x="436" y="22" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">LATE 2025 TO MID 2026</text>
+  <text x="652" y="22" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">LATE 2026</text>
+  <text x="6" y="72" class="f-t b" style="font-size:13px" xml:space="preserve">Training</text>
+  <rect x="120" y="36" width="200" height="60" class="f-box"/>
+  <text x="220" y="63" text-anchor="middle" class="f-t b" xml:space="preserve">Fine-tune on pairs</text>
+  <text x="220" y="79" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelLLM, 2025-05</text>
+  <path d="M 320.0 66.0 L 335.0 66.0 M 328.7 69.0 L 335.0 66.0 L 328.7 63.0" class="f-link"/>
+  <rect x="336" y="36" width="200" height="60" class="f-box"/>
+  <text x="436" y="63" text-anchor="middle" class="f-t b" xml:space="preserve">Multi-turn RL</text>
+  <text x="436" y="79" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Kevin, CUDA-L1, 2025-07</text>
+  <path d="M 536.0 66.0 L 551.0 66.0 M 544.7 69.0 L 551.0 66.0 L 544.7 63.0" class="f-link"/>
+  <rect x="552" y="36" width="200" height="60" class="f-box hl"/>
+  <text x="652" y="63" text-anchor="middle" class="f-t b" xml:space="preserve">Hack-proof RL + agents</text>
+  <text x="652" y="79" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Dr. Kernel, CUDA Agent</text>
+  <text x="6" y="144" class="f-t b" style="font-size:13px" xml:space="preserve">Agent loops</text>
+  <rect x="120" y="108" width="200" height="60" class="f-box"/>
+  <text x="220" y="135" text-anchor="middle" class="f-t b" xml:space="preserve">Compile and fix</text>
+  <text x="220" y="151" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">AI CUDA Engineer, 2025-02</text>
+  <path d="M 320.0 138.0 L 335.0 138.0 M 328.7 141.0 L 335.0 138.0 L 328.7 135.0" class="f-link"/>
+  <rect x="336" y="108" width="200" height="60" class="f-box"/>
+  <text x="436" y="135" text-anchor="middle" class="f-t b" xml:space="preserve">Role-split teams + profilers</text>
+  <text x="436" y="151" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Astra, CudaForge</text>
+  <path d="M 536.0 138.0 L 551.0 138.0 M 544.7 141.0 L 551.0 138.0 L 544.7 135.0" class="f-link"/>
+  <rect x="552" y="108" width="200" height="60" class="f-box hl"/>
+  <text x="652" y="135" text-anchor="middle" class="f-t b" xml:space="preserve">Memory, skills, search</text>
+  <text x="652" y="151" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelClaw, daVinci-kernel</text>
+  <text x="6" y="216" class="f-t b" style="font-size:13px" xml:space="preserve">Compilers</text>
+  <rect x="120" y="180" width="200" height="60" class="f-box"/>
+  <text x="220" y="207" text-anchor="middle" class="f-t b" xml:space="preserve">Compiler as a black box</text>
+  <text x="220" y="223" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CUDA or Triton out</text>
+  <path d="M 320.0 210.0 L 335.0 210.0 M 328.7 213.0 L 335.0 210.0 L 328.7 207.0" class="f-link"/>
+  <rect x="336" y="180" width="200" height="60" class="f-box"/>
+  <text x="436" y="207" text-anchor="middle" class="f-t b" xml:space="preserve">Higher-level targets</text>
+  <text x="436" y="223" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CuTeGen, FACT, DSLs</text>
+  <path d="M 536.0 210.0 L 551.0 210.0 M 544.7 213.0 L 551.0 210.0 L 544.7 207.0" class="f-link"/>
+  <rect x="552" y="180" width="200" height="60" class="f-box hl"/>
+  <text x="652" y="207" text-anchor="middle" class="f-t b" xml:space="preserve">Agent with or as compiler</text>
+  <text x="652" y="223" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CAKE, AI as a Compiler</text>
+  <text x="6" y="288" class="f-t b" style="font-size:13px" xml:space="preserve">Evaluation</text>
+  <rect x="120" y="252" width="200" height="60" class="f-box"/>
+  <text x="220" y="279" text-anchor="middle" class="f-t b" xml:space="preserve">One shape, one GPU</text>
+  <text x="220" y="295" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelBench, TritonBench</text>
+  <path d="M 320.0 282.0 L 335.0 282.0 M 328.7 285.0 L 335.0 282.0 L 328.7 279.0" class="f-link"/>
+  <rect x="336" y="252" width="200" height="60" class="f-box"/>
+  <text x="436" y="279" text-anchor="middle" class="f-t b" xml:space="preserve">Hidden tests, real baselines</text>
+  <text x="436" y="295" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelBench-Verified</text>
+  <path d="M 536.0 282.0 L 551.0 282.0 M 544.7 285.0 L 551.0 282.0 L 544.7 279.0" class="f-link"/>
+  <rect x="552" y="252" width="200" height="60" class="f-box hl"/>
+  <text x="652" y="279" text-anchor="middle" class="f-t b" xml:space="preserve">Production traces</text>
+  <text x="652" y="295" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FastKernels, Atrex-Bench</text>
+</svg>

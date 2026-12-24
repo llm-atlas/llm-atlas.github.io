@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-label="Kernel-agent systems for non-NVIDIA GPUs by approach">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="237.5" y="24" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FRONTIER MODEL + HARNESS</text>
+  <text x="442.5" y="24" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TRAINED MODEL</text>
+  <text x="647.5" y="24" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">DATA AND BENCHMARKS</text>
+  <text x="10" y="61" class="f-t b" style="font-size:13px" xml:space="preserve">AMD</text>
+  <rect x="140" y="36" width="195" height="40" class="f-box"/>
+  <text x="237.5" y="61" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">GEAK, Hyperloom, Apex</text>
+  <rect x="345" y="36" width="195" height="40" class="f-box hl"/>
+  <text x="442.5" y="61" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">AMDKernelVault</text>
+  <rect x="550" y="36" width="195" height="40" class="f-box"/>
+  <text x="647.5" y="61" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">AgentKernelArena</text>
+  <text x="10" y="107" class="f-t b" style="font-size:13px" xml:space="preserve">Intel</text>
+  <rect x="140" y="82" width="195" height="40" class="f-box"/>
+  <text x="237.5" y="107" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">Xe-Forge, KernelFoundry</text>
+  <text x="442.5" y="107" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">–</text>
+  <text x="647.5" y="107" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">–</text>
+  <text x="10" y="153" class="f-t b" style="font-size:13px" xml:space="preserve">Moore Threads</text>
+  <text x="237.5" y="153" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">–</text>
+  <rect x="345" y="128" width="195" height="40" class="f-box hl"/>
+  <text x="442.5" y="153" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">MusaCoder</text>
+  <rect x="550" y="128" width="195" height="40" class="f-box"/>
+  <text x="647.5" y="153" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">KernelGenBench</text>
+  <text x="10" y="199" class="f-t b" style="font-size:13px" xml:space="preserve">Hygon DCU</text>
+  <rect x="140" y="174" width="195" height="40" class="f-box"/>
+  <text x="237.5" y="199" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">MEP framework</text>
+  <text x="442.5" y="199" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">–</text>
+  <rect x="550" y="174" width="195" height="40" class="f-box"/>
+  <text x="647.5" y="199" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">KernelGenBench</text>
+  <text x="10" y="245" class="f-t b" style="font-size:13px" xml:space="preserve">T-Head PPU</text>
+  <rect x="140" y="220" width="195" height="40" class="f-box"/>
+  <text x="237.5" y="245" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">Qwen3.7-Max, AKA</text>
+  <text x="442.5" y="245" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">–</text>
+  <text x="647.5" y="245" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">–</text>
+  <text x="10" y="291" class="f-t b" style="font-size:13px" xml:space="preserve">Iluvatar</text>
+  <text x="237.5" y="291" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">–</text>
+  <text x="442.5" y="291" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">–</text>
+  <rect x="550" y="266" width="195" height="40" class="f-box"/>
+  <text x="647.5" y="291" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">KernelGenBench</text>
+  <text x="10" y="337" class="f-t b" style="font-size:13px" xml:space="preserve">Apple</text>
+  <rect x="140" y="312" width="195" height="40" class="f-box"/>
+  <text x="237.5" y="337" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">K-Search (CUDA→MLX)</text>
+  <text x="442.5" y="337" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">–</text>
+  <rect x="550" y="312" width="195" height="40" class="f-box"/>
+  <text x="647.5" y="337" text-anchor="middle" class="f-t b" style="text-transform:none;letter-spacing:0;font-size:12px" xml:space="preserve">Metal-Sci</text>
+</svg>

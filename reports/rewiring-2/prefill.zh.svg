@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="以 token × 层衡量的预填充工作量：标准栈对比 DeepSeek 的因果编码器-解码器">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="220" y="20" text-anchor="middle" class="f-t b" xml:space="preserve">标准：所有层、所有 token</text>
+  <rect x="70" y="30" width="300" height="200" class="f-bar"/>
+  <text x="62" y="40" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">第 40 层</text>
+  <text x="62" y="230" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">第 1 层</text>
+  <text x="220" y="248" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">提示词 token →</text>
+  <text x="580" y="20" text-anchor="middle" class="f-t b" xml:space="preserve">CED：一半的层跑全部 token</text>
+  <rect x="430" y="130" width="300" height="100" class="f-bar hl"/>
+  <rect x="430" y="30" width="300" height="100" class="f-box" style="opacity:.4"/>
+  <rect x="706" y="30" width="24" height="100" class="f-bar hl"/>
+  <text x="580" y="184" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">编码器（第 1–20 层）</text>
+  <text x="570" y="84" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">解码器：跳过</text>
+  <text x="700" y="84" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">窗口</text>
+  <text x="580" y="248" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">提示词 token →</text>
+  <text x="10" y="276" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">示意图，只有层数按比例。报告给出 O(NL) → O(NL/2 + n_win·L/2) ≈ O(NL/2)：当提示词远长于窗口时，预填充计</text>
+  <text x="10" y="290" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">算约减半。</text>
+</svg>

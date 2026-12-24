@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 345" role="img" aria-label="从第一篇论文到第一个发布的模型：本系列十个想法">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <path d="M 200.0 30 L 200.0 314" class="f-link q" style="opacity:.25"/>
+  <text x="200" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2024</text>
+  <path d="M 320.0 30 L 320.0 314" class="f-link q" style="opacity:.25"/>
+  <text x="320" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2025</text>
+  <path d="M 440.0 30 L 440.0 314" class="f-link q" style="opacity:.25"/>
+  <text x="440" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2026</text>
+  <path d="M 560.0 30 L 560.0 314" class="f-link q" style="opacity:.25"/>
+  <text x="560" y="26" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">2027</text>
+  <text x="188" y="58" text-anchor="end" class="f-t b" style="font-size:12.5px" xml:space="preserve">循环层</text>
+  <path d="M 196.0 54 L 410.0 54" class="f-link"/>
+  <circle cx="196" cy="54" r="5" class="f-box"/>
+  <circle cx="410" cy="54" r="6" class="f-bar hl"/>
+  <text x="580" y="58" class="f-t b" style="font-size:12px" xml:space="preserve">87 个月</text>
+  <text x="656" y="58" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Ouro</text>
+  <text x="202" y="46" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">论文：2018</text>
+  <text x="188" y="85" text-anchor="end" class="f-t b" style="font-size:12.5px" xml:space="preserve">多 token 预测</text>
+  <path d="M 230.0 81 L 310.0 81" class="f-link"/>
+  <circle cx="230" cy="81" r="5" class="f-box"/>
+  <circle cx="310" cy="81" r="6" class="f-bar hl"/>
+  <text x="580" y="85" class="f-t b" style="font-size:12px" xml:space="preserve">8 个月</text>
+  <text x="656" y="85" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">DeepSeek-V3</text>
+  <text x="188" y="112" text-anchor="end" class="f-t b" style="font-size:12.5px" xml:space="preserve">跨层 KV 共享</text>
+  <path d="M 240.0 108 L 300.0 108" class="f-link"/>
+  <circle cx="240" cy="108" r="5" class="f-box"/>
+  <circle cx="300" cy="108" r="6" class="f-bar hl"/>
+  <text x="580" y="112" class="f-t b" style="font-size:12px" xml:space="preserve">6 个月</text>
+  <text x="656" y="112" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Hymba</text>
+  <text x="188" y="139" text-anchor="end" class="f-t b" style="font-size:12.5px" xml:space="preserve">全局 KV 只算一次</text>
+  <path d="M 240.0 135 L 380.0 135" class="f-link"/>
+  <circle cx="240" cy="135" r="5" class="f-box"/>
+  <circle cx="380" cy="135" r="6" class="f-bar hl"/>
+  <text x="580" y="139" class="f-t b" style="font-size:12px" xml:space="preserve">14 个月</text>
+  <text x="656" y="139" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Phi-4-mini-flash</text>
+  <text x="188" y="166" text-anchor="end" class="f-t b" style="font-size:12.5px" xml:space="preserve">超连接</text>
+  <path d="M 280.0 162 L 470.0 162" class="f-link"/>
+  <circle cx="280" cy="162" r="5" class="f-box"/>
+  <circle cx="470" cy="162" r="6" class="f-bar hl"/>
+  <text x="580" y="166" class="f-t b" style="font-size:12px" xml:space="preserve">19 个月</text>
+  <text x="656" y="166" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">DeepSeek-V4</text>
+  <text x="188" y="193" text-anchor="end" class="f-t b" style="font-size:12.5px" xml:space="preserve">nGPT</text>
+  <path d="M 290.0 189 L 530.0 189" class="f-link"/>
+  <circle cx="290" cy="189" r="5" class="f-box"/>
+  <circle cx="530" cy="189" r="6" class="f-bar hl"/>
+  <text x="580" y="193" class="f-t b" style="font-size:12px" xml:space="preserve">24 个月</text>
+  <text x="656" y="193" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">NVIDIA Dory</text>
+  <text x="188" y="220" text-anchor="end" class="f-t b" style="font-size:12.5px" xml:space="preserve">Muon 优化器</text>
+  <path d="M 310.0 216 L 380.0 216" class="f-link"/>
+  <circle cx="310" cy="216" r="5" class="f-box"/>
+  <circle cx="380" cy="216" r="6" class="f-bar hl"/>
+  <text x="580" y="220" class="f-t b" style="font-size:12px" xml:space="preserve">7 个月</text>
+  <text x="656" y="220" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Kimi K2</text>
+  <text x="188" y="247" text-anchor="end" class="f-t b" style="font-size:12.5px" xml:space="preserve">mHC</text>
+  <path d="M 430.0 243 L 470.0 243" class="f-link"/>
+  <circle cx="430" cy="243" r="5" class="f-box"/>
+  <circle cx="470" cy="243" r="6" class="f-bar hl"/>
+  <text x="580" y="247" class="f-t b" style="font-size:12px" xml:space="preserve">4 个月</text>
+  <text x="656" y="247" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">DeepSeek-V4</text>
+  <text x="188" y="274" text-anchor="end" class="f-t b" style="font-size:12.5px" xml:space="preserve">Engram 记忆</text>
+  <path d="M 440.0 270 L 520.0 270" class="f-link"/>
+  <circle cx="440" cy="270" r="5" class="f-box"/>
+  <circle cx="520" cy="270" r="6" class="f-bar hl"/>
+  <text x="580" y="274" class="f-t b" style="font-size:12px" xml:space="preserve">8 个月</text>
+  <text x="656" y="274" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">DeepSeek-V4.1-Flash</text>
+  <text x="188" y="301" text-anchor="end" class="f-t b" style="font-size:12.5px" xml:space="preserve">注意力残差</text>
+  <path d="M 460.0 297 L 500.0 297" class="f-link"/>
+  <circle cx="460" cy="297" r="5" class="f-box"/>
+  <circle cx="500" cy="297" r="6" class="f-bar hl"/>
+  <text x="580" y="301" class="f-t b" style="font-size:12px" xml:space="preserve">4 个月</text>
+  <text x="656" y="301" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Kimi K3</text>
+  <circle cx="200" cy="328" r="5" class="f-box"/>
+  <text x="210" y="332" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第一篇论文</text>
+  <circle cx="350" cy="328" r="6" class="f-bar hl"/>
+  <text x="360" y="332" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">第一个发布的开放模型</text>
+  <text x="580" y="26" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">间隔 · 第一个模型</text>
+</svg>

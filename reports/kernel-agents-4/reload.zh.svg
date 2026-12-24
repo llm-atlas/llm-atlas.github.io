@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-label="应用一次改动所需时间：RSInfer 热重载对比 SGLang 和 vLLM 重启">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <path d="M 296.7 30 L 296.7 316" class="f-link q" style="opacity:.3"/>
+  <text x="296.662" y="24" text-anchor="middle" class="f-t s" xml:space="preserve">1 s</text>
+  <path d="M 451.7 30 L 451.7 316" class="f-link q" style="opacity:.3"/>
+  <text x="451.669" y="24" text-anchor="middle" class="f-t s" xml:space="preserve">10 s</text>
+  <path d="M 606.7 30 L 606.7 316" class="f-link q" style="opacity:.3"/>
+  <text x="606.676" y="24" text-anchor="middle" class="f-t s" xml:space="preserve">100 s</text>
+  <text x="240" y="52" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">切换配置</text>
+  <text x="240" y="66" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">Qwen3.8-27B，1×SM100 · 第 1 级</text>
+  <rect x="250" y="44" width="46.6618" height="20" class="f-bar hl"/>
+  <text x="302.662" y="59" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1 s</text>
+  <text x="240" y="86" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve"></text>
+  <text x="240" y="100" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">SGLang 重启</text>
+  <rect x="250" y="78" width="334.281" height="20" class="f-c2"/>
+  <text x="590.281" y="93" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">71.7 s</text>
+  <text x="240" y="120" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve"></text>
+  <text x="240" y="134" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">vLLM 重启</text>
+  <rect x="250" y="112" width="355.864" height="20" class="f-c5"/>
+  <text x="611.864" y="127" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">98.8 s</text>
+  <text x="240" y="154" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">改调度器 / 内核</text>
+  <text x="240" y="168" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">同上 · 第 2 级，保留权重</text>
+  <rect x="250" y="146" width="75.7289" height="20" class="f-bar hl"/>
+  <text x="331.729" y="161" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">1.54 s</text>
+  <text x="240" y="188" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve"></text>
+  <text x="240" y="202" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">SGLang 重启</text>
+  <rect x="250" y="180" width="334.749" height="20" class="f-c2"/>
+  <text x="590.749" y="195" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">72.2 s</text>
+  <text x="240" y="222" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve"></text>
+  <text x="240" y="236" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">vLLM 重启</text>
+  <rect x="250" y="214" width="359.187" height="20" class="f-c5"/>
+  <text x="615.187" y="229" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">103.8 s</text>
+  <text x="240" y="256" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve">Worker 代码 + CUDA 扩展</text>
+  <text x="240" y="270" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">DS-V4.1，4×SM100 · 16 个图</text>
+  <rect x="250" y="248" width="162.033" height="20" class="f-bar hl"/>
+  <text x="418.033" y="263" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">5.55 s</text>
+  <text x="240" y="290" text-anchor="end" class="f-t b" style="font-size:12px" xml:space="preserve"></text>
+  <text x="240" y="304" text-anchor="end" class="f-t s" style="font-size:10px" xml:space="preserve">热重启</text>
+  <rect x="250" y="282" width="436.208" height="20" class="f-c2"/>
+  <text x="692.208" y="297" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">325.9 s</text>
+  <rect x="250" y="322" width="12" height="12" class="f-bar hl"/>
+  <text x="268" y="332" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">RSInfer</text>
+  <rect x="336.2" y="322" width="12" height="12" class="f-c2"/>
+  <text x="354.2" y="332" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">SGLang 重启</text>
+  <rect x="488.7" y="322" width="12" height="12" class="f-c5"/>
+  <text x="506.7" y="332" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">vLLM</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="Optimizer step time relative to AdamW for a 7B model: Muon about 26 times, Dion3 about 4 times">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="188" y="58" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">AdamW</text>
+  <rect x="200" y="44" width="15.7143" height="24" class="f-bar"/>
+  <text x="223.714" y="61" class="f-t b" style="font-size:13px" xml:space="preserve">1×</text>
+  <text x="188" y="110" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Muon</text>
+  <rect x="200" y="96" width="408.571" height="24" class="f-bar"/>
+  <text x="616.571" y="113" class="f-t b" style="font-size:13px" xml:space="preserve">~26×</text>
+  <text x="188" y="162" text-anchor="end" class="f-t b" style="font-size:13px" xml:space="preserve">Dion3</text>
+  <rect x="200" y="148" width="62.8571" height="24" class="f-bar hl"/>
+  <text x="270.857" y="165" class="f-t b" style="font-size:13px" xml:space="preserve">~4×</text>
+  <text x="200" y="206" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Dion3 stacks Gram Newton–Schulz (fewer FLOPs), CuTe DSL</text>
+  <text x="200" y="220" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">symmetric-GEMM kernels, updating a subsample of rows, and batched</text>
+  <text x="200" y="234" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">communication.</text>
+  <text x="20" y="260" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Microsoft Research's measurement on 4 GH200 GPUs. The optimizer step is a small part of a</text>
+  <text x="20" y="274" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">training step at large batch sizes, but at 7B on few GPUs Muon's step is a visible cost; at</text>
+  <text x="20" y="288" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">frontier scale it is what DeepSeek and Moonshot engineered around.</text>
+</svg>

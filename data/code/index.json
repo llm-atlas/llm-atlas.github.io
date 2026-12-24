@@ -1,0 +1,2318 @@
+{
+"transformers": "5.25.0",
+"models": {
+"thinkingmachines/Inkling-2-Mini": [
+"tf-5.25.0-models_inkling2_loop_modeling_inkling2_loop"
+],
+"thinkingmachines/Inkling-2-Small": [
+"tf-5.25.0-models_inkling2_modeling_inkling2"
+],
+"thinkingmachines/Inkling-Small": [
+"tf-5.25.0-models_inkling_modeling_inkling"
+],
+"thinkingmachines/Inkling": [
+"tf-5.25.0-models_inkling_modeling_inkling"
+],
+"mistralai/Devstral-2-123B-Instruct-2512": [
+"tf-5.25.0-models_ministral3_modeling_ministral3"
+],
+"mistralai/Ministral-3-14B-Instruct-2512": [
+"tf-5.25.0-models_mistral3_modeling_mistral3",
+"tf-5.25.0-models_ministral3_modeling_ministral3"
+],
+"mistralai/Mistral-7B-v0.1": [
+"tf-5.25.0-models_mistral_modeling_mistral"
+],
+"mistralai/Mistral-Large-4-1T-A52B": [
+"tf-5.25.0-models_mistral_large4_modeling_mistral_large4"
+],
+"mistralai/Mistral-Large-Instruct-2407": [
+"tf-5.25.0-models_mistral_modeling_mistral"
+],
+"mistralai/Mistral-Medium-3.5-128B": [
+"tf-5.25.0-models_mistral3_modeling_mistral3",
+"tf-5.25.0-models_ministral3_modeling_ministral3"
+],
+"mistralai/Mistral-Small-24B-Base-2501": [
+"tf-5.25.0-models_mistral_modeling_mistral"
+],
+"mistralai/Mistral-Small-4-119B-2603": [
+"tf-5.25.0-models_mistral3_modeling_mistral3",
+"tf-5.25.0-models_mistral4_modeling_mistral4"
+],
+"mistralai/Mixtral-8x22B-v0.1": [
+"tf-5.25.0-models_mixtral_modeling_mixtral"
+],
+"mistralai/Mixtral-8x7B-v0.1": [
+"tf-5.25.0-models_mixtral_modeling_mixtral"
+],
+"MiniMaxAI/MiniMax-M1-80k": [
+"hf-1165ae9d27d8"
+],
+"MiniMaxAI/MiniMax-M2.1": [
+"tf-5.25.0-models_minimax_m2_modeling_minimax_m2",
+"hf-99b170a2911b"
+],
+"MiniMaxAI/MiniMax-M2.5": [
+"tf-5.25.0-models_minimax_m2_modeling_minimax_m2",
+"hf-99b170a2911b"
+],
+"MiniMaxAI/MiniMax-M2.7": [
+"tf-5.25.0-models_minimax_m2_modeling_minimax_m2",
+"hf-99b170a2911b"
+],
+"MiniMaxAI/MiniMax-M2": [
+"tf-5.25.0-models_minimax_m2_modeling_minimax_m2",
+"hf-57124f326f3c"
+],
+"MiniMaxAI/MiniMax-M3.1-Flash": [
+"tf-5.25.0-models_minimax_m3_vl_modeling_minimax_m3_vl"
+],
+"MiniMaxAI/MiniMax-M3": [
+"tf-5.25.0-models_minimax_m3_vl_modeling_minimax_m3_vl"
+],
+"MiniMaxAI/MiniMax-Text-01": [
+"hf-ab1a67af8464"
+],
+"MiniMaxAI/MiniMax-VL-01": [
+"hf-27ba3f3a87c8"
+],
+"Qwen/Qwen2-57B-A14B": [
+"tf-5.25.0-models_qwen2_moe_modeling_qwen2_moe"
+],
+"Qwen/Qwen2-72B": [
+"tf-5.25.0-models_qwen2_modeling_qwen2"
+],
+"Qwen/Qwen2.5-72B": [
+"tf-5.25.0-models_qwen2_modeling_qwen2"
+],
+"Qwen/Qwen2.5-7B": [
+"tf-5.25.0-models_qwen2_modeling_qwen2"
+],
+"Qwen/Qwen3-235B-A22B": [
+"tf-5.25.0-models_qwen3_moe_modeling_qwen3_moe"
+],
+"Qwen/Qwen3-30B-A3B": [
+"tf-5.25.0-models_qwen3_moe_modeling_qwen3_moe"
+],
+"Qwen/Qwen3-32B": [
+"tf-5.25.0-models_qwen3_modeling_qwen3"
+],
+"Qwen/Qwen3-Coder-Next": [
+"tf-5.25.0-models_qwen3_next_modeling_qwen3_next"
+],
+"Qwen/Qwen3-Next-80B-A3B-Instruct": [
+"tf-5.25.0-models_qwen3_next_modeling_qwen3_next"
+],
+"Qwen/Qwen3.5-122B-A10B": [
+"tf-5.25.0-models_qwen3_5_moe_modeling_qwen3_5_moe"
+],
+"Qwen/Qwen3.5-27B": [
+"tf-5.25.0-models_qwen3_5_modeling_qwen3_5"
+],
+"Qwen/Qwen3.5-35B-A3B": [
+"tf-5.25.0-models_qwen3_5_moe_modeling_qwen3_5_moe"
+],
+"Qwen/Qwen3.5-397B-A17B": [
+"tf-5.25.0-models_qwen3_5_moe_modeling_qwen3_5_moe"
+],
+"Qwen/Qwen3.6-27B": [
+"tf-5.25.0-models_qwen3_5_modeling_qwen3_5"
+],
+"Qwen/Qwen3.6-35B-A3B": [
+"tf-5.25.0-models_qwen3_5_moe_modeling_qwen3_5_moe"
+],
+"Qwen/Qwen3.8-2.4T-A95B": [
+"tf-5.25.0-models_qwen3_5_moe_modeling_qwen3_5_moe"
+],
+"Qwen/Qwen3.8-27B": [
+"tf-5.25.0-models_qwen3_5_modeling_qwen3_5"
+],
+"Qwen/Qwen3.8-Flash-Next": [
+"tf-5.25.0-models_qwen4_exp_modeling_qwen4_exp"
+],
+"Amazon-FMR/Ergo": [
+"tf-5.25.0-models_ergo_modeling_ergo"
+],
+"THUDM/glm-4-9b": [
+"hf-1bafd1afe00a"
+],
+"Tele-AI/TeleChat2-115B": [
+"hf-3750705f3ae7"
+],
+"Tele-AI/TeleChat2.5-115B": [
+"hf-59773538fd2c"
+],
+"Tele-AI/TeleChat2.5-35B": [
+"hf-ebace252b5f4"
+],
+"Tele-AI/TeleChat3-36B-Thinking": [
+"hf-3f163255698e"
+],
+"XiaomiMiMo/MiMo-7B-Base": [
+"hf-10c39e48c239",
+"tf-5.25.0-models_qwen2_modeling_qwen2"
+],
+"XiaomiMiMo/MiMo-V2-Flash": [
+"tf-5.25.0-models_mimo_v2_flash_modeling_mimo_v2_flash",
+"hf-534fc26032cc"
+],
+"XiaomiMiMo/MiMo-V2.5-Pro": [
+"hf-b9a2a977cd2a"
+],
+"XiaomiMiMo/MiMo-V2.5": [
+"hf-f3ffc7d8fd4c",
+"tf-5.25.0-models_qwen2_modeling_qwen2"
+],
+"XiaomiMiMo/MiMo-V2.6-Flash-RL": [
+"hf-f3ffc7d8fd4c",
+"tf-5.25.0-models_qwen2_modeling_qwen2"
+],
+"XiaomiMiMo/MiMo-V2.6-Pro-RL": [
+"hf-f3ffc7d8fd4c",
+"tf-5.25.0-models_qwen2_modeling_qwen2"
+],
+"XingChen-AGI/Xing4.0-29B-A4B": [
+"hf-3224854fe695"
+],
+"XingChen-AGI/Xing4.1-Preview": [
+"tf-5.25.0-models_deepseek_v32_modeling_deepseek_v32",
+"hf-eb6d53574206"
+],
+"deepseek-ai/DeepSeek-V2-Lite": [
+"tf-5.25.0-models_deepseek_v2_modeling_deepseek_v2",
+"hf-7d8e52210952"
+],
+"deepseek-ai/DeepSeek-V2": [
+"tf-5.25.0-models_deepseek_v2_modeling_deepseek_v2",
+"hf-82f8aa5e64d5"
+],
+"deepseek-ai/DeepSeek-V3.1": [
+"tf-5.25.0-models_deepseek_v3_modeling_deepseek_v3",
+"hf-eb6d53574206"
+],
+"deepseek-ai/DeepSeek-V3.2-Exp": [
+"tf-5.25.0-models_deepseek_v32_modeling_deepseek_v32"
+],
+"deepseek-ai/DeepSeek-V3.2": [
+"tf-5.25.0-models_deepseek_v32_modeling_deepseek_v32"
+],
+"deepseek-ai/DeepSeek-V3": [
+"tf-5.25.0-models_deepseek_v3_modeling_deepseek_v3",
+"hf-eb6d53574206"
+],
+"deepseek-ai/DeepSeek-V4-Flash": [
+"tf-5.25.0-models_deepseek_v4_modeling_deepseek_v4"
+],
+"deepseek-ai/DeepSeek-V4-Pro": [
+"tf-5.25.0-models_deepseek_v4_modeling_deepseek_v4"
+],
+"deepseek-ai/DeepSeek-V4.1-Flash-1017": [
+"hf-e5decd76fe70",
+"hf-11f35ecbead8"
+],
+"deepseek-ai/DeepSeek-V4.1-Flash": [
+"hf-e5decd76fe70",
+"hf-11f35ecbead8"
+],
+"deepseek-ai/deepseek-moe-16b-base": [
+"hf-c21ae68b8466"
+],
+"google/gemma-2-27b": [
+"tf-5.25.0-models_gemma2_modeling_gemma2"
+],
+"google/gemma-3-27b-pt": [
+"tf-5.25.0-models_gemma3_modeling_gemma3"
+],
+"google/gemma-3n-E4B": [
+"tf-5.25.0-models_gemma3n_modeling_gemma3n"
+],
+"google/gemma-4-26b-a4b": [
+"tf-5.25.0-models_gemma4_modeling_gemma4"
+],
+"google/gemma-4-31b": [
+"tf-5.25.0-models_gemma4_modeling_gemma4"
+],
+"google/gemma-4-E4B": [
+"tf-5.25.0-models_gemma4_modeling_gemma4"
+],
+"google/gemma-7b": [
+"tf-5.25.0-models_gemma_modeling_gemma"
+],
+"ibm-granite/granite-3.0-3b-a800m-instruct": [
+"tf-5.25.0-models_granitemoe_modeling_granitemoe"
+],
+"ibm-granite/granite-3.0-8b-instruct": [
+"tf-5.25.0-models_granite_modeling_granite"
+],
+"ibm-granite/granite-3.1-8b-instruct": [
+"tf-5.25.0-models_granite_modeling_granite"
+],
+"ibm-granite/granite-3.3-8b-instruct": [
+"tf-5.25.0-models_granite_modeling_granite"
+],
+"ibm-granite/granite-4.0-h-small": [
+"tf-5.25.0-models_granitemoehybrid_modeling_granitemoehybrid"
+],
+"ibm-granite/granite-4.0-h-tiny": [
+"tf-5.25.0-models_granitemoehybrid_modeling_granitemoehybrid"
+],
+"ibm-granite/granite-4.0-micro": [
+"tf-5.25.0-models_granitemoehybrid_modeling_granitemoehybrid"
+],
+"ibm-granite/granite-4.1-30b": [
+"tf-5.25.0-models_granite_modeling_granite"
+],
+"ibm-granite/granite-4.1-8b": [
+"tf-5.25.0-models_granite_modeling_granite"
+],
+"ibm-granite/granite-4.2-30b": [
+"tf-5.25.0-models_granite_modeling_granite"
+],
+"ibm-granite/granite-4.2-8b": [
+"tf-5.25.0-models_granite_modeling_granite"
+],
+"inclusionAI/Ling-1T": [
+"hf-2f73b14e5f9f"
+],
+"inclusionAI/Ling-2.5-1T": [
+"hf-2a3f92aa63b8"
+],
+"inclusionAI/Ling-2.6-1T": [
+"hf-dab85f840f65"
+],
+"inclusionAI/Ling-2.6-flash": [
+"hf-04afe1bace33"
+],
+"inclusionAI/Ling-3.0-flash": [
+"tf-5.25.0-models_bailing_hybrid_modeling_bailing_hybrid",
+"hf-8e6253ad3de0"
+],
+"inclusionAI/Ling-3.0-tiny": [
+"tf-5.25.0-models_bailing_hybrid_modeling_bailing_hybrid",
+"hf-c2509bf7ac58"
+],
+"inclusionAI/Ling-3.1-flash": [
+"tf-5.25.0-models_bailing_hybrid_modeling_bailing_hybrid",
+"hf-0825ff7b97b4"
+],
+"inclusionAI/Ling-3.2-air": [
+"tf-5.25.0-models_bailing_hybrid_modeling_bailing_hybrid",
+"hf-5d86ace91747"
+],
+"inclusionAI/Ling-flash-2.0": [
+"hf-2f73b14e5f9f"
+],
+"inclusionAI/Ling-lite-1.5": [
+"hf-b62643a77592"
+],
+"inclusionAI/Ling-lite": [
+"hf-38ff07ed3d31"
+],
+"inclusionAI/Ling-mini-2.0": [
+"hf-2f73b14e5f9f"
+],
+"inclusionAI/Ling-plus": [
+"hf-8611dc5a560e"
+],
+"inclusionAI/Ring-flash-linear-2.0": [
+"hf-2cef3cc648d3"
+],
+"meituan-longcat/LongCat-2.0": [],
+"meituan-longcat/LongCat-2.5": [],
+"meituan-longcat/LongCat-Flash-Chat": [
+"tf-5.25.0-models_longcat_flash_modeling_longcat_flash",
+"hf-4466b5869b9c"
+],
+"meituan-longcat/LongCat-Flash-Lite": [
+"hf-d75c6bfc20a1",
+"tf-5.25.0-models_longcat_flash_modeling_longcat_flash"
+],
+"meituan-longcat/LongCat-Flash-Thinking": [
+"tf-5.25.0-models_longcat_flash_modeling_longcat_flash",
+"hf-3766ad74847d"
+],
+"meta-llama/Llama-2-70b-hf": [
+"tf-5.25.0-models_llama_modeling_llama"
+],
+"meta-llama/Llama-2-7b-hf": [
+"tf-5.25.0-models_llama_modeling_llama"
+],
+"meta-llama/Llama-3.1-405B": [
+"tf-5.25.0-models_llama_modeling_llama"
+],
+"meta-llama/Llama-3.1-70B": [
+"tf-5.25.0-models_llama_modeling_llama"
+],
+"meta-llama/Llama-3.1-8B": [
+"tf-5.25.0-models_llama_modeling_llama"
+],
+"meta-llama/Llama-4-Maverick-17B-128E-Instruct": [
+"tf-5.25.0-models_llama4_modeling_llama4"
+],
+"meta-llama/Llama-4-Scout-17B-16E": [
+"tf-5.25.0-models_llama4_modeling_llama4"
+],
+"meta-llama/Meta-Llama-3-8B": [
+"tf-5.25.0-models_llama_modeling_llama"
+],
+"meta-models/Muse-Glimmer-30B": [
+"tf-5.25.0-models_muse_glimmer_modeling_muse_glimmer"
+],
+"meta-models/Muse-Spark-Open-816B-A42B": [
+"tf-5.25.0-models_muse_spark_modeling_muse_spark"
+],
+"moonshotai/Kimi-K2-Instruct": [
+"tf-5.25.0-models_deepseek_v3_modeling_deepseek_v3",
+"hf-ce753fc9076c"
+],
+"moonshotai/Kimi-K2-Thinking": [
+"tf-5.25.0-models_deepseek_v3_modeling_deepseek_v3",
+"hf-ce753fc9076c"
+],
+"moonshotai/Kimi-K2.5": [
+"hf-ef28f469e7cb",
+"hf-1fd8d198ff6a"
+],
+"moonshotai/Kimi-K2.6": [
+"hf-ef28f469e7cb",
+"hf-1fd8d198ff6a"
+],
+"moonshotai/Kimi-K3.1-Pro": [
+"tf-5.25.0-models_kimi_linear_modeling_kimi_linear",
+"hf-b9171c96726e",
+"hf-9e3564c70ac2"
+],
+"moonshotai/Kimi-K3": [
+"tf-5.25.0-models_kimi_linear_modeling_kimi_linear",
+"hf-b9171c96726e",
+"hf-9e3564c70ac2"
+],
+"moonshotai/Kimi-Linear-48B-A3B-Instruct": [
+"tf-5.25.0-models_kimi_linear_modeling_kimi_linear",
+"hf-d79b365e3737"
+],
+"moonshotai/Moonlight-16B-A3B": [
+"tf-5.25.0-models_deepseek_v3_modeling_deepseek_v3",
+"hf-d213ef2ad5e8"
+],
+"nvidia/Llama-3_1-Nemotron-Ultra-253B-v1": [
+"hf-a167bd8e3fef"
+],
+"nvidia/Llama-3_3-Nemotron-Super-49B-v1_5": [
+"hf-a167bd8e3fef"
+],
+"nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16": [
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h",
+"hf-4d353ce6e8f4"
+],
+"nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16": [
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h",
+"hf-e1cb5fc02e88"
+],
+"nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": [
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h"
+],
+"nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16": [
+"tf-5.25.0-models_nemotron_h_omni_modeling_nemotron_h_omni",
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h",
+"hf-c1cb3459c204",
+"hf-e1cb5fc02e88",
+"hf-e81a7a97ce55"
+],
+"nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": [
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h"
+],
+"nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": [
+"tf-5.25.0-models_nemotron_h_omni_modeling_nemotron_h_omni",
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h",
+"hf-5c2ebc4f9326"
+],
+"nvidia/NVIDIA-Nemotron-Nano-12B-v2-Base": [
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h",
+"hf-8fed3b30c627"
+],
+"nvidia/NVIDIA-Nemotron-Nano-9B-v2": [
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h",
+"hf-9c831864760a"
+],
+"nvidia/Nemotron-H-56B-Base-8K": [
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h",
+"hf-d2576e4ac610"
+],
+"nvidia/Nemotron-H-8B-Base-8K": [
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h",
+"hf-d2576e4ac610"
+],
+"openai/gpt-oss-120b": [
+"tf-5.25.0-models_gpt_oss_modeling_gpt_oss"
+],
+"openai/gpt-oss-20b": [
+"tf-5.25.0-models_gpt_oss_modeling_gpt_oss"
+],
+"stepfun-ai/Step-3.5-Flash": [
+"hf-b17c4483f30b"
+],
+"stepfun-ai/Step-3.7-Flash": [
+"tf-5.25.0-models_step3p7_modeling_step3p7",
+"hf-e95bc19e9ea3"
+],
+"stepfun-ai/Step-5-Preview": [
+"hf-330a16687891"
+],
+"stepfun-ai/step3": [
+"hf-6b2068941a42"
+],
+"tencent/Hunyuan-7B-Instruct": [
+"tf-5.25.0-models_hunyuan_v1_dense_modeling_hunyuan_v1_dense"
+],
+"tencent/Hunyuan-A13B-Instruct": [
+"tf-5.25.0-models_hunyuan_v1_moe_modeling_hunyuan_v1_moe"
+],
+"tencent/Hy3": [
+"tf-5.25.0-models_hy_v3_modeling_hy_v3"
+],
+"tencent/Hy4-flash": [
+"tf-5.25.0-models_hy_v4_vl_modeling_hy_v4_vl",
+"tf-5.25.0-models_hy_v4_modeling_hy_v4"
+],
+"tencent/Hy4": [
+"tf-5.25.0-models_hy_v4_vl_modeling_hy_v4_vl",
+"tf-5.25.0-models_hy_v4_modeling_hy_v4"
+],
+"tencent/Tencent-Hunyuan-Large": [
+"hf-6fb20727fed8"
+],
+"xai-org/grok-2": [],
+"zai-org/GLM-4.5-Air": [
+"tf-5.25.0-models_glm4_moe_modeling_glm4_moe"
+],
+"zai-org/GLM-4.5": [
+"tf-5.25.0-models_glm4_moe_modeling_glm4_moe"
+],
+"zai-org/GLM-4.6": [
+"tf-5.25.0-models_glm4_moe_modeling_glm4_moe"
+],
+"zai-org/GLM-4.7": [
+"tf-5.25.0-models_glm4_moe_modeling_glm4_moe"
+],
+"zai-org/GLM-5.1": [
+"tf-5.25.0-models_glm_moe_dsa_modeling_glm_moe_dsa"
+],
+"zai-org/GLM-5.2": [
+"tf-5.25.0-models_glm_moe_dsa_modeling_glm_moe_dsa"
+],
+"zai-org/GLM-5.3-Flash": [
+"tf-5.25.0-models_glm5_next_modeling_glm5_next"
+],
+"zai-org/GLM-5.3": [
+"tf-5.25.0-models_glm_moe_dsa_modeling_glm_moe_dsa"
+],
+"zai-org/GLM-5": [
+"tf-5.25.0-models_glm_moe_dsa_modeling_glm_moe_dsa"
+]
+},
+"borrowed": {
+"moonshotai/Kimi-K3.1-Pro": "moonshotai/Kimi-K3",
+"tencent/Hy4-flash": "tencent/Hy4"
+},
+"sources": {
+"tf-5.25.0-models_inkling2_loop_modeling_inkling2_loop": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/inkling2_loop/modeling_inkling2_loop.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"attn_output_gate",
+"attn_residual",
+"layer_scale",
+"loop_message",
+"mha",
+"moe",
+"rel_pos_bias",
+"rmsnorm",
+"short_conv"
+],
+"models": [
+"thinkingmachines/Inkling-2-Mini"
+]
+},
+"tf-5.25.0-models_inkling2_modeling_inkling2": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/inkling2/modeling_inkling2.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"attn_output_gate",
+"attn_residual",
+"layer_scale",
+"mha",
+"moe",
+"rel_pos_bias",
+"rmsnorm",
+"short_conv"
+],
+"models": [
+"thinkingmachines/Inkling-2-Small"
+]
+},
+"tf-5.25.0-models_inkling_modeling_inkling": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/inkling/modeling_inkling.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"moe",
+"qk_norm",
+"rel_pos_bias",
+"rmsnorm",
+"short_conv"
+],
+"models": [
+"thinkingmachines/Inkling-Small",
+"thinkingmachines/Inkling"
+]
+},
+"tf-5.25.0-models_hy_v4_vl_modeling_hy_v4_vl": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/hy_v4_vl/modeling_hy_v4_vl.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"attn_output_gate",
+"dense_ffn",
+"dsa_indexer",
+"hyper_connection",
+"mha",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"tencent/Hy4-flash",
+"tencent/Hy4"
+]
+},
+"tf-5.25.0-models_mistral4_modeling_mistral4": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/mistral4/modeling_mistral4.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"mistralai/Mistral-Small-4-119B-2603"
+]
+},
+"tf-5.25.0-models_muse_glimmer_modeling_muse_glimmer": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/muse_glimmer/modeling_muse_glimmer.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"meta-models/Muse-Glimmer-30B"
+]
+},
+"hf-dab85f840f65": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-2.6-1T @ 653026b",
+"file": "modeling_bailing_moe_v2_5.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"lightning_attention",
+"mla",
+"moe",
+"mtp_input",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-2.6-1T"
+]
+},
+"hf-5d86ace91747": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-3.2-air @ ff09948",
+"file": "modeling_bailing_moe_v3_vl.py",
+"blocks": [
+"attn_output_gate",
+"dense_ffn",
+"kda",
+"mha",
+"mla",
+"moe",
+"mtp_input",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-3.2-air"
+]
+},
+"tf-5.25.0-models_qwen3_5_modeling_qwen3_5": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/qwen3_5/modeling_qwen3_5.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"gated_deltanet",
+"mha",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"Qwen/Qwen3.5-27B",
+"Qwen/Qwen3.6-27B",
+"Qwen/Qwen3.8-27B"
+]
+},
+"hf-d213ef2ad5e8": {
+"kind": "vendor",
+"label": "moonshotai/Moonlight-16B-A3B @ 476b36a",
+"file": "modeling_deepseek.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"moonshotai/Moonlight-16B-A3B"
+]
+},
+"tf-5.25.0-models_step3p7_modeling_step3p7": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/step3p7/modeling_step3p7.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"layer_scale",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"stepfun-ai/Step-3.7-Flash"
+]
+},
+"tf-5.25.0-models_qwen2_modeling_qwen2": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/qwen2/modeling_qwen2.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"Qwen/Qwen2-72B",
+"Qwen/Qwen2.5-72B",
+"Qwen/Qwen2.5-7B",
+"XiaomiMiMo/MiMo-7B-Base",
+"XiaomiMiMo/MiMo-V2.5",
+"XiaomiMiMo/MiMo-V2.6-Flash-RL",
+"XiaomiMiMo/MiMo-V2.6-Pro-RL"
+]
+},
+"hf-a167bd8e3fef": {
+"kind": "vendor",
+"label": "nvidia/Llama-3_1-Nemotron-Ultra-253B-v1 @ 5b47def",
+"file": "modeling_decilm.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"nvidia/Llama-3_1-Nemotron-Ultra-253B-v1",
+"nvidia/Llama-3_3-Nemotron-Super-49B-v1_5"
+]
+},
+"tf-5.25.0-models_hunyuan_v1_dense_modeling_hunyuan_v1_dense": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/hunyuan_v1_dense/modeling_hunyuan_v1_dense.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"tencent/Hunyuan-7B-Instruct"
+]
+},
+"tf-5.25.0-models_hunyuan_v1_moe_modeling_hunyuan_v1_moe": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/hunyuan_v1_moe/modeling_hunyuan_v1_moe.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"tencent/Hunyuan-A13B-Instruct"
+]
+},
+"tf-5.25.0-models_qwen3_next_modeling_qwen3_next": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/qwen3_next/modeling_qwen3_next.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"gated_deltanet",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"Qwen/Qwen3-Coder-Next",
+"Qwen/Qwen3-Next-80B-A3B-Instruct"
+]
+},
+"hf-2cef3cc648d3": {
+"kind": "vendor",
+"label": "inclusionAI/Ring-flash-linear-2.0 @ 82b3541",
+"file": "modeling_bailing_moe_linear_v2.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"lightning_attention",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ring-flash-linear-2.0"
+]
+},
+"tf-5.25.0-models_glm5_next_modeling_glm5_next": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/glm5_next/modeling_glm5_next.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"dsa_indexer",
+"hyper_connection",
+"mha",
+"mla",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"zai-org/GLM-5.3-Flash"
+]
+},
+"hf-6b2068941a42": {
+"kind": "vendor",
+"label": "stepfun-ai/step3 @ e2d67fc",
+"file": "modeling_step3.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mfa",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"stepfun-ai/step3"
+]
+},
+"tf-5.25.0-models_longcat_flash_modeling_longcat_flash": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/longcat_flash/modeling_longcat_flash.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mla",
+"rmsnorm",
+"zc_moe"
+],
+"models": [
+"meituan-longcat/LongCat-Flash-Chat",
+"meituan-longcat/LongCat-Flash-Lite",
+"meituan-longcat/LongCat-Flash-Thinking"
+]
+},
+"tf-5.25.0-models_qwen3_5_moe_modeling_qwen3_5_moe": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/qwen3_5_moe/modeling_qwen3_5_moe.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"gated_deltanet",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"Qwen/Qwen3.5-122B-A10B",
+"Qwen/Qwen3.5-35B-A3B",
+"Qwen/Qwen3.5-397B-A17B",
+"Qwen/Qwen3.6-35B-A3B",
+"Qwen/Qwen3.8-2.4T-A95B"
+]
+},
+"hf-3766ad74847d": {
+"kind": "vendor",
+"label": "meituan-longcat/LongCat-Flash-Thinking @ 7c9aad1",
+"file": "modeling_longcat_flash.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mla",
+"rmsnorm",
+"zc_moe"
+],
+"models": [
+"meituan-longcat/LongCat-Flash-Thinking"
+]
+},
+"hf-c21ae68b8466": {
+"kind": "vendor",
+"label": "deepseek-ai/deepseek-moe-16b-base @ 521d2bc",
+"file": "modeling_deepseek.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"deepseek-ai/deepseek-moe-16b-base"
+]
+},
+"tf-5.25.0-models_llama_modeling_llama": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/llama/modeling_llama.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"meta-llama/Llama-2-70b-hf",
+"meta-llama/Llama-2-7b-hf",
+"meta-llama/Llama-3.1-405B",
+"meta-llama/Llama-3.1-70B",
+"meta-llama/Llama-3.1-8B",
+"meta-llama/Meta-Llama-3-8B"
+]
+},
+"hf-b17c4483f30b": {
+"kind": "vendor",
+"label": "stepfun-ai/Step-3.5-Flash @ ab446a3",
+"file": "modeling_step3p5.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"stepfun-ai/Step-3.5-Flash"
+]
+},
+"hf-11f35ecbead8": {
+"kind": "vendor",
+"label": "deepseek-ai/DeepSeek-V4.1-Flash-1017 @ 08c8657",
+"file": "inference/engram.py",
+"blocks": [
+"engram"
+],
+"models": [
+"deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"deepseek-ai/DeepSeek-V4.1-Flash"
+]
+},
+"hf-c2509bf7ac58": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-3.0-tiny @ 9a98e35",
+"file": "modeling_bailing_moe_v3.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"kda",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-3.0-tiny"
+]
+},
+"hf-99b170a2911b": {
+"kind": "vendor",
+"label": "MiniMaxAI/MiniMax-M2.1 @ 369ab97",
+"file": "modeling_minimax_m2.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"MiniMaxAI/MiniMax-M2.1",
+"MiniMaxAI/MiniMax-M2.5",
+"MiniMaxAI/MiniMax-M2.7"
+]
+},
+"hf-ebace252b5f4": {
+"kind": "vendor",
+"label": "Tele-AI/TeleChat2.5-35B @ 4332488",
+"file": "modeling_telechat2.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"Tele-AI/TeleChat2.5-35B"
+]
+},
+"tf-5.25.0-models_deepseek_v4_modeling_deepseek_v4": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/deepseek_v4/modeling_deepseek_v4.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"csa_compressor",
+"ds4_attention",
+"dsa_indexer",
+"hyper_connection",
+"moe",
+"rmsnorm"
+],
+"models": [
+"deepseek-ai/DeepSeek-V4-Flash",
+"deepseek-ai/DeepSeek-V4-Pro"
+]
+},
+"tf-5.25.0-models_nemotron_h_omni_modeling_nemotron_h_omni": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/nemotron_h_omni/modeling_nemotron_h_omni.py",
+"blocks": [
+"rmsnorm"
+],
+"models": [
+"nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16",
+"nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+]
+},
+"hf-4d353ce6e8f4": {
+"kind": "vendor",
+"label": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16 @ bf77c31",
+"file": "modeling_nemotron_h.py",
+"blocks": [
+"_layer",
+"mamba2",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
+]
+},
+"tf-5.25.0-models_qwen2_moe_modeling_qwen2_moe": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/qwen2_moe/modeling_qwen2_moe.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"Qwen/Qwen2-57B-A14B"
+]
+},
+"hf-e1cb5fc02e88": {
+"kind": "vendor",
+"label": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16 @ 2dc98e2",
+"file": "modeling_nemotron_h.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"latent_moe",
+"mamba2",
+"mha",
+"rmsnorm"
+],
+"models": [
+"nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
+"nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16"
+]
+},
+"tf-5.25.0-models_gemma2_modeling_gemma2": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/gemma2/modeling_gemma2.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"google/gemma-2-27b"
+]
+},
+"tf-5.25.0-models_hy_v4_modeling_hy_v4": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/hy_v4/modeling_hy_v4.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"attn_output_gate",
+"dense_ffn",
+"dsa_indexer",
+"hyper_connection",
+"mha",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"tencent/Hy4-flash",
+"tencent/Hy4"
+]
+},
+"hf-3f163255698e": {
+"kind": "vendor",
+"label": "Tele-AI/TeleChat3-36B-Thinking @ 390dc41",
+"file": "modeling_telechat3.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"Tele-AI/TeleChat3-36B-Thinking"
+]
+},
+"hf-59773538fd2c": {
+"kind": "vendor",
+"label": "Tele-AI/TeleChat2.5-115B @ 915138c",
+"file": "modeling_telechat2.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"Tele-AI/TeleChat2.5-115B"
+]
+},
+"tf-5.25.0-models_granitemoehybrid_modeling_granitemoehybrid": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/granitemoehybrid/modeling_granitemoehybrid.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mamba2",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"ibm-granite/granite-4.0-h-small",
+"ibm-granite/granite-4.0-h-tiny",
+"ibm-granite/granite-4.0-micro"
+]
+},
+"tf-5.25.0-models_granite_modeling_granite": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/granite/modeling_granite.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"ibm-granite/granite-3.0-8b-instruct",
+"ibm-granite/granite-3.1-8b-instruct",
+"ibm-granite/granite-3.3-8b-instruct",
+"ibm-granite/granite-4.1-30b",
+"ibm-granite/granite-4.1-8b",
+"ibm-granite/granite-4.2-30b",
+"ibm-granite/granite-4.2-8b"
+]
+},
+"hf-4466b5869b9c": {
+"kind": "vendor",
+"label": "meituan-longcat/LongCat-Flash-Chat @ f0b8e8d",
+"file": "modeling_longcat_flash.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mla",
+"rmsnorm",
+"zc_moe"
+],
+"models": [
+"meituan-longcat/LongCat-Flash-Chat"
+]
+},
+"tf-5.25.0-models_llama4_modeling_llama4": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/llama4/modeling_llama4.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+"meta-llama/Llama-4-Scout-17B-16E"
+]
+},
+"hf-1fd8d198ff6a": {
+"kind": "vendor",
+"label": "moonshotai/Kimi-K2.5 @ 94b44e5",
+"file": "modeling_deepseek.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"moonshotai/Kimi-K2.5",
+"moonshotai/Kimi-K2.6"
+]
+},
+"hf-e81a7a97ce55": {
+"kind": "vendor",
+"label": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16 @ e09a4ce",
+"file": "modeling_nemotron_h_puzzle.py",
+"blocks": [
+"_layer"
+],
+"models": [
+"nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16"
+]
+},
+"hf-d2576e4ac610": {
+"kind": "vendor",
+"label": "nvidia/Nemotron-H-56B-Base-8K @ 1fb0949",
+"file": "modeling_nemotron_h.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mamba2",
+"mha",
+"rmsnorm"
+],
+"models": [
+"nvidia/Nemotron-H-56B-Base-8K",
+"nvidia/Nemotron-H-8B-Base-8K"
+]
+},
+"hf-38ff07ed3d31": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-lite @ d80333a",
+"file": "modeling_bailing_moe.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-lite"
+]
+},
+"tf-5.25.0-models_qwen4_exp_modeling_qwen4_exp": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/qwen4_exp/modeling_qwen4_exp.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"dsa_indexer",
+"gated_deltanet",
+"hyper_connection",
+"mha",
+"moe",
+"ngram_injection",
+"qk_norm",
+"qsa_indexer",
+"rmsnorm"
+],
+"models": [
+"Qwen/Qwen3.8-Flash-Next"
+]
+},
+"tf-5.25.0-models_bailing_hybrid_modeling_bailing_hybrid": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/bailing_hybrid/modeling_bailing_hybrid.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"kda",
+"mha",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-3.0-flash",
+"inclusionAI/Ling-3.0-tiny",
+"inclusionAI/Ling-3.1-flash",
+"inclusionAI/Ling-3.2-air"
+]
+},
+"hf-3224854fe695": {
+"kind": "vendor",
+"label": "XingChen-AGI/Xing4.0-29B-A4B @ 5da6948",
+"file": "modeling_xing4_0.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"hyper_connection",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"XingChen-AGI/Xing4.0-29B-A4B"
+]
+},
+"hf-e95bc19e9ea3": {
+"kind": "vendor",
+"label": "stepfun-ai/Step-3.7-Flash @ 5f62440",
+"file": "modeling_step3p7.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"layer_scale",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"stepfun-ai/Step-3.7-Flash"
+]
+},
+"tf-5.25.0-models_nemotron_h_modeling_nemotron_h": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/nemotron_h/modeling_nemotron_h.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"latent_moe",
+"mamba2",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+"nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
+"nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+"nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16",
+"nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+"nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+"nvidia/NVIDIA-Nemotron-Nano-12B-v2-Base",
+"nvidia/NVIDIA-Nemotron-Nano-9B-v2",
+"nvidia/Nemotron-H-56B-Base-8K",
+"nvidia/Nemotron-H-8B-Base-8K"
+]
+},
+"hf-7d8e52210952": {
+"kind": "vendor",
+"label": "deepseek-ai/DeepSeek-V2-Lite @ 604d566",
+"file": "modeling_deepseek.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"deepseek-ai/DeepSeek-V2-Lite"
+]
+},
+"tf-5.25.0-models_gemma3n_modeling_gemma3n": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/gemma3n/modeling_gemma3n.py",
+"blocks": [
+"_layer",
+"altup",
+"dense_ffn",
+"laurel",
+"mha",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"google/gemma-3n-E4B"
+]
+},
+"hf-2f73b14e5f9f": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-1T @ 9fd8c40",
+"file": "modeling_bailing_moe_v2.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-1T",
+"inclusionAI/Ling-flash-2.0",
+"inclusionAI/Ling-mini-2.0"
+]
+},
+"hf-ce753fc9076c": {
+"kind": "vendor",
+"label": "moonshotai/Kimi-K2-Instruct @ fd1984e",
+"file": "modeling_deepseek.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"moonshotai/Kimi-K2-Instruct",
+"moonshotai/Kimi-K2-Thinking"
+]
+},
+"tf-5.25.0-models_kimi_linear_modeling_kimi_linear": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/kimi_linear/modeling_kimi_linear.py",
+"blocks": [
+"_layer",
+"attn_residual",
+"dense_ffn",
+"kda",
+"latent_moe",
+"moe",
+"rmsnorm"
+],
+"models": [
+"moonshotai/Kimi-K3.1-Pro",
+"moonshotai/Kimi-K3",
+"moonshotai/Kimi-Linear-48B-A3B-Instruct"
+]
+},
+"tf-5.25.0-models_ministral3_modeling_ministral3": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/ministral3/modeling_ministral3.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"mistralai/Devstral-2-123B-Instruct-2512",
+"mistralai/Ministral-3-14B-Instruct-2512",
+"mistralai/Mistral-Medium-3.5-128B"
+]
+},
+"hf-b62643a77592": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-lite-1.5 @ ef1ac33",
+"file": "modeling_bailing_moe.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-lite-1.5"
+]
+},
+"tf-5.25.0-models_mistral_modeling_mistral": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/mistral/modeling_mistral.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"mistralai/Mistral-7B-v0.1",
+"mistralai/Mistral-Large-Instruct-2407",
+"mistralai/Mistral-Small-24B-Base-2501"
+]
+},
+"tf-5.25.0-models_deepseek_v3_modeling_deepseek_v3": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/deepseek_v3/modeling_deepseek_v3.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"deepseek-ai/DeepSeek-V3.1",
+"deepseek-ai/DeepSeek-V3",
+"moonshotai/Kimi-K2-Instruct",
+"moonshotai/Kimi-K2-Thinking",
+"moonshotai/Moonlight-16B-A3B"
+]
+},
+"tf-5.25.0-models_ergo_modeling_ergo": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/ergo/modeling_ergo.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"layer_scale",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"Amazon-FMR/Ergo"
+]
+},
+"tf-5.25.0-models_mistral3_modeling_mistral3": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/mistral3/modeling_mistral3.py",
+"blocks": [
+"rmsnorm"
+],
+"models": [
+"mistralai/Ministral-3-14B-Instruct-2512",
+"mistralai/Mistral-Medium-3.5-128B",
+"mistralai/Mistral-Small-4-119B-2603"
+]
+},
+"hf-3750705f3ae7": {
+"kind": "vendor",
+"label": "Tele-AI/TeleChat2-115B @ 8be654f",
+"file": "modeling_telechat.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"Tele-AI/TeleChat2-115B"
+]
+},
+"tf-5.25.0-models_gpt_oss_modeling_gpt_oss": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/gpt_oss/modeling_gpt_oss.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"openai/gpt-oss-120b",
+"openai/gpt-oss-20b"
+]
+},
+"hf-8fed3b30c627": {
+"kind": "vendor",
+"label": "nvidia/NVIDIA-Nemotron-Nano-12B-v2-Base @ 78dc93a",
+"file": "modeling_nemotron_h.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mamba2",
+"mha",
+"rmsnorm"
+],
+"models": [
+"nvidia/NVIDIA-Nemotron-Nano-12B-v2-Base"
+]
+},
+"hf-d75c6bfc20a1": {
+"kind": "vendor",
+"label": "meituan-longcat/LongCat-Flash-Lite @ b62b688",
+"file": "modeling_longcat_ngram.py",
+"blocks": [
+"ngram_embedding"
+],
+"models": [
+"meituan-longcat/LongCat-Flash-Lite"
+]
+},
+"hf-330a16687891": {
+"kind": "vendor",
+"label": "stepfun-ai/Step-5-Preview @ 364b3b0",
+"file": "inference/model.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"layer_scale",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm",
+"scalable_softmax"
+],
+"models": [
+"stepfun-ai/Step-5-Preview"
+]
+},
+"tf-5.25.0-models_gemma_modeling_gemma": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/gemma/modeling_gemma.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"google/gemma-7b"
+]
+},
+"tf-5.25.0-models_deepseek_v32_modeling_deepseek_v32": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/deepseek_v32/modeling_deepseek_v32.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"dsa_indexer",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"XingChen-AGI/Xing4.1-Preview",
+"deepseek-ai/DeepSeek-V3.2-Exp",
+"deepseek-ai/DeepSeek-V3.2"
+]
+},
+"tf-5.25.0-models_qwen3_modeling_qwen3": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/qwen3/modeling_qwen3.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"Qwen/Qwen3-32B"
+]
+},
+"hf-b9a2a977cd2a": {
+"kind": "vendor",
+"label": "XiaomiMiMo/MiMo-V2.5-Pro @ c3b82a1",
+"file": "modeling_mimo_v2.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"dense_ffn",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"XiaomiMiMo/MiMo-V2.5-Pro"
+]
+},
+"hf-f3ffc7d8fd4c": {
+"kind": "vendor",
+"label": "XiaomiMiMo/MiMo-V2.5 @ e810e49",
+"file": "modeling_mimo_v2.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"dense_ffn",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"XiaomiMiMo/MiMo-V2.5",
+"XiaomiMiMo/MiMo-V2.6-Flash-RL",
+"XiaomiMiMo/MiMo-V2.6-Pro-RL"
+]
+},
+"tf-5.25.0-models_gemma3_modeling_gemma3": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/gemma3/modeling_gemma3.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"google/gemma-3-27b-pt"
+]
+},
+"hf-57124f326f3c": {
+"kind": "vendor",
+"label": "MiniMaxAI/MiniMax-M2 @ 2a61046",
+"file": "modeling_minimax_m2.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"MiniMaxAI/MiniMax-M2"
+]
+},
+"tf-5.25.0-models_deepseek_v2_modeling_deepseek_v2": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/deepseek_v2/modeling_deepseek_v2.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"deepseek-ai/DeepSeek-V2-Lite",
+"deepseek-ai/DeepSeek-V2"
+]
+},
+"hf-9e3564c70ac2": {
+"kind": "vendor",
+"label": "moonshotai/Kimi-K3 @ 0352df4",
+"file": "modeling_kimi_linear.py",
+"blocks": [
+"_layer",
+"attn_residual",
+"dense_ffn",
+"kda",
+"latent_moe",
+"mha",
+"mla",
+"rmsnorm"
+],
+"models": [
+"moonshotai/Kimi-K3.1-Pro",
+"moonshotai/Kimi-K3"
+]
+},
+"tf-5.25.0-models_gemma4_modeling_gemma4": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/gemma4/modeling_gemma4.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"layer_scale",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"google/gemma-4-26b-a4b",
+"google/gemma-4-31b",
+"google/gemma-4-E4B"
+]
+},
+"hf-ab1a67af8464": {
+"kind": "vendor",
+"label": "MiniMaxAI/MiniMax-Text-01 @ a7351bf",
+"file": "modeling_minimax_text_01.py",
+"blocks": [
+"_layer",
+"lightning_attention",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"MiniMaxAI/MiniMax-Text-01"
+]
+},
+"hf-8e6253ad3de0": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-3.0-flash @ fcc60a5",
+"file": "modeling_bailing_moe_v3.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"kda",
+"mla",
+"moe",
+"mtp_input",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-3.0-flash"
+]
+},
+"hf-9c831864760a": {
+"kind": "vendor",
+"label": "nvidia/NVIDIA-Nemotron-Nano-9B-v2 @ 6533e8d",
+"file": "modeling_nemotron_h.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mamba2",
+"mha",
+"rmsnorm"
+],
+"models": [
+"nvidia/NVIDIA-Nemotron-Nano-9B-v2"
+]
+},
+"tf-5.25.0-models_muse_spark_modeling_muse_spark": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/muse_spark/modeling_muse_spark.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"latent_moe",
+"mha",
+"residual_gate",
+"rmsnorm"
+],
+"models": [
+"meta-models/Muse-Spark-Open-816B-A42B"
+]
+},
+"tf-5.25.0-models_mimo_v2_flash_modeling_mimo_v2_flash": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/mimo_v2_flash/modeling_mimo_v2_flash.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"dense_ffn",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"XiaomiMiMo/MiMo-V2-Flash"
+]
+},
+"hf-27ba3f3a87c8": {
+"kind": "vendor",
+"label": "MiniMaxAI/MiniMax-VL-01 @ 308b799",
+"file": "modeling_minimax_text_01.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"lightning_attention",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"MiniMaxAI/MiniMax-VL-01"
+]
+},
+"hf-0825ff7b97b4": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-3.1-flash @ c252f78",
+"file": "modeling_bailing_moe_v3.py",
+"blocks": [
+"_layer",
+"attn_output_gate",
+"dense_ffn",
+"kda",
+"mla",
+"moe",
+"mtp_input",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-3.1-flash"
+]
+},
+"tf-5.25.0-models_glm4_moe_modeling_glm4_moe": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/glm4_moe/modeling_glm4_moe.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"zai-org/GLM-4.5-Air",
+"zai-org/GLM-4.5",
+"zai-org/GLM-4.6",
+"zai-org/GLM-4.7"
+]
+},
+"hf-6fb20727fed8": {
+"kind": "vendor",
+"label": "tencent/Tencent-Hunyuan-Large @ 023bb21",
+"file": "Hunyuan-A52B-Instruct-FP8/modeling_hunyuan.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"tencent/Tencent-Hunyuan-Large"
+]
+},
+"hf-e5decd76fe70": {
+"kind": "vendor",
+"label": "deepseek-ai/DeepSeek-V4.1-Flash-1017 @ 08c8657",
+"file": "inference/model.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"csa_compressor",
+"ds4_attention",
+"dsa_indexer",
+"engram",
+"hyper_connection",
+"mha",
+"moe",
+"mtp_input",
+"rmsnorm"
+],
+"models": [
+"deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"deepseek-ai/DeepSeek-V4.1-Flash"
+]
+},
+"hf-2a3f92aa63b8": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-2.5-1T @ 9c9d569",
+"file": "modeling_bailing_moe_v2_5.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"lightning_attention",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-2.5-1T"
+]
+},
+"hf-b9171c96726e": {
+"kind": "vendor",
+"label": "moonshotai/Kimi-K3 @ 0352df4",
+"file": "modeling_kimi_k3.py",
+"blocks": [
+"_layer",
+"attn_residual",
+"dense_ffn"
+],
+"models": [
+"moonshotai/Kimi-K3.1-Pro",
+"moonshotai/Kimi-K3"
+]
+},
+"hf-10c39e48c239": {
+"kind": "vendor",
+"label": "XiaomiMiMo/MiMo-7B-Base @ c47ff18",
+"file": "modeling_mimo.py",
+"blocks": [
+"mtp_input"
+],
+"models": [
+"XiaomiMiMo/MiMo-7B-Base"
+]
+},
+"hf-04afe1bace33": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-2.6-flash @ 89f8441",
+"file": "modeling_bailing_moe_v2_5.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"lightning_attention",
+"mla",
+"moe",
+"mtp_input",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-2.6-flash"
+]
+},
+"hf-1165ae9d27d8": {
+"kind": "vendor",
+"label": "MiniMaxAI/MiniMax-M1-80k @ 8d1494b",
+"file": "modeling_minimax_m1.py",
+"blocks": [
+"_layer",
+"lightning_attention",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"MiniMaxAI/MiniMax-M1-80k"
+]
+},
+"tf-5.25.0-models_minimax_m2_modeling_minimax_m2": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/minimax_m2/modeling_minimax_m2.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"MiniMaxAI/MiniMax-M2.1",
+"MiniMaxAI/MiniMax-M2.5",
+"MiniMaxAI/MiniMax-M2.7",
+"MiniMaxAI/MiniMax-M2"
+]
+},
+"tf-5.25.0-models_minimax_m3_vl_modeling_minimax_m3_vl": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/minimax_m3_vl/modeling_minimax_m3_vl.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"moe",
+"msa_indexer",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"MiniMaxAI/MiniMax-M3.1-Flash",
+"MiniMaxAI/MiniMax-M3"
+]
+},
+"tf-5.25.0-models_glm_moe_dsa_modeling_glm_moe_dsa": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/glm_moe_dsa/modeling_glm_moe_dsa.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"dsa_indexer",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"zai-org/GLM-5.1",
+"zai-org/GLM-5.2",
+"zai-org/GLM-5.3",
+"zai-org/GLM-5"
+]
+},
+"hf-534fc26032cc": {
+"kind": "vendor",
+"label": "XiaomiMiMo/MiMo-V2-Flash @ 7bcd251",
+"file": "modeling_mimo_v2_flash.py",
+"blocks": [
+"_layer",
+"attention_sink",
+"dense_ffn",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"XiaomiMiMo/MiMo-V2-Flash"
+]
+},
+"hf-5c2ebc4f9326": {
+"kind": "vendor",
+"label": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 @ fb0ee0b",
+"file": "modeling_nemotron_h_omni.py",
+"blocks": [
+"dense_ffn",
+"rmsnorm"
+],
+"models": [
+"nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+]
+},
+"hf-eb6d53574206": {
+"kind": "vendor",
+"label": "XingChen-AGI/Xing4.1-Preview @ 0b05683",
+"file": "modeling_deepseek.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"XingChen-AGI/Xing4.1-Preview",
+"deepseek-ai/DeepSeek-V3.1",
+"deepseek-ai/DeepSeek-V3"
+]
+},
+"hf-c1cb3459c204": {
+"kind": "vendor",
+"label": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16 @ e09a4ce",
+"file": "modeling_nemotron_h_omni.py",
+"blocks": [
+"dense_ffn",
+"rmsnorm"
+],
+"models": [
+"nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16"
+]
+},
+"tf-5.25.0-models_granitemoe_modeling_granitemoe": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/granitemoe/modeling_granitemoe.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"ibm-granite/granite-3.0-3b-a800m-instruct"
+]
+},
+"tf-5.25.0-models_mistral_large4_modeling_mistral_large4": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/mistral_large4/modeling_mistral_large4.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"dsa_indexer",
+"mha",
+"mla",
+"moe",
+"rmsnorm",
+"scalable_softmax"
+],
+"models": [
+"mistralai/Mistral-Large-4-1T-A52B"
+]
+},
+"tf-5.25.0-models_qwen3_moe_modeling_qwen3_moe": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/qwen3_moe/modeling_qwen3_moe.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"Qwen/Qwen3-235B-A22B",
+"Qwen/Qwen3-30B-A3B"
+]
+},
+"tf-5.25.0-models_mixtral_modeling_mixtral": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/mixtral/modeling_mixtral.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"mistralai/Mixtral-8x22B-v0.1",
+"mistralai/Mixtral-8x7B-v0.1"
+]
+},
+"hf-d79b365e3737": {
+"kind": "vendor",
+"label": "moonshotai/Kimi-Linear-48B-A3B-Instruct @ e1df551",
+"file": "modeling_kimi.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"kda",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"moonshotai/Kimi-Linear-48B-A3B-Instruct"
+]
+},
+"hf-8611dc5a560e": {
+"kind": "vendor",
+"label": "inclusionAI/Ling-plus @ a31ce66",
+"file": "modeling_bailing_moe.py",
+"blocks": [
+"_layer",
+"mha",
+"moe",
+"rmsnorm"
+],
+"models": [
+"inclusionAI/Ling-plus"
+]
+},
+"tf-5.25.0-models_hy_v3_modeling_hy_v3": {
+"kind": "transformers",
+"label": "transformers 5.25.0",
+"file": "src/transformers/models/hy_v3/modeling_hy_v3.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"moe",
+"qk_norm",
+"rmsnorm"
+],
+"models": [
+"tencent/Hy3"
+]
+},
+"hf-1bafd1afe00a": {
+"kind": "vendor",
+"label": "THUDM/glm-4-9b @ 8cd2b58",
+"file": "modeling_chatglm.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mha",
+"rmsnorm"
+],
+"models": [
+"THUDM/glm-4-9b"
+]
+},
+"hf-ef28f469e7cb": {
+"kind": "vendor",
+"label": "moonshotai/Kimi-K2.5 @ 94b44e5",
+"file": "modeling_kimi_k25.py",
+"blocks": [
+"_layer",
+"dense_ffn"
+],
+"models": [
+"moonshotai/Kimi-K2.5",
+"moonshotai/Kimi-K2.6"
+]
+},
+"hf-82f8aa5e64d5": {
+"kind": "vendor",
+"label": "deepseek-ai/DeepSeek-V2 @ 4461458",
+"file": "modeling_deepseek.py",
+"blocks": [
+"_layer",
+"dense_ffn",
+"mla",
+"moe",
+"rmsnorm"
+],
+"models": [
+"deepseek-ai/DeepSeek-V2"
+]
+}
+}
+}

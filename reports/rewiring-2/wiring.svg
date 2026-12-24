@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-label="Which layers compute and cache their own keys and values, and which read another layer's, in seven designs">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <rect x="18" y="250" width="80" height="18" class="f-bar hl"/>
+  <rect x="18" y="224" width="80" height="18" class="f-bar hl"/>
+  <rect x="18" y="198" width="80" height="18" class="f-bar hl"/>
+  <rect x="18" y="172" width="80" height="18" class="f-bar hl"/>
+  <rect x="18" y="146" width="80" height="18" class="f-bar hl"/>
+  <rect x="18" y="120" width="80" height="18" class="f-bar hl"/>
+  <rect x="18" y="94" width="80" height="18" class="f-bar hl"/>
+  <rect x="18" y="68" width="80" height="18" class="f-bar hl"/>
+  <text x="58" y="290" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Standard</text>
+  <text x="58" y="304" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">every layer</text>
+  <rect x="124" y="250" width="80" height="18" class="f-bar hl"/>
+  <rect x="124" y="224" width="80" height="18" class="f-box"/>
+  <rect x="124" y="198" width="80" height="18" class="f-bar hl"/>
+  <rect x="124" y="172" width="80" height="18" class="f-box"/>
+  <rect x="124" y="146" width="80" height="18" class="f-bar hl"/>
+  <rect x="124" y="120" width="80" height="18" class="f-box"/>
+  <rect x="124" y="94" width="80" height="18" class="f-bar hl"/>
+  <rect x="124" y="68" width="80" height="18" class="f-box"/>
+  <path d="M 208.0 259.0 L 208.0 236.0 M 211.0 242.3 L 208.0 236.0 L 205.0 242.3" class="f-link"/>
+  <path d="M 208.0 207.0 L 208.0 184.0 M 211.0 190.3 L 208.0 184.0 L 205.0 190.3" class="f-link"/>
+  <path d="M 208.0 155.0 L 208.0 132.0 M 211.0 138.3 L 208.0 132.0 L 205.0 138.3" class="f-link"/>
+  <path d="M 208.0 103.0 L 208.0 80.0 M 211.0 86.3 L 208.0 80.0 L 205.0 86.3" class="f-link"/>
+  <text x="164" y="290" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">CLA</text>
+  <text x="164" y="304" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">pairs share</text>
+  <rect x="230" y="250" width="80" height="18" class="f-bar hl"/>
+  <rect x="230" y="224" width="80" height="18" class="f-bar hl"/>
+  <rect x="230" y="198" width="80" height="18" class="f-bar hl"/>
+  <rect x="230" y="172" width="80" height="18" class="f-bar hl"/>
+  <rect x="230" y="146" width="80" height="18" class="f-box"/>
+  <rect x="230" y="120" width="80" height="18" class="f-box"/>
+  <rect x="230" y="94" width="80" height="18" class="f-box"/>
+  <rect x="230" y="68" width="80" height="18" class="f-box"/>
+  <path d="M 314.0 181.0 L 314.0 80.0 M 317.0 86.3 L 314.0 80.0 L 311.0 86.3" class="f-link"/>
+  <text x="270" y="290" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Gemma 3n / 4</text>
+  <text x="270" y="304" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">upper reuse</text>
+  <rect x="336" y="250" width="80" height="18" class="f-bar hl"/>
+  <rect x="336" y="224" width="80" height="18" class="f-bar hl"/>
+  <rect x="336" y="198" width="80" height="18" class="f-bar hl"/>
+  <rect x="336" y="172" width="80" height="18" class="f-bar hl"/>
+  <rect x="336" y="146" width="80" height="18" class="f-bar hl"/>
+  <rect x="336" y="120" width="80" height="18" class="f-box"/>
+  <rect x="336" y="94" width="80" height="18" class="f-box"/>
+  <rect x="336" y="68" width="80" height="18" class="f-box"/>
+  <path d="M 420.0 155.0 L 420.0 80.0 M 423.0 86.3 L 420.0 80.0 L 417.0 86.3" class="f-link"/>
+  <text x="376" y="290" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Apple</text>
+  <text x="376" y="304" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">5:3 split</text>
+  <rect x="442" y="250" width="80" height="18" class="f-box"/>
+  <rect x="442" y="250" width="18" height="18" class="f-bar"/>
+  <rect x="442" y="224" width="80" height="18" class="f-box"/>
+  <rect x="442" y="224" width="18" height="18" class="f-bar"/>
+  <rect x="442" y="198" width="80" height="18" class="f-box"/>
+  <rect x="442" y="198" width="18" height="18" class="f-bar"/>
+  <rect x="442" y="172" width="80" height="18" class="f-box"/>
+  <rect x="442" y="172" width="18" height="18" class="f-bar"/>
+  <rect x="442" y="146" width="80" height="18" class="f-bar hl"/>
+  <text x="482" y="159" text-anchor="middle" class="f-t b" style="font-size:10px" xml:space="preserve">global KV</text>
+  <rect x="442" y="120" width="80" height="18" class="f-box"/>
+  <rect x="442" y="94" width="80" height="18" class="f-box"/>
+  <rect x="442" y="68" width="80" height="18" class="f-box"/>
+  <path d="M 526.0 155.0 L 526.0 80.0 M 529.0 86.3 L 526.0 80.0 L 523.0 86.3" class="f-link"/>
+  <text x="482" y="290" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">YOCO</text>
+  <text x="482" y="304" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">one cache</text>
+  <rect x="548" y="250" width="80" height="18" class="f-box"/>
+  <rect x="548" y="250" width="18" height="18" class="f-bar"/>
+  <rect x="548" y="224" width="80" height="18" class="f-box"/>
+  <rect x="548" y="224" width="18" height="18" class="f-bar"/>
+  <rect x="548" y="198" width="80" height="18" class="f-bar hl"/>
+  <rect x="548" y="172" width="80" height="18" class="f-bar hl"/>
+  <rect x="548" y="146" width="80" height="18" class="f-box"/>
+  <rect x="548" y="120" width="80" height="18" class="f-box"/>
+  <rect x="548" y="94" width="80" height="18" class="f-box"/>
+  <rect x="548" y="68" width="80" height="18" class="f-box"/>
+  <path d="M 632.0 181.0 L 632.0 80.0 M 635.0 86.3 L 632.0 80.0 L 629.0 86.3" class="f-link"/>
+  <text x="588" y="290" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">DeepSeek CED</text>
+  <text x="588" y="304" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">from midpoint</text>
+  <rect x="654" y="250" width="80" height="18" class="f-bar hl"/>
+  <rect x="654" y="224" width="80" height="18" class="f-bar hl"/>
+  <rect x="654" y="198" width="80" height="18" class="f-bar hl"/>
+  <rect x="654" y="172" width="80" height="18" class="f-bar hl"/>
+  <rect x="654" y="146" width="80" height="18" class="f-bar hl"/>
+  <rect x="654" y="120" width="80" height="18" class="f-bar hl"/>
+  <rect x="654" y="94" width="80" height="18" class="f-box"/>
+  <rect x="654" y="68" width="80" height="18" class="f-box"/>
+  <path d="M 738.0 129.0 L 738.0 80.0 M 741.0 86.3 L 738.0 80.0 L 735.0 86.3" class="f-link"/>
+  <text x="694" y="290" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">Mistral L. 4</text>
+  <text x="694" y="304" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">9 upper layers</text>
+  <rect x="10" y="14" width="14" height="12" class="f-bar hl"/>
+  <text x="30" y="24" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">computes and caches its KV</text>
+  <rect x="250" y="14" width="14" height="12" class="f-box"/>
+  <text x="270" y="24" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">reads another layer's KV</text>
+  <rect x="470" y="14" width="14" height="12" class="f-bar"/>
+  <text x="490" y="24" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">local window only</text>
+</svg>

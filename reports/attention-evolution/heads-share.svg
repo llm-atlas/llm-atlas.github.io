@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="What one token stores in one layer: MHA, GQA, MQA and MLA">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css) -->
+  <text x="20" y="38" class="f-t b">MHA</text>
+  <text x="20" y="56" class="f-t s">one K,V per head</text>
+  <rect x="196" y="22" width="11" height="9" class="f-q"/>
+  <rect x="211" y="22" width="11" height="9" class="f-q"/>
+  <rect x="226" y="22" width="11" height="9" class="f-q"/>
+  <rect x="241" y="22" width="11" height="9" class="f-q"/>
+  <rect x="256" y="22" width="11" height="9" class="f-q"/>
+  <rect x="271" y="22" width="11" height="9" class="f-q"/>
+  <rect x="286" y="22" width="11" height="9" class="f-q"/>
+  <rect x="301" y="22" width="11" height="9" class="f-q"/>
+  <rect x="316" y="22" width="11" height="9" class="f-q"/>
+  <rect x="331" y="22" width="11" height="9" class="f-q"/>
+  <rect x="346" y="22" width="11" height="9" class="f-q"/>
+  <rect x="361" y="22" width="11" height="9" class="f-q"/>
+  <rect x="376" y="22" width="11" height="9" class="f-q"/>
+  <rect x="391" y="22" width="11" height="9" class="f-q"/>
+  <rect x="406" y="22" width="11" height="9" class="f-q"/>
+  <rect x="421" y="22" width="11" height="9" class="f-q"/>
+  <rect x="436" y="22" width="11" height="9" class="f-q"/>
+  <rect x="451" y="22" width="11" height="9" class="f-q"/>
+  <rect x="466" y="22" width="11" height="9" class="f-q"/>
+  <rect x="481" y="22" width="11" height="9" class="f-q"/>
+  <rect x="496" y="22" width="11" height="9" class="f-q"/>
+  <rect x="511" y="22" width="11" height="9" class="f-q"/>
+  <rect x="526" y="22" width="11" height="9" class="f-q"/>
+  <rect x="541" y="22" width="11" height="9" class="f-q"/>
+  <rect x="556" y="22" width="11" height="9" class="f-q"/>
+  <rect x="571" y="22" width="11" height="9" class="f-q"/>
+  <rect x="586" y="22" width="11" height="9" class="f-q"/>
+  <rect x="601" y="22" width="11" height="9" class="f-q"/>
+  <rect x="616" y="22" width="11" height="9" class="f-q"/>
+  <rect x="631" y="22" width="11" height="9" class="f-q"/>
+  <rect x="646" y="22" width="11" height="9" class="f-q"/>
+  <rect x="661" y="22" width="11" height="9" class="f-q"/>
+  <rect x="196" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 201.5 62 L 201.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="211" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 216.5 62 L 216.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="226" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 231.5 62 L 231.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="241" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 246.5 62 L 246.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="256" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 261.5 62 L 261.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="271" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 276.5 62 L 276.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="286" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 291.5 62 L 291.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="301" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 306.5 62 L 306.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="316" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 321.5 62 L 321.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="331" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 336.5 62 L 336.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="346" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 351.5 62 L 351.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="361" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 366.5 62 L 366.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="376" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 381.5 62 L 381.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="391" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 396.5 62 L 396.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="406" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 411.5 62 L 411.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="421" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 426.5 62 L 426.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="436" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 441.5 62 L 441.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="451" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 456.5 62 L 456.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="466" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 471.5 62 L 471.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="481" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 486.5 62 L 486.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="496" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 501.5 62 L 501.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="511" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 516.5 62 L 516.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="526" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 531.5 62 L 531.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="541" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 546.5 62 L 546.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="556" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 561.5 62 L 561.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="571" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 576.5 62 L 576.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="586" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 591.5 62 L 591.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="601" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 606.5 62 L 606.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="616" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 621.5 62 L 621.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="631" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 636.5 62 L 636.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="646" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 651.5 62 L 651.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="661" y="62" width="11" height="18" class="f-box hl"/>
+  <path d="M 666.5 62 L 666.5 31" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <text x="740" y="76" text-anchor="end" class="f-t b">32</text>
+  <text x="20" y="118" class="f-t b">GQA</text>
+  <text x="20" y="136" class="f-t s">one K,V per group</text>
+  <rect x="196" y="102" width="11" height="9" class="f-q"/>
+  <rect x="211" y="102" width="11" height="9" class="f-q"/>
+  <rect x="226" y="102" width="11" height="9" class="f-q"/>
+  <rect x="241" y="102" width="11" height="9" class="f-q"/>
+  <rect x="256" y="102" width="11" height="9" class="f-q"/>
+  <rect x="271" y="102" width="11" height="9" class="f-q"/>
+  <rect x="286" y="102" width="11" height="9" class="f-q"/>
+  <rect x="301" y="102" width="11" height="9" class="f-q"/>
+  <rect x="316" y="102" width="11" height="9" class="f-q"/>
+  <rect x="331" y="102" width="11" height="9" class="f-q"/>
+  <rect x="346" y="102" width="11" height="9" class="f-q"/>
+  <rect x="361" y="102" width="11" height="9" class="f-q"/>
+  <rect x="376" y="102" width="11" height="9" class="f-q"/>
+  <rect x="391" y="102" width="11" height="9" class="f-q"/>
+  <rect x="406" y="102" width="11" height="9" class="f-q"/>
+  <rect x="421" y="102" width="11" height="9" class="f-q"/>
+  <rect x="436" y="102" width="11" height="9" class="f-q"/>
+  <rect x="451" y="102" width="11" height="9" class="f-q"/>
+  <rect x="466" y="102" width="11" height="9" class="f-q"/>
+  <rect x="481" y="102" width="11" height="9" class="f-q"/>
+  <rect x="496" y="102" width="11" height="9" class="f-q"/>
+  <rect x="511" y="102" width="11" height="9" class="f-q"/>
+  <rect x="526" y="102" width="11" height="9" class="f-q"/>
+  <rect x="541" y="102" width="11" height="9" class="f-q"/>
+  <rect x="556" y="102" width="11" height="9" class="f-q"/>
+  <rect x="571" y="102" width="11" height="9" class="f-q"/>
+  <rect x="586" y="102" width="11" height="9" class="f-q"/>
+  <rect x="601" y="102" width="11" height="9" class="f-q"/>
+  <rect x="616" y="102" width="11" height="9" class="f-q"/>
+  <rect x="631" y="102" width="11" height="9" class="f-q"/>
+  <rect x="646" y="102" width="11" height="9" class="f-q"/>
+  <rect x="661" y="102" width="11" height="9" class="f-q"/>
+  <rect x="196" y="142" width="56" height="18" class="f-box hl"/>
+  <path d="M 224.0 142 L 201.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 224.0 142 L 216.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 224.0 142 L 231.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 224.0 142 L 246.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="256" y="142" width="56" height="18" class="f-box hl"/>
+  <path d="M 284.0 142 L 261.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 284.0 142 L 276.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 284.0 142 L 291.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 284.0 142 L 306.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="316" y="142" width="56" height="18" class="f-box hl"/>
+  <path d="M 344.0 142 L 321.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 344.0 142 L 336.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 344.0 142 L 351.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 344.0 142 L 366.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="376" y="142" width="56" height="18" class="f-box hl"/>
+  <path d="M 404.0 142 L 381.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 404.0 142 L 396.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 404.0 142 L 411.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 404.0 142 L 426.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="436" y="142" width="56" height="18" class="f-box hl"/>
+  <path d="M 464.0 142 L 441.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 464.0 142 L 456.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 464.0 142 L 471.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 464.0 142 L 486.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="496" y="142" width="56" height="18" class="f-box hl"/>
+  <path d="M 524.0 142 L 501.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 524.0 142 L 516.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 524.0 142 L 531.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 524.0 142 L 546.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="556" y="142" width="56" height="18" class="f-box hl"/>
+  <path d="M 584.0 142 L 561.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 584.0 142 L 576.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 584.0 142 L 591.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 584.0 142 L 606.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <rect x="616" y="142" width="56" height="18" class="f-box hl"/>
+  <path d="M 644.0 142 L 621.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 644.0 142 L 636.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 644.0 142 L 651.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 644.0 142 L 666.5 111" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <text x="740" y="156" text-anchor="end" class="f-t b">8</text>
+  <text x="20" y="198" class="f-t b">MQA</text>
+  <text x="20" y="216" class="f-t s">one K,V for all</text>
+  <rect x="196" y="182" width="11" height="9" class="f-q"/>
+  <rect x="211" y="182" width="11" height="9" class="f-q"/>
+  <rect x="226" y="182" width="11" height="9" class="f-q"/>
+  <rect x="241" y="182" width="11" height="9" class="f-q"/>
+  <rect x="256" y="182" width="11" height="9" class="f-q"/>
+  <rect x="271" y="182" width="11" height="9" class="f-q"/>
+  <rect x="286" y="182" width="11" height="9" class="f-q"/>
+  <rect x="301" y="182" width="11" height="9" class="f-q"/>
+  <rect x="316" y="182" width="11" height="9" class="f-q"/>
+  <rect x="331" y="182" width="11" height="9" class="f-q"/>
+  <rect x="346" y="182" width="11" height="9" class="f-q"/>
+  <rect x="361" y="182" width="11" height="9" class="f-q"/>
+  <rect x="376" y="182" width="11" height="9" class="f-q"/>
+  <rect x="391" y="182" width="11" height="9" class="f-q"/>
+  <rect x="406" y="182" width="11" height="9" class="f-q"/>
+  <rect x="421" y="182" width="11" height="9" class="f-q"/>
+  <rect x="436" y="182" width="11" height="9" class="f-q"/>
+  <rect x="451" y="182" width="11" height="9" class="f-q"/>
+  <rect x="466" y="182" width="11" height="9" class="f-q"/>
+  <rect x="481" y="182" width="11" height="9" class="f-q"/>
+  <rect x="496" y="182" width="11" height="9" class="f-q"/>
+  <rect x="511" y="182" width="11" height="9" class="f-q"/>
+  <rect x="526" y="182" width="11" height="9" class="f-q"/>
+  <rect x="541" y="182" width="11" height="9" class="f-q"/>
+  <rect x="556" y="182" width="11" height="9" class="f-q"/>
+  <rect x="571" y="182" width="11" height="9" class="f-q"/>
+  <rect x="586" y="182" width="11" height="9" class="f-q"/>
+  <rect x="601" y="182" width="11" height="9" class="f-q"/>
+  <rect x="616" y="182" width="11" height="9" class="f-q"/>
+  <rect x="631" y="182" width="11" height="9" class="f-q"/>
+  <rect x="646" y="182" width="11" height="9" class="f-q"/>
+  <rect x="661" y="182" width="11" height="9" class="f-q"/>
+  <rect x="196" y="222" width="11" height="18" class="f-box hl"/>
+  <path d="M 201.5 222 L 201.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 216.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 231.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 246.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 261.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 276.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 291.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 306.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 321.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 336.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 351.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 366.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 381.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 396.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 411.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 426.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 441.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 456.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 471.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 486.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 501.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 516.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 531.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 546.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 561.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 576.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 591.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 606.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 621.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 636.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 651.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <path d="M 201.5 222 L 666.5 191" class="f-link" style="stroke-width:.6;opacity:.55"/>
+  <text x="740" y="236" text-anchor="end" class="f-t b">1</text>
+  <text x="20" y="278" class="f-t b">MLA</text>
+  <text x="20" y="296" class="f-t s">one shared latent</text>
+  <rect x="196" y="262" width="11" height="9" class="f-q"/>
+  <rect x="211" y="262" width="11" height="9" class="f-q"/>
+  <rect x="226" y="262" width="11" height="9" class="f-q"/>
+  <rect x="241" y="262" width="11" height="9" class="f-q"/>
+  <rect x="256" y="262" width="11" height="9" class="f-q"/>
+  <rect x="271" y="262" width="11" height="9" class="f-q"/>
+  <rect x="286" y="262" width="11" height="9" class="f-q"/>
+  <rect x="301" y="262" width="11" height="9" class="f-q"/>
+  <rect x="316" y="262" width="11" height="9" class="f-q"/>
+  <rect x="331" y="262" width="11" height="9" class="f-q"/>
+  <rect x="346" y="262" width="11" height="9" class="f-q"/>
+  <rect x="361" y="262" width="11" height="9" class="f-q"/>
+  <rect x="376" y="262" width="11" height="9" class="f-q"/>
+  <rect x="391" y="262" width="11" height="9" class="f-q"/>
+  <rect x="406" y="262" width="11" height="9" class="f-q"/>
+  <rect x="421" y="262" width="11" height="9" class="f-q"/>
+  <rect x="436" y="262" width="11" height="9" class="f-q"/>
+  <rect x="451" y="262" width="11" height="9" class="f-q"/>
+  <rect x="466" y="262" width="11" height="9" class="f-q"/>
+  <rect x="481" y="262" width="11" height="9" class="f-q"/>
+  <rect x="496" y="262" width="11" height="9" class="f-q"/>
+  <rect x="511" y="262" width="11" height="9" class="f-q"/>
+  <rect x="526" y="262" width="11" height="9" class="f-q"/>
+  <rect x="541" y="262" width="11" height="9" class="f-q"/>
+  <rect x="556" y="262" width="11" height="9" class="f-q"/>
+  <rect x="571" y="262" width="11" height="9" class="f-q"/>
+  <rect x="586" y="262" width="11" height="9" class="f-q"/>
+  <rect x="601" y="262" width="11" height="9" class="f-q"/>
+  <rect x="616" y="262" width="11" height="9" class="f-q"/>
+  <rect x="631" y="262" width="11" height="9" class="f-q"/>
+  <rect x="646" y="262" width="11" height="9" class="f-q"/>
+  <rect x="661" y="262" width="11" height="9" class="f-q"/>
+  <rect x="196" y="302" width="29.75" height="18" class="f-box hl"/>
+  <path d="M 211 302 L 211 271" class="f-link q" style="stroke-width:.8"/>
+  <text x="237.75" y="316" class="f-t s">latent + RoPE key, re-expanded per head</text>
+  <text x="740" y="316" text-anchor="end" class="f-t b">≈2.3</text>
+  <text x="196" y="338" class="f-t s">Top: 32 query heads. Highlighted: what is cached. Right: size in K,V heads.</text>
+</svg>

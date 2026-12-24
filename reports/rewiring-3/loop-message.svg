@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" aria-label="Inkling 2 Mini's loop: each pass restarts from the loop input and receives gated messages read from the previous pass">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_rewiring.py -->
+  <text x="145" y="22" text-anchor="middle" class="f-t b" xml:space="preserve">pass 1</text>
+  <rect x="70" y="210" width="150" height="30" class="f-box"/>
+  <text x="145" y="230" text-anchor="middle" class="f-t b" xml:space="preserve">loop input (layer 6)</text>
+  <rect x="70" y="160" width="150" height="34" class="f-box"/>
+  <text x="145" y="182" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">loop layer</text>
+  <rect x="70" y="116" width="150" height="34" class="f-box"/>
+  <text x="145" y="138" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">loop layer</text>
+  <rect x="70" y="72" width="150" height="34" class="f-box"/>
+  <text x="145" y="94" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">loop layer</text>
+  <path d="M 145.0 210.0 L 145.0 196.0 M 148.0 202.3 L 145.0 196.0 L 142.0 202.3" class="f-link"/>
+  <rect x="228" y="252" width="64" height="40" class="f-box"/>
+  <text x="260" y="277" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">reader</text>
+  <path d="M 220 60 C 250 60, 260 200, 260 250" class="f-link q"/>
+  <path d="M 292.0 272.0 L 296.0 150.0 M 298.8 156.4 L 296.0 150.0 L 292.8 156.2" class="f-link"/>
+  <text x="375" y="22" text-anchor="middle" class="f-t b" xml:space="preserve">pass 2</text>
+  <rect x="300" y="210" width="150" height="30" class="f-box"/>
+  <text x="375" y="230" text-anchor="middle" class="f-t b" xml:space="preserve">loop input (layer 6)</text>
+  <rect x="300" y="160" width="150" height="34" class="f-box hl"/>
+  <text x="375" y="182" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">loop layer</text>
+  <rect x="300" y="116" width="150" height="34" class="f-box hl"/>
+  <text x="375" y="138" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">loop layer</text>
+  <rect x="300" y="72" width="150" height="34" class="f-box hl"/>
+  <text x="375" y="94" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">loop layer</text>
+  <path d="M 375.0 210.0 L 375.0 196.0 M 378.0 202.3 L 375.0 196.0 L 372.0 202.3" class="f-link"/>
+  <rect x="458" y="252" width="64" height="40" class="f-box"/>
+  <text x="490" y="277" text-anchor="middle" class="f-t b" style="font-size:11px" xml:space="preserve">reader</text>
+  <path d="M 450 60 C 480 60, 490 200, 490 250" class="f-link q"/>
+  <path d="M 522.0 272.0 L 526.0 150.0 M 528.8 156.4 L 526.0 150.0 L 522.8 156.2" class="f-link"/>
+  <text x="605" y="22" text-anchor="middle" class="f-t b" xml:space="preserve">pass 3</text>
+  <rect x="530" y="210" width="150" height="30" class="f-box"/>
+  <text x="605" y="230" text-anchor="middle" class="f-t b" xml:space="preserve">loop input (layer 6)</text>
+  <rect x="530" y="160" width="150" height="34" class="f-box hl"/>
+  <text x="605" y="182" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">loop layer</text>
+  <rect x="530" y="116" width="150" height="34" class="f-box hl"/>
+  <text x="605" y="138" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">loop layer</text>
+  <rect x="530" y="72" width="150" height="34" class="f-box hl"/>
+  <text x="605" y="94" text-anchor="middle" class="f-t b" style="font-size:12px" xml:space="preserve">loop layer</text>
+  <path d="M 605.0 210.0 L 605.0 196.0 M 608.0 202.3 L 605.0 196.0 L 602.0 202.3" class="f-link"/>
+  <text x="20" y="314" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">Layers 6–17 of 24 run three times. A later pass starts again from the state that entered the</text>
+  <text x="20" y="328" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">loop; a learned reader attends over the previous pass and gates mix four messages per layer</text>
+  <text x="20" y="342" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:10.5px" xml:space="preserve">into the query, key, value and MLP inputs (rank 64). Highlighted: layers that receive messages.</text>
+</svg>

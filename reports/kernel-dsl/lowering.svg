@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 356" role="img" aria-label="Compile paths of Triton, TileLang, CuTe DSL, FlyDSL and cuTile, from Python to machine code, with the stage that decides layouts highlighted">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <text x="16" y="53" class="f-t b" xml:space="preserve">Triton</text>
+  <rect x="110" y="26" width="148" height="42" class="f-box"/>
+  <text x="184" y="44" text-anchor="middle" class="f-t b" xml:space="preserve">Python</text>
+  <text x="184" y="60" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">@triton.jit</text>
+  <rect x="274" y="26" width="148" height="42" class="f-box"/>
+  <text x="348" y="44" text-anchor="middle" class="f-t b" xml:space="preserve">Triton IR</text>
+  <text x="348" y="60" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">tiles</text>
+  <path d="M 259.0 47.0 L 272.0 47.0 M 265.7 50.0 L 272.0 47.0 L 265.7 44.0" class="f-link"/>
+  <rect x="438" y="26" width="148" height="42" class="f-box hl"/>
+  <text x="512" y="44" text-anchor="middle" class="f-t b" xml:space="preserve">TritonGPU IR</text>
+  <text x="512" y="60" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">layouts, pipelining</text>
+  <path d="M 423.0 47.0 L 436.0 47.0 M 429.7 50.0 L 436.0 47.0 L 429.7 44.0" class="f-link"/>
+  <rect x="602" y="26" width="148" height="42" class="f-box"/>
+  <text x="676" y="44" text-anchor="middle" class="f-t b" xml:space="preserve">PTX / AMDGCN</text>
+  <text x="676" y="60" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">or Tile IR</text>
+  <path d="M 587.0 47.0 L 600.0 47.0 M 593.7 50.0 L 600.0 47.0 L 593.7 44.0" class="f-link"/>
+  <text x="16" y="113" class="f-t b" xml:space="preserve">TileLang</text>
+  <rect x="110" y="86" width="148" height="42" class="f-box"/>
+  <text x="184" y="104" text-anchor="middle" class="f-t b" xml:space="preserve">Python</text>
+  <text x="184" y="120" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">@T.prim_func</text>
+  <rect x="274" y="86" width="148" height="42" class="f-box"/>
+  <text x="348" y="104" text-anchor="middle" class="f-t b" xml:space="preserve">TileLang IR</text>
+  <text x="348" y="120" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">on TVM</text>
+  <path d="M 259.0 107.0 L 272.0 107.0 M 265.7 110.0 L 272.0 107.0 L 265.7 104.0" class="f-link"/>
+  <rect x="438" y="86" width="148" height="42" class="f-box hl"/>
+  <text x="512" y="104" text-anchor="middle" class="f-t b" xml:space="preserve">Inference</text>
+  <text x="512" y="120" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">layouts, threads</text>
+  <path d="M 423.0 107.0 L 436.0 107.0 M 429.7 110.0 L 436.0 107.0 L 429.7 104.0" class="f-link"/>
+  <rect x="602" y="86" width="148" height="42" class="f-box"/>
+  <text x="676" y="104" text-anchor="middle" class="f-t b" xml:space="preserve">CUDA / HIP</text>
+  <text x="676" y="120" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Ascend source</text>
+  <path d="M 587.0 107.0 L 600.0 107.0 M 593.7 110.0 L 600.0 107.0 L 593.7 104.0" class="f-link"/>
+  <text x="16" y="173" class="f-t b" xml:space="preserve">CuTe DSL</text>
+  <rect x="110" y="146" width="148" height="42" class="f-box hl"/>
+  <text x="184" y="164" text-anchor="middle" class="f-t b" xml:space="preserve">Python</text>
+  <text x="184" y="180" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">layouts written</text>
+  <rect x="274" y="146" width="148" height="42" class="f-box"/>
+  <text x="348" y="164" text-anchor="middle" class="f-t b" xml:space="preserve">MLIR</text>
+  <text x="348" y="180" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">CuTe dialect</text>
+  <path d="M 259.0 167.0 L 272.0 167.0 M 265.7 170.0 L 272.0 167.0 L 265.7 164.0" class="f-link"/>
+  <rect x="438" y="146" width="148" height="42" class="f-box"/>
+  <text x="512" y="172" text-anchor="middle" class="f-t b" xml:space="preserve">LLVM / NVVM</text>
+  <path d="M 423.0 167.0 L 436.0 167.0 M 429.7 170.0 L 436.0 167.0 L 429.7 164.0" class="f-link"/>
+  <rect x="602" y="146" width="148" height="42" class="f-box"/>
+  <text x="676" y="172" text-anchor="middle" class="f-t b" xml:space="preserve">PTX → SASS</text>
+  <path d="M 587.0 167.0 L 600.0 167.0 M 593.7 170.0 L 600.0 167.0 L 593.7 164.0" class="f-link"/>
+  <text x="16" y="233" class="f-t b" xml:space="preserve">FlyDSL</text>
+  <rect x="110" y="206" width="148" height="42" class="f-box hl"/>
+  <text x="184" y="224" text-anchor="middle" class="f-t b" xml:space="preserve">Python</text>
+  <text x="184" y="240" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">layouts written</text>
+  <rect x="274" y="206" width="148" height="42" class="f-box"/>
+  <text x="348" y="224" text-anchor="middle" class="f-t b" xml:space="preserve">MLIR</text>
+  <text x="348" y="240" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Fly dialect</text>
+  <path d="M 259.0 227.0 L 272.0 227.0 M 265.7 230.0 L 272.0 227.0 L 265.7 224.0" class="f-link"/>
+  <rect x="438" y="206" width="148" height="42" class="f-box"/>
+  <text x="512" y="232" text-anchor="middle" class="f-t b" xml:space="preserve">ROCDL</text>
+  <path d="M 423.0 227.0 L 436.0 227.0 M 429.7 230.0 L 436.0 227.0 L 429.7 224.0" class="f-link"/>
+  <rect x="602" y="206" width="148" height="42" class="f-box"/>
+  <text x="676" y="232" text-anchor="middle" class="f-t b" xml:space="preserve">AMDGCN</text>
+  <path d="M 587.0 227.0 L 600.0 227.0 M 593.7 230.0 L 600.0 227.0 L 593.7 224.0" class="f-link"/>
+  <text x="16" y="293" class="f-t b" xml:space="preserve">cuTile</text>
+  <rect x="110" y="266" width="148" height="42" class="f-box"/>
+  <text x="184" y="284" text-anchor="middle" class="f-t b" xml:space="preserve">Python</text>
+  <text x="184" y="300" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">@ct.kernel</text>
+  <rect x="274" y="266" width="148" height="42" class="f-box"/>
+  <text x="348" y="284" text-anchor="middle" class="f-t b" xml:space="preserve">Tile IR</text>
+  <text x="348" y="300" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">bytecode</text>
+  <path d="M 259.0 287.0 L 272.0 287.0 M 265.7 290.0 L 272.0 287.0 L 265.7 284.0" class="f-link"/>
+  <rect x="438" y="266" width="148" height="42" class="f-box hl"/>
+  <text x="512" y="284" text-anchor="middle" class="f-t b" xml:space="preserve">Tile compiler</text>
+  <text x="512" y="300" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">in the driver</text>
+  <path d="M 423.0 287.0 L 436.0 287.0 M 429.7 290.0 L 436.0 287.0 L 429.7 284.0" class="f-link"/>
+  <rect x="602" y="266" width="148" height="42" class="f-box"/>
+  <text x="676" y="292" text-anchor="middle" class="f-t b" xml:space="preserve">SASS</text>
+  <path d="M 587.0 287.0 L 600.0 287.0 M 593.7 290.0 L 600.0 287.0 L 593.7 284.0" class="f-link"/>
+  <rect x="16" y="334" width="16" height="12" class="f-box hl"/>
+  <text x="40" y="344" class="f-t s" xml:space="preserve">where thread and layout decisions are made</text>
+</svg>

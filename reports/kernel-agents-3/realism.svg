@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="Kernel benchmarks ordered by how close they are to production">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <rect x="20" y="180" width="112" height="70" class="f-box"/>
+  <text x="28" y="198" class="f-t b" style="font-size:13px" xml:space="preserve">Single ops</text>
+  <text x="28" y="216" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">one PyTorch op</text>
+  <text x="28" y="231" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">fixed shapes</text>
+  <text x="76" y="272" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelBench L1</text>
+  <text x="76" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">TritonBench</text>
+  <rect x="142" y="146" width="112" height="104" class="f-box"/>
+  <text x="150" y="164" class="f-t b" style="font-size:13px" xml:space="preserve">Fused ops</text>
+  <text x="150" y="182" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">a few ops</text>
+  <text x="150" y="197" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">to fuse</text>
+  <text x="198" y="272" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelBench L2</text>
+  <rect x="264" y="112" width="112" height="138" class="f-box"/>
+  <text x="272" y="130" class="f-t b" style="font-size:13px" xml:space="preserve">Small models</text>
+  <text x="272" y="148" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">whole module,</text>
+  <text x="272" y="163" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">toy sizes</text>
+  <text x="320" y="272" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">KernelBench L3</text>
+  <rect x="386" y="78" width="112" height="172" class="f-box"/>
+  <text x="394" y="96" class="f-t b" style="font-size:13px" xml:space="preserve">Real shapes</text>
+  <text x="394" y="114" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">kernels from</text>
+  <text x="394" y="129" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">production models,</text>
+  <text x="394" y="144" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">vs speed of light</text>
+  <text x="442" y="272" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">SOL-ExecBench</text>
+  <text x="442" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Atrex-Bench</text>
+  <rect x="508" y="44" width="112" height="206" class="f-box hl"/>
+  <text x="516" y="62" class="f-t b" style="font-size:13px" xml:space="preserve">Serving traces</text>
+  <text x="516" y="80" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">recorded workloads,</text>
+  <text x="516" y="95" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">drop-in into</text>
+  <text x="516" y="110" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">engines</text>
+  <text x="564" y="272" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FlashInfer-Bench</text>
+  <rect x="630" y="10" width="112" height="240" class="f-box hl"/>
+  <text x="638" y="28" class="f-t b" style="font-size:13px" xml:space="preserve">End to end</text>
+  <text x="638" y="46" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">kernels inside</text>
+  <text x="638" y="61" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">the running model,</text>
+  <text x="638" y="76" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">scored on the model</text>
+  <text x="686" y="272" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">FastKernels</text>
+  <text x="686" y="288" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">SWE-KERNEL-BENCH</text>
+  <path d="M 30.0 306.0 L 740.0 306.0 M 733.7 309.0 L 740.0 306.0 L 733.7 303.0" class="f-link q"/>
+  <text x="740" y="324" text-anchor="end" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">closer to production: harder, slower, more honest</text>
+</svg>

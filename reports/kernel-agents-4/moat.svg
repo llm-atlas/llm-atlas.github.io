@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="What agents make cheap when leaving CUDA, and what stays hard">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="200" y="26" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">Getting cheaper with agents</text>
+  <rect x="30" y="44" width="340" height="42" class="f-box hl"/>
+  <text x="200" y="62" text-anchor="middle" class="f-t b" xml:space="preserve">Writing and porting kernels</text>
+  <text x="200" y="78" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Mythos on MI355X, Qwen on T-Head PPU</text>
+  <rect x="30" y="94" width="340" height="42" class="f-box hl"/>
+  <text x="200" y="112" text-anchor="middle" class="f-t b" xml:space="preserve">Tuning for each chip and shape</text>
+  <text x="200" y="128" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">GEAK, KernelEvolve, AKA</text>
+  <rect x="30" y="144" width="340" height="42" class="f-box hl"/>
+  <text x="200" y="162" text-anchor="middle" class="f-t b" xml:space="preserve">Server flags and framework fixes</text>
+  <text x="200" y="178" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Hyperloom</text>
+  <rect x="30" y="194" width="340" height="42" class="f-box hl"/>
+  <text x="200" y="212" text-anchor="middle" class="f-t b" xml:space="preserve">Day-zero model support</text>
+  <text x="200" y="228" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">agents read the new model's code</text>
+  <rect x="30" y="244" width="340" height="42" class="f-box hl"/>
+  <text x="200" y="262" text-anchor="middle" class="f-t b" xml:space="preserve">Docs, examples and skills</text>
+  <text x="200" y="278" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">written once, used by every agent</text>
+  <text x="560" y="26" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">Still hard, and now the moat</text>
+  <rect x="390" y="44" width="340" height="42" class="f-box"/>
+  <text x="560" y="62" text-anchor="middle" class="f-t b" xml:space="preserve">Compilers and toolchains</text>
+  <text x="560" y="78" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">a weak compiler caps every kernel</text>
+  <rect x="390" y="94" width="340" height="42" class="f-box"/>
+  <text x="560" y="112" text-anchor="middle" class="f-t b" xml:space="preserve">Scale-out serving</text>
+  <text x="560" y="128" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">collectives, wide EP, disaggregation</text>
+  <rect x="390" y="144" width="340" height="42" class="f-box"/>
+  <text x="560" y="162" text-anchor="middle" class="f-t b" xml:space="preserve">Drivers and numerics at scale</text>
+  <text x="560" y="178" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">memory faults, accuracy regressions</text>
+  <rect x="390" y="194" width="340" height="42" class="f-box"/>
+  <text x="560" y="212" text-anchor="middle" class="f-t b" xml:space="preserve">GPU time for agents to test on</text>
+  <text x="560" y="228" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">every agent needs a test loop</text>
+  <rect x="390" y="244" width="340" height="42" class="f-box"/>
+  <text x="560" y="262" text-anchor="middle" class="f-t b" xml:space="preserve">Verification and review</text>
+  <text x="560" y="278" text-anchor="middle" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">part 3's checks, people's attention</text>
+  <text x="30" y="312" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">Our reading of this section's sources and of parts 3 and 4.</text>
+</svg>

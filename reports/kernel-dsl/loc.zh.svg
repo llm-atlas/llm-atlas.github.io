@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" role="img" aria-label="内核代码行数。GEMM：WMMA 123，Triton 53，普通 CUDA 32，cuTile 22。注意力：Triton 62，cuTile 60">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_dsl.py -->
+  <text x="4" y="22" class="f-t" xml:space="preserve">GEMM 内核</text>
+  <text x="110" y="53" text-anchor="end" class="f-t b" xml:space="preserve">WMMA</text>
+  <rect x="120" y="38" width="300" height="24" class="f-bar"/>
+  <text x="428" y="55" class="f-t b" xml:space="preserve">123</text>
+  <text x="110" y="87" text-anchor="end" class="f-t b" xml:space="preserve">Triton</text>
+  <rect x="120" y="72" width="129.268" height="24" class="f-bar"/>
+  <text x="257.268" y="89" class="f-t b" xml:space="preserve">53</text>
+  <text x="110" y="121" text-anchor="end" class="f-t b" xml:space="preserve">CUDA（SIMT）</text>
+  <rect x="120" y="106" width="78.0488" height="24" class="f-bar"/>
+  <text x="206.049" y="123" class="f-t b" xml:space="preserve">32</text>
+  <text x="110" y="155" text-anchor="end" class="f-t b" xml:space="preserve">cuTile</text>
+  <rect x="120" y="140" width="53.6585" height="24" class="f-bar hl"/>
+  <text x="181.659" y="157" class="f-t b" xml:space="preserve">22</text>
+  <text x="4" y="192" class="f-t" xml:space="preserve">融合注意力</text>
+  <text x="110" y="223" text-anchor="end" class="f-t b" xml:space="preserve">Triton</text>
+  <rect x="120" y="208" width="151.22" height="24" class="f-bar"/>
+  <text x="279.22" y="225" class="f-t b" xml:space="preserve">62</text>
+  <text x="110" y="257" text-anchor="end" class="f-t b" xml:space="preserve">cuTile</text>
+  <rect x="120" y="242" width="146.341" height="24" class="f-bar hl"/>
+  <text x="274.341" y="259" class="f-t b" xml:space="preserve">60</text>
+</svg>

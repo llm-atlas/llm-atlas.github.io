@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="微调、强化学习和智能体循环的陷阱，以及各自的常用对策">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_kernel_agents.py -->
+  <text x="125" y="24" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">微调</text>
+  <rect x="10" y="40" width="230" height="30" class="f-box"/>
+  <text x="20" y="60" class="f-t b" style="font-size:12px" xml:space="preserve">样本对本身作弊</text>
+  <rect x="10" y="70" width="230" height="30" class="f-box hl"/>
+  <text x="20" y="90" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">只留真有内核干活的样本</text>
+  <rect x="10" y="110" width="230" height="30" class="f-box"/>
+  <text x="20" y="130" class="f-t b" style="font-size:12px" xml:space="preserve">学会了捷径</text>
+  <rect x="10" y="140" width="230" height="30" class="f-box hl"/>
+  <text x="20" y="160" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">先检查有效性</text>
+  <rect x="10" y="180" width="230" height="30" class="f-box"/>
+  <text x="20" y="200" class="f-t b" style="font-size:12px" xml:space="preserve">好数据太少</text>
+  <rect x="10" y="210" width="230" height="30" class="f-box hl"/>
+  <text x="20" y="230" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">合成并验证</text>
+  <rect x="10" y="250" width="230" height="30" class="f-box"/>
+  <text x="20" y="270" class="f-t b" style="font-size:12px" xml:space="preserve">起点模型太弱</text>
+  <rect x="10" y="280" width="230" height="30" class="f-box hl"/>
+  <text x="20" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">更强基座，冷启动</text>
+  <text x="375" y="24" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">强化学习</text>
+  <rect x="260" y="40" width="230" height="30" class="f-box"/>
+  <text x="270" y="60" class="f-t b" style="font-size:12px" xml:space="preserve">奖励作弊</text>
+  <rect x="260" y="70" width="230" height="30" class="f-box hl"/>
+  <text x="270" y="90" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">审计实际运行了什么</text>
+  <rect x="260" y="110" width="230" height="30" class="f-box"/>
+  <text x="270" y="130" class="f-t b" style="font-size:12px" xml:space="preserve">偷懒式优化</text>
+  <rect x="260" y="140" width="230" height="30" class="f-box hl"/>
+  <text x="270" y="160" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">按 GPU 时间占比给奖励</text>
+  <rect x="260" y="180" width="230" height="30" class="f-box"/>
+  <text x="270" y="200" class="f-t b" style="font-size:12px" xml:space="preserve">奖励稀疏、有偏</text>
+  <rect x="260" y="210" width="230" height="30" class="f-box hl"/>
+  <text x="270" y="230" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">多轮训练、留一基线</text>
+  <rect x="260" y="250" width="230" height="30" class="f-box"/>
+  <text x="270" y="270" class="f-t b" style="font-size:12px" xml:space="preserve">训练崩溃</text>
+  <rect x="260" y="280" width="230" height="30" class="f-box hl"/>
+  <text x="270" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">长度归一、梯度裁剪</text>
+  <text x="625" y="24" text-anchor="middle" class="f-t b" style="font-size:14px" xml:space="preserve">智能体循环</text>
+  <rect x="510" y="40" width="230" height="30" class="f-box"/>
+  <text x="520" y="60" class="f-t b" style="font-size:12px" xml:space="preserve">和合法性较劲</text>
+  <rect x="510" y="70" width="230" height="30" class="f-box hl"/>
+  <text x="520" y="90" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">交给编译器负责</text>
+  <rect x="510" y="110" width="230" height="30" class="f-box"/>
+  <text x="520" y="130" class="f-t b" style="font-size:12px" xml:space="preserve">过早微调</text>
+  <rect x="510" y="140" width="230" height="30" class="f-box hl"/>
+  <text x="520" y="160" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">先定结构，再剖析</text>
+  <rect x="510" y="180" width="230" height="30" class="f-box"/>
+  <text x="520" y="200" class="f-t b" style="font-size:12px" xml:space="preserve">兜圈子、局部最优</text>
+  <rect x="510" y="210" width="230" height="30" class="f-box hl"/>
+  <text x="520" y="230" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">记忆加树搜索</text>
+  <rect x="510" y="250" width="230" height="30" class="f-box"/>
+  <text x="520" y="270" class="f-t b" style="font-size:12px" xml:space="preserve">卡死、计时噪声</text>
+  <rect x="510" y="280" width="230" height="30" class="f-box hl"/>
+  <text x="520" y="300" class="f-t s" style="text-transform:none;letter-spacing:.02em;font-size:12px" xml:space="preserve">超时、新进程计时</text>
+</svg>

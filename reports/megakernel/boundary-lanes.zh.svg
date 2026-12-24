@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 344" role="img" aria-label="连续两个内核的四种运行方式：分别启动、CUDA graph、graph 加 PDL、一个 megakernel">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css); drawn by tools/report_figs_systems.py -->
+  <text x="20" y="52" class="f-t b">分别启动</text>
+  <text x="20" y="70" class="f-t s">每个内核启动一次</text>
+  <rect x="222" y="40" width="18.48" height="26" class="f-bar"/>
+  <rect x="240.48" y="40" width="28.56" height="26" class="f-box hl"/>
+  <rect x="269.04" y="40" width="112.56" height="26" class="f-q"/>
+  <text x="325.32" y="58" text-anchor="middle" class="f-t b">A</text>
+  <rect x="381.6" y="58" width="33.6" height="8" class="f-q"/>
+  <rect x="415.2" y="40" width="18.48" height="26" class="f-bar"/>
+  <rect x="433.68" y="40" width="28.56" height="26" class="f-box hl"/>
+  <rect x="462.24" y="40" width="112.56" height="26" class="f-q"/>
+  <text x="518.52" y="58" text-anchor="middle" class="f-t b">B</text>
+  <rect x="574.8" y="58" width="33.6" height="8" class="f-q"/>
+  <text x="616.4" y="58" class="f-t s">最慢</text>
+  <text x="20" y="114" class="f-t b">CUDA graph</text>
+  <text x="20" y="132" class="f-t s">整步只启动一次</text>
+  <rect x="222" y="102" width="10.08" height="26" class="f-bar"/>
+  <rect x="232.08" y="102" width="28.56" height="26" class="f-box hl"/>
+  <rect x="260.64" y="102" width="112.56" height="26" class="f-q"/>
+  <text x="316.92" y="120" text-anchor="middle" class="f-t b">A</text>
+  <rect x="373.2" y="120" width="33.6" height="8" class="f-q"/>
+  <rect x="406.8" y="102" width="10.08" height="26" class="f-bar"/>
+  <rect x="416.88" y="102" width="28.56" height="26" class="f-box hl"/>
+  <rect x="445.44" y="102" width="112.56" height="26" class="f-q"/>
+  <text x="501.72" y="120" text-anchor="middle" class="f-t b">B</text>
+  <rect x="558" y="120" width="33.6" height="8" class="f-q"/>
+  <text x="599.6" y="120" class="f-t s">间隙更短</text>
+  <text x="20" y="176" class="f-t b">Graph + PDL</text>
+  <text x="20" y="194" class="f-t s">B 提前开始</text>
+  <rect x="222" y="164" width="10.08" height="26" class="f-bar"/>
+  <rect x="232.08" y="164" width="28.56" height="26" class="f-box hl"/>
+  <rect x="260.64" y="164" width="112.56" height="26" class="f-q"/>
+  <text x="316.92" y="182" text-anchor="middle" class="f-t b">A</text>
+  <rect x="373.2" y="164" width="33.6" height="12" class="f-q"/>
+  <rect x="373.2" y="178" width="28.56" height="12" class="f-box hl"/>
+  <rect x="406.8" y="164" width="112.56" height="26" class="f-q"/>
+  <text x="463.08" y="182" text-anchor="middle" class="f-t b">B</text>
+  <rect x="519.36" y="182" width="33.6" height="8" class="f-q"/>
+  <text x="560.96" y="182" class="f-t s">加载被隐藏</text>
+  <text x="20" y="238" class="f-t b">Megakernel</text>
+  <text x="20" y="256" class="f-t s">一个内核，任务队列</text>
+  <rect x="222" y="226" width="10.08" height="26" class="f-bar"/>
+  <rect x="232.08" y="226" width="28.56" height="26" class="f-box hl"/>
+  <rect x="260.64" y="226" width="112.56" height="26" class="f-q"/>
+  <text x="316.92" y="244" text-anchor="middle" class="f-t b">A</text>
+  <rect x="344.64" y="240" width="28.56" height="12" class="f-box hl"/>
+  <rect x="373.2" y="226" width="112.56" height="26" class="f-q"/>
+  <text x="429.48" y="244" text-anchor="middle" class="f-t b">B</text>
+  <rect x="485.76" y="226" width="13.44" height="26" class="f-q"/>
+  <text x="507.2" y="244" class="f-t s">没有尾部</text>
+  <text x="240.48" y="32" class="f-t s">加载权重</text>
+  <text x="398.4" y="80" text-anchor="middle" class="f-t s">尾部</text>
+  <text x="433.68" y="32" class="f-t s">重新开始</text>
+  <path d="M 387.48 194 L 387.48 204" class="f-link"/>
+  <text x="387.48" y="216" text-anchor="middle" class="f-t s">A 收尾时 B 在加载</text>
+  <path d="M 358.91999999999996 256 L 358.91999999999996 266" class="f-link"/>
+  <text x="358.92" y="278" text-anchor="middle" class="f-t s">A 计算时 B 在加载</text>
+  <rect x="20" y="322" width="18" height="12" class="f-bar"/>
+  <text x="44" y="332" class="f-t s">启动</text>
+  <rect x="89" y="322" width="18" height="12" class="f-box hl"/>
+  <text x="113" y="332" class="f-t s">加载权重</text>
+  <rect x="181" y="322" width="18" height="12" class="f-q"/>
+  <text x="205" y="332" class="f-t s">计算（细条：最后一波）</text>
+  <text x="740" y="332" text-anchor="end" class="f-t s">示意图，不按比例；时间 →</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="DeepSeek V4 注意力：滑动窗口加压缩条目，稀疏读取或全部读取">
+  <!-- report figure: colours come from classes (.rp-fig svg in app.css) -->
+  <text x="20" y="46" class="f-t s">token</text>
+  <rect x="120" y="34" width="13" height="16" class="f-box"/>
+  <rect x="136" y="34" width="13" height="16" class="f-box"/>
+  <rect x="152" y="34" width="13" height="16" class="f-box"/>
+  <rect x="168" y="34" width="13" height="16" class="f-box"/>
+  <rect x="184" y="34" width="13" height="16" class="f-box"/>
+  <rect x="200" y="34" width="13" height="16" class="f-box"/>
+  <rect x="216" y="34" width="13" height="16" class="f-box"/>
+  <rect x="232" y="34" width="13" height="16" class="f-box"/>
+  <rect x="248" y="34" width="13" height="16" class="f-box"/>
+  <rect x="264" y="34" width="13" height="16" class="f-box"/>
+  <rect x="280" y="34" width="13" height="16" class="f-box"/>
+  <rect x="296" y="34" width="13" height="16" class="f-box"/>
+  <rect x="312" y="34" width="13" height="16" class="f-box"/>
+  <rect x="328" y="34" width="13" height="16" class="f-box"/>
+  <rect x="344" y="34" width="13" height="16" class="f-box"/>
+  <rect x="360" y="34" width="13" height="16" class="f-box"/>
+  <rect x="376" y="34" width="13" height="16" class="f-box"/>
+  <rect x="392" y="34" width="13" height="16" class="f-box"/>
+  <rect x="408" y="34" width="13" height="16" class="f-box"/>
+  <rect x="424" y="34" width="13" height="16" class="f-box"/>
+  <rect x="440" y="34" width="13" height="16" class="f-box"/>
+  <rect x="456" y="34" width="13" height="16" class="f-box"/>
+  <rect x="472" y="34" width="13" height="16" class="f-box"/>
+  <rect x="488" y="34" width="13" height="16" class="f-box"/>
+  <rect x="504" y="34" width="13" height="16" class="f-box"/>
+  <rect x="520" y="34" width="13" height="16" class="f-box"/>
+  <rect x="536" y="34" width="13" height="16" class="f-box"/>
+  <rect x="552" y="34" width="13" height="16" class="f-box"/>
+  <rect x="568" y="34" width="13" height="16" class="f-box"/>
+  <rect x="584" y="34" width="13" height="16" class="f-box"/>
+  <rect x="600" y="34" width="13" height="16" class="f-box"/>
+  <rect x="616" y="34" width="13" height="16" class="f-box"/>
+  <text x="20" y="112" class="f-t s">CSA，4:1</text>
+  <rect x="120" y="98" width="61" height="18" class="f-box"/>
+  <path d="M 151 98 L 151 52" class="f-link q" style="stroke-width:.7;opacity:.5"/>
+  <rect x="184" y="98" width="61" height="18" class="f-box hl"/>
+  <path d="M 215 98 L 215 52" class="f-link q" style="stroke-width:.7;opacity:.5"/>
+  <rect x="248" y="98" width="61" height="18" class="f-box"/>
+  <path d="M 279 98 L 279 52" class="f-link q" style="stroke-width:.7;opacity:.5"/>
+  <rect x="312" y="98" width="61" height="18" class="f-box"/>
+  <path d="M 343 98 L 343 52" class="f-link q" style="stroke-width:.7;opacity:.5"/>
+  <rect x="376" y="98" width="61" height="18" class="f-box hl"/>
+  <path d="M 407 98 L 407 52" class="f-link q" style="stroke-width:.7;opacity:.5"/>
+  <rect x="440" y="98" width="61" height="18" class="f-box"/>
+  <path d="M 471 98 L 471 52" class="f-link q" style="stroke-width:.7;opacity:.5"/>
+  <rect x="504" y="98" width="61" height="18" class="f-box hl"/>
+  <path d="M 535 98 L 535 52" class="f-link q" style="stroke-width:.7;opacity:.5"/>
+  <rect x="568" y="98" width="61" height="18" class="f-box"/>
+  <path d="M 599 98 L 599 52" class="f-link q" style="stroke-width:.7;opacity:.5"/>
+  <text x="20" y="180" class="f-t s">HCA，128:1</text>
+  <rect x="120" y="166" width="509" height="18" class="f-box hl"/>
+  <text x="20" y="246" class="f-t s">窗口</text>
+  <rect x="568" y="232" width="13" height="18" class="f-bar hl"/>
+  <rect x="584" y="232" width="13" height="18" class="f-bar hl"/>
+  <rect x="600" y="232" width="13" height="18" class="f-bar hl"/>
+  <rect x="616" y="232" width="13" height="18" class="f-bar hl"/>
+  <rect x="656" y="160" width="92" height="44" class="f-q"/>
+  <text x="702" y="187" text-anchor="middle" class="f-t b">新 token</text>
+  <text x="186" y="136" class="f-t s">索引器挑出得分最高的 k 个压缩条目</text>
+  <text x="120" y="204" class="f-t s">重度压缩的条目全部读取</text>
+  <text x="120" y="270" class="f-t s">最近 128 个 token，不压缩</text>
+  <rect x="20" y="290" width="720" height="40" class="f-attn"/>
+  <text x="380" y="315" text-anchor="middle" class="f-t b">每层：窗口 + 一路压缩（CSA 或 HCA）</text>
+</svg>
